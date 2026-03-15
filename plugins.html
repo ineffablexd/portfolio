@@ -12,18 +12,33 @@
     <link rel="stylesheet" href="index.css">
     <style>
         :root {
-            --accent-lime: #b5e61d;
+            --accent-lime: #949affae;
             --bg-dark: #0a0a0a;
             --card-bg: rgba(255, 255, 255, 0.03);
             --card-border: rgba(255, 255, 255, 0.08);
             --font-heading: 'Plus Jakarta Sans', sans-serif;
             --font-body: 'Inter', sans-serif;
+
+            /* Modal variables default (Dark) */
+            --modal-bg-overlay: rgba(0,0,0,0.95);
+            --modal-bg-content: #0f0f0f;
+            --modal-text: #ffffff;
+            --modal-border: rgba(255,255,255,0.1);
+            --modal-close-bg: rgba(255,255,255,0.05);
+        }
+
+        [data-theme="light"] {
+            --modal-bg-overlay: rgba(255,255,255,0.95);
+            --modal-bg-content: #ffffff;
+            --modal-text: #1d1d1f;
+            --modal-border: rgba(0,0,0,0.1);
+            --modal-close-bg: rgba(0,0,0,0.05);
         }
 
         body {
-            background-color: var(--bg-dark);
+            background-color: var(--bg-primary);
             font-family: var(--font-body);
-            color: #fff;
+            color: var(--text-primary);
             overflow-x: hidden;
         }
 
@@ -50,7 +65,7 @@
 
         .header-section p {
             font-size: 1.25rem;
-            color: #999;
+            color: var(--text-secondary);
             line-height: 1.6;
         }
 
@@ -62,8 +77,8 @@
         }
 
         .plugin-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
+            background: var(--bg-card-dark);
+            border: 1px solid var(--border-color);
             border-radius: 32px;
             padding: 40px;
             display: flex;
@@ -75,10 +90,10 @@
         }
 
         .plugin-card:hover {
-            background: rgba(255, 255, 255, 0.05);
+            background: var(--card-hover-bg);
             border-color: var(--accent-lime);
             transform: translateY(-10px);
-            box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 20px rgba(181, 230, 29, 0.1);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1), 0 0 20px rgba(181, 230, 29, 0.1);
         }
 
         .card-icon {
@@ -102,6 +117,7 @@
             margin-bottom: 20px;
             text-transform: uppercase;
             letter-spacing: -1px;
+            color: var(--text-primary);
         }
 
         .plugin-meta {
@@ -114,7 +130,7 @@
         }
 
         .plugin-desc {
-            color: #ccc;
+            color: var(--text-secondary);
             font-size: 1.05rem;
             line-height: 1.6;
             margin-bottom: 40px;
@@ -147,14 +163,14 @@
         }
 
         .btn-primary {
-            background: #fff;
-            color: #000;
+            background: var(--btn-primary-bg);
+            color: var(--btn-primary-text);
         }
 
         .btn-secondary {
-            background: rgba(255, 255, 255, 0.05);
-            color: #fff;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: var(--btn-secondary-bg);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
         }
 
         .btn:hover {
@@ -167,7 +183,7 @@
         .modal {
             position: fixed;
             inset: 0;
-            background: rgba(0,0,0,0.95);
+            background: var(--modal-bg-overlay);
             backdrop-filter: blur(20px);
             z-index: 2000;
             display: none;
@@ -179,8 +195,8 @@
         .modal.active { display: flex; }
 
         .modal-content {
-            background: #0f0f0f;
-            border: 1px solid rgba(255,255,255,0.1);
+            background: var(--modal-bg-content);
+            border: 1px solid var(--modal-border);
             max-width: 900px;
             width: 100%;
             border-radius: 40px;
@@ -189,6 +205,7 @@
             max-height: 90vh;
             overflow-y: auto;
             animation: modalIn 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            color: var(--modal-text);
         }
 
         @keyframes modalIn {
@@ -203,9 +220,9 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            color: #fff;
+            background: var(--modal-close-bg);
+            border: 1px solid var(--modal-border);
+            color: var(--text-primary);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -225,6 +242,16 @@
             .modal-content { padding: 30px; }
         }
     </style>
+    <!-- Theme Init -->
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll('.theme-icon').forEach(icon => {
+                icon.className = savedTheme === 'light' ? 'fas fa-moon theme-icon' : 'fas fa-sun theme-icon';
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -236,6 +263,7 @@
             <li><a href="devinfo.html"><i class="fas fa-user"></i></a></li>
             <li><a href="roms.html"><i class="fas fa-microchip"></i></a></li>
             <li><a href="apps.html"><i class="fas fa-mobile-alt"></i></a></li>
+        <li><a href="#" onclick="toggleTheme(event)"><i class="fas fa-sun theme-icon"></i></a></li>
         </ul>
     </nav>
 
@@ -293,7 +321,7 @@
                             <div class="close-modal" onclick="hideModal('${plugin.id}')"><i class="fas fa-times"></i></div>
                             <div class="card-icon" style="margin-bottom: 30px;"><i class="fas ${plugin.icon}"></i></div>
                             <h2 style="font-family: var(--font-heading); font-size: 3rem; font-weight: 900; margin-bottom: 25px;">${plugin.name}</h2>
-                            <div style="font-size: 1.1rem; line-height: 1.8; color: #ccc; white-space: pre-wrap;">${plugin.description}</div>
+                            <div style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); white-space: pre-wrap;">${plugin.description}</div>
                             <div style="margin-top: 40px;">
                                 <a href="https://plugins.qgis.org/" target="_blank" class="btn btn-primary"><i class="fas fa-download"></i> Download Plugin</a>
                             </div>
@@ -331,5 +359,6 @@
 
         window.onload = loadPlugins;
     </script>
+    <script src="main.js"></script>
 </body>
 </html>

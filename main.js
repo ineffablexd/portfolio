@@ -1,3 +1,28 @@
+// Theme Toggle Logic
+const toggleTheme = (e) => {
+    if (e) e.preventDefault();
+    const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    
+    // Update icons
+    document.querySelectorAll('.theme-icon').forEach(icon => {
+        icon.className = newTheme === 'light' ? 'fas fa-moon theme-icon' : 'fas fa-sun theme-icon';
+    });
+};
+
+// Markdown and URL Link Parser
+const parseLinks = (text) => {
+    if (!text) return '';
+    let html = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    // Markdown links [label](url)
+    html = html.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" style="color: var(--accent-orange); text-decoration: underline; font-weight: bold;">$1</a>');
+    // Raw URLs outside of tags
+    html = html.replace(/(^|\s)(https?:\/\/[^\s]+)/g, '$1<a href="$2" target="_blank" style="color: var(--accent-orange); text-decoration: underline; font-weight: bold;">$2</a>');
+    return html;
+};
+
 // Scroll Reveal Animation
 const revealElements = () => {
     const reveals = document.querySelectorAll('.reveal');
@@ -156,7 +181,7 @@ const openProjectModal = (index) => {
     document.getElementById('modal-tag').innerText = project.type;
     document.getElementById('modal-tag').style.color = project.color;
     document.getElementById('modal-title').innerText = project.title;
-    document.getElementById('modal-body').innerText = project.description;
+    document.getElementById('modal-body').innerHTML = parseLinks(project.description);
     
     const linksContainer = document.getElementById('modal-links');
     linksContainer.innerHTML = '';

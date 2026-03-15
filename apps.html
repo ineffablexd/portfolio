@@ -18,12 +18,26 @@
             --card-border: rgba(255, 255, 255, 0.08);
             --font-heading: 'Plus Jakarta Sans', sans-serif;
             --font-body: 'Inter', sans-serif;
+
+            /* Modal variables default (Dark) */
+            --modal-bg-overlay: rgba(0,0,0,0.9);
+            --modal-bg-content: var(--bg-secondary);
+            --modal-text: var(--text-primary);
+            --modal-border: rgba(255,255,255,0.1);
+            --modal-close-bg: rgba(255,255,255,0.05);
+        }
+
+        [data-theme="light"] {
+            --modal-bg-overlay: rgba(255,255,255,0.9);
+            --modal-bg-content: #ffffff;
+            --modal-border: rgba(0,0,0,0.1);
+            --modal-close-bg: rgba(0,0,0,0.05);
         }
 
         body {
-            background-color: var(--bg-dark);
+            background-color: var(--bg-primary);
             font-family: var(--font-body);
-            color: #fff;
+            color: var(--text-primary);
             overflow-x: hidden;
         }
 
@@ -41,8 +55,8 @@
         }
 
         .app-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
+            background: var(--bg-card-dark);
+            border: 1px solid var(--border-color);
             border-radius: 32px;
             padding: 40px;
             display: flex;
@@ -56,10 +70,10 @@
         }
 
         .app-card:hover {
-            background: rgba(255, 255, 255, 0.05);
-            border-color: rgba(255, 255, 255, 0.2);
+            background: var(--card-hover-bg);
+            border-color: var(--text-secondary);
             transform: translateY(-10px);
-            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
         }
 
         /* Bento variations */
@@ -93,15 +107,17 @@
             margin-bottom: 20px;
             text-transform: uppercase;
             letter-spacing: -1px;
+            color: var(--text-primary);
         }
 
         .app-desc {
-            color: #999;
+            color: var(--text-secondary);
             font-size: 1.05rem;
             line-height: 1.6;
             margin-bottom: 40px;
             display: -webkit-box;
             -webkit-line-clamp: 4;
+            line-clamp: 4;
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
@@ -121,8 +137,8 @@
         .action-btn {
             padding: 14px 28px;
             border-radius: 100px;
-            background: #fff;
-            color: #000;
+            background: var(--btn-primary-bg);
+            color: var(--btn-primary-text);
             font-weight: 800;
             font-size: 0.9rem;
             text-transform: uppercase;
@@ -131,12 +147,13 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            border: none;
         }
 
         .action-btn.secondary {
-            background: rgba(255, 255, 255, 0.05);
-            color: #fff;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: var(--btn-secondary-bg);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
         }
 
         .action-btn:hover {
@@ -153,7 +170,7 @@
 
         .page-header h1 {
             font-family: var(--font-heading);
-            font-size: 6rem;
+            font-size: clamp(3.5rem, 10vw, 6rem);
             font-weight: 900;
             text-transform: uppercase;
             line-height: 0.9;
@@ -163,7 +180,7 @@
 
         .page-header p {
             font-size: 1.25rem;
-            color: #999;
+            color: var(--text-secondary);
             line-height: 1.6;
         }
 
@@ -180,7 +197,7 @@
         .modal {
             position: fixed;
             inset: 0;
-            background: rgba(0,0,0,0.9);
+            background: var(--modal-bg-overlay);
             backdrop-filter: blur(20px);
             z-index: 2000;
             display: none;
@@ -192,8 +209,8 @@
         .modal.active { display: flex; }
 
         .modal-content {
-            background: #111;
-            border: 1px solid rgba(255,255,255,0.1);
+            background: var(--modal-bg-content);
+            border: 1px solid var(--modal-border);
             max-width: 1000px;
             width: 100%;
             border-radius: 40px;
@@ -202,6 +219,7 @@
             max-height: 90vh;
             overflow-y: auto;
             animation: modalSlide 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            color: var(--text-primary);
         }
 
         @keyframes modalSlide {
@@ -216,9 +234,9 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            color: #fff;
+            background: var(--modal-close-bg);
+            border: 1px solid var(--modal-border);
+            color: var(--text-primary);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -230,12 +248,13 @@
         .close-btn:hover {
             background: var(--accent-orange);
             border-color: var(--accent-orange);
+            color: #fff;
         }
 
         .desc-text {
             font-size: 1.1rem;
             line-height: 1.8;
-            color: #ccc;
+            color: var(--text-secondary);
             white-space: pre-wrap;
         }
 
@@ -246,6 +265,16 @@
             .modal-content { padding: 30px; border-radius: 24px; }
         }
     </style>
+    <!-- Theme Init -->
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll('.theme-icon').forEach(icon => {
+                icon.className = savedTheme === 'light' ? 'fas fa-moon theme-icon' : 'fas fa-sun theme-icon';
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -257,6 +286,7 @@
             <li><a href="devinfo.html"><i class="fas fa-user"></i></a></li>
             <li><a href="roms.html"><i class="fas fa-microchip"></i></a></li>
             <li><a href="apps.html" class="active"><i class="fas fa-mobile-alt"></i></a></li>
+        <li><a href="#" onclick="toggleTheme(event)"><i class="fas fa-sun theme-icon"></i></a></li>
         </ul>
     </nav>
 
@@ -344,7 +374,7 @@
                                 <i class="fas ${icon}"></i>
                             </div>
                             <h2 style="font-family: var(--font-heading); font-size: 3rem; font-weight: 900; margin-bottom: 20px;">${app.name}</h2>
-                            <div class="desc-text">${app.description}</div>
+                            <div class="desc-text">${parseLinks(app.description)}</div>
                             
                             <div style="margin-top: 50px; display: flex; gap: 15px; flex-wrap: wrap;">
                                 ${app.links.map(l => `
@@ -388,5 +418,6 @@
 
         initApps();
     </script>
+    <script src="main.js"></script>
 </body>
 </html>

@@ -11,6 +11,16 @@
     
     <!-- Styles -->
     <link rel="stylesheet" href="index.css">
+    <!-- Theme Init -->
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll('.theme-icon').forEach(icon => {
+                icon.className = savedTheme === 'light' ? 'fas fa-moon theme-icon' : 'fas fa-sun theme-icon';
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -22,6 +32,7 @@
             <li><a href="#experience"><i class="fas fa-briefcase"></i></a></li>
             <li><a href="#tools"><i class="fas fa-tools"></i></a></li>
             <li><a href="#contact"><i class="fas fa-envelope"></i></a></li>
+        <li><a href="#" onclick="toggleTheme(event)"><i class="fas fa-sun theme-icon"></i></a></li>
         </ul>
     </nav>
 
@@ -105,7 +116,7 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
                         <h3>Qgis<br>plugins</h3>
                         <p>Advanced geospatial tools for professional map automation and terrain analysis.</p>
                     </div>
-                    <div class="icon-arrow" style="position: absolute; bottom: 35px; right: 35px;"><i class="fas fa-arrow-right"></i></div>
+                    <div class="icon-arrow"><i class="fas fa-arrow-right"></i></div>
                 </a>
                 <a href="apps.html" class="f-card apps blue">
                     <div>
@@ -141,11 +152,11 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
             <!-- Contact Section Placeholder -->
             <section id="contact" class="section-header reveal">
                 <h2>Let's Work<br>Together</h2>
-                <div style="background: #151515; padding: 60px; border-radius: 24px; margin-top: 40px; border: 1px solid var(--border-color);">
-                    <p style="color: var(--text-secondary); margin-bottom: 30px;">
+                <div style="background: var(--terminal-item-bg); padding: 60px; border-radius: 24px; margin-top: 40px; border: 1px solid var(--border-color); color: var(--terminal-item-text);">
+                    <p style="color: inherit; opacity: 0.8; margin-bottom: 30px;">
                         Have a project in mind? Let's build something amazing together.
                     </p>
-                    <a href="mailto:your@email.com" class="social-btn" style="width: auto; border-radius: 12px; padding: 0 30px; display: inline-flex; align-items: center; gap: 10px;">
+                    <a href="mailto:your@email.com" class="social-btn" style="width: auto; border-radius: 12px; padding: 0 30px; display: inline-flex; align-items: center; gap: 10px; color: #fff;">
                         <i class="fas fa-envelope"></i> Send an Email
                     </a>
                 </div>
