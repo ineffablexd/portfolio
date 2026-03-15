@@ -1,0 +1,3662 @@
+ID: 6
+DATE: 2024-02-01 08:39:41+00:00
+Minimal one 🙃
+
+-------------------------
+
+ID: 10
+DATE: 2024-02-01 08:39:41+00:00
+How is it?
+
+-------------------------
+
+ID: 15
+DATE: 2024-02-01 08:43:00+00:00
+How to customise qs ???
+
+You need to install iconify with lsposed module and if you are using ksu you have to install zygisk first then lsposed then iconify......
+
+I am sharing tutorials here 👇
+
+-------------------------
+
+ID: 16
+DATE: 2024-02-01 08:43:49+00:00
+Install iconify and give root access
+
+-------------------------
+
+ID: 19
+DATE: 2024-02-01 08:45:35+00:00
+Now go in magisk / ksu and flash lsposed module and zygisk (only for ksu users )
+
+-------------------------
+
+ID: 22
+DATE: 2024-02-01 08:47:20+00:00
+Once flashed reboot your device
+
+When it boots it will show notification of lsposed... Open lsposed and enable iconify
+
+-------------------------
+
+ID: 23
+DATE: 2024-02-01 08:50:28+00:00
+Will popup like this
+
+-------------------------
+
+ID: 26
+DATE: 2024-02-01 08:53:14+00:00
+Now open iconify and import setting
+
+-------------------------
+
+ID: 29
+DATE: 2024-02-01 08:54:26+00:00
+Now have to make a header
+
+-------------------------
+
+ID: 32
+DATE: 2024-02-01 08:55:29+00:00
+You any template
+
+-------------------------
+
+ID: 34
+DATE: 2024-02-01 08:56:05+00:00
+Install this app and customise this template
+
+-------------------------
+
+ID: 36
+DATE: 2024-02-01 08:58:41+00:00
+Now convert video into gif
+
+-------------------------
+
+ID: 37
+DATE: 2024-02-01 08:58:41+00:00
+You can use below apk
+
+-------------------------
+
+ID: 40
+DATE: 2024-02-01 08:59:14+00:00
+Now go to iconify and turn on header image and header clock
+
+-------------------------
+
+ID: 41
+DATE: 2024-02-01 08:59:14+00:00
+And turn off carrier groups and status icons
+
+-------------------------
+
+ID: 45
+DATE: 2024-02-01 09:00:28+00:00
+Adjust this setting according to your qs
+
+-------------------------
+
+ID: 49
+DATE: 2024-02-01 09:03:14+00:00
+Use blur and transparency for more cooler looks
+
+-------------------------
+
+ID: 51
+DATE: 2024-02-01 09:03:43+00:00
+Here is Tutorial
+
+-------------------------
+
+ID: 60
+DATE: 2024-02-02 08:41:13+00:00
+**Others crying due to bad battery backup**
+
+*Le me who just put two battery in parallel
+
+-------------------------
+
+ID: 65
+DATE: 2024-02-02 15:45:20+00:00
+You can edit your name and make it gif
+
+-------------------------
+
+ID: 66
+DATE: 2024-02-06 19:44:28+00:00
+Finally i found a way to use status icon also
+
+-------------------------
+
+ID: 68
+DATE: 2024-02-07 06:06:14+00:00
+We can fix status icon here but whenever system ui restart it again moves from here ...ig may be it's due to android 14.. ig it will work in roms like ancient or evolution x
+
+-------------------------
+
+ID: 69
+DATE: 2024-02-07 06:07:30+00:00
+The only stable place is here 🫠so we cannot change its location...but in some roms there is a inbuilt feature where you can move these icons like in ancient os
+
+-------------------------
+
+ID: 70
+DATE: 2024-02-07 19:01:45+00:00
+Fix status icon working in ancient 😁
+
+-------------------------
+
+ID: 72
+DATE: 2024-02-07 19:01:45+00:00
+It has gradient also 🔥 cool
+
+-------------------------
+
+ID: 73
+DATE: 2024-02-09 11:23:03+00:00
+Used iconify only 🔥🔥.....
+Rom : Ancient os
+
+-------------------------
+
+ID: 80
+DATE: 2024-02-11 16:55:19+00:00
+Rom : ancient os 
+Middle clock : ancient addon clock (ROM feature) 
+Rest iconify
+QS Colour code #558AAC
+
+-------------------------
+
+ID: 82
+DATE: 2024-02-11 16:56:59+00:00
+Margins
+
+-------------------------
+
+ID: 85
+DATE: 2024-02-11 17:07:52+00:00
+Without any ancient rom feature ... Pure iconify can be done in any rom
+
+-------------------------
+
+ID: 86
+DATE: 2024-02-14 18:46:02+00:00
+Something new is coming for light mode users
+
+-------------------------
+
+ID: 96
+DATE: 2024-02-15 04:11:40+00:00
+For light mode users 🙃
+Rom : ancient os
+
+-------------------------
+
+ID: 106
+DATE: 2024-02-18 14:37:06+00:00
+New setup ..
+Purely DcRc...
+Dont ask for tutorial guys
+
+-------------------------
+
+ID: 108
+DATE: 2024-02-21 06:12:30+00:00
+Fast as fuck tutorial on how to brick your device
+
+-------------------------
+
+ID: 110
+DATE: 2024-02-21 06:12:55+00:00
+Fast af tutorial on how to rescue it 😬😬
+
+-------------------------
+
+ID: 112
+DATE: 2024-02-21 06:13:14+00:00
+Booted
+
+-------------------------
+
+ID: 114
+DATE: 2024-02-21 06:14:36+00:00
+As we can see i was using ancient for several weeks and now its crashing whenever I open iconify... Same roms can work differently on different time ✅
+
+-------------------------
+
+ID: 121
+DATE: 2024-02-22 15:23:06+00:00
+Light mode is Best now 😬😬
+
+-------------------------
+
+ID: 126
+DATE: 2024-02-27 07:04:24+00:00
+Many people ask whether my qs lags or not..
+
+well you can see, it dont lag in my case🙃
+
+-------------------------
+
+ID: 140
+DATE: 2024-03-10 07:23:23+00:00
+How about this one 🙃?
+
+-------------------------
+
+ID: 141
+DATE: 2024-03-12 16:06:26+00:00
+Me leaving tg for next 80 days🤧🤧.....some posts are scheduled 🐞
+
+-------------------------
+
+ID: 159
+DATE: 2024-04-07 18:47:46+00:00
+Awaken os
+
+-------------------------
+
+ID: 173
+DATE: 2024-05-02 13:09:51+00:00
+After a long time 🙃🙃
+
+-------------------------
+
+ID: 182
+DATE: 2024-05-06 17:19:26+00:00
+16hr SOT ...BUT  DON'T ASK HOW
+
+-------------------------
+
+ID: 209
+DATE: 2024-05-23 13:30:46+00:00
+*me whenever I try to do DCRC 🥲
+
+-------------------------
+
+ID: 217
+DATE: 2024-05-26 02:34:45+00:00
+@BRISKKKKY❣️🙌
+
+-------------------------
+
+ID: 223
+DATE: 2024-06-01 14:36:00+00:00
+Rom : arrow os a13
+Iconify + weeabooify
+Widgets pack : Vaness 
+Launcher: Nova prime
+
+-------------------------
+
+ID: 224
+DATE: 2024-06-01 17:28:06+00:00
+Simple looks cool too 🧐
+
+-------------------------
+
+ID: 226
+DATE: 2024-06-03 07:13:29+00:00
+For those who want's a minimal qs but don't want to spend their juicy money .....
+
+Here is the alternative.. 
+One is paid and other is free 
+Find the difference on your own 🙃
+
+-------------------------
+
+ID: 243
+DATE: 2024-06-19 05:51:16+00:00
+Minimal one 
+Rom : arrow os 
+Launcher: stock arrow os 
+Theme used : iconify+ apple widgets
+
+-------------------------
+
+ID: 250
+DATE: 2024-06-26 05:51:17+00:00
+https://t.me/ineffablehub
+
+Join For wallpapers and more 🤞
+ 😁😁😁😁
+
+-------------------------
+
+ID: 259
+DATE: 2024-06-26 14:46:42+00:00
+This one looks more cool😬
+
+-------------------------
+
+ID: 270
+DATE: 2024-07-01 08:17:21+00:00
+Thanks to @flex_377😊
+
+-------------------------
+
+ID: 273
+DATE: 2024-07-06 15:02:05+00:00
+When you charge your device with 200watt charger 🃏
+
+-------------------------
+
+ID: 286
+DATE: 2024-07-13 17:56:15+00:00
+How about this 🧐
+
+-------------------------
+
+ID: 287
+DATE: 2024-07-15 08:15:20+00:00
+Soo can I say it's a good battery backup or wot ? 😁
+
+-------------------------
+
+ID: 294
+DATE: 2024-07-31 09:21:07+00:00
+🤡🤡🤡🤡it's so hot here ❌😭
+
+-------------------------
+
+ID: 295
+DATE: 2024-08-01 02:06:34+00:00
+Guess rom 🙃🙂
+
+-------------------------
+
+ID: 306
+DATE: 2024-08-20 03:09:27+00:00
+Minimal 🙃
+
+-------------------------
+
+ID: 308
+DATE: 2024-08-27 04:29:37+00:00
+ⓘ 𝘠𝘰𝘶 𝘤𝘢𝘯'𝘵 𝘴𝘦𝘦 𝘵𝘩𝘪𝘴 𝘤𝘰𝘮𝘮𝘦𝘯𝘵 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 telegram is banned in your region
+
+-------------------------
+
+ID: 319
+DATE: 2024-08-29 15:03:21+00:00
+One of best of best of best rom in term of Ram management
+
+
+Rom be like : 
+
+If you paid full amount 
+Let's use full Ram 
+
+You can run Ludo in 90fps with free Ram
+
+-------------------------
+
+ID: 330
+DATE: 2024-08-30 17:34:10+00:00
+This rom is awesome ngl💜
+
+-------------------------
+
+ID: 338
+DATE: 2024-09-04 15:29:59+00:00
+Something 👉👈👉👈 something soon😋😋
+
+-------------------------
+
+ID: 340
+DATE: 2024-09-06 12:54:48+00:00
+😛any guess
+
+-------------------------
+
+ID: 344
+DATE: 2024-09-06 14:34:26+00:00
+soon .....
+
+-------------------------
+
+ID: 364
+DATE: 2024-09-06 15:26:23+00:00
+𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( outdated)
+               💜💜💜
+__What's inside?__
+     -- 💠 **Seven** Functional Home screen setups 
+     -- 💠 **Eighteen** Widgets 🌟
+     -- 💠 **One Hundred** Handpicked wallpapers 
+     
+        __Wallpapers category : - __
+            -- __Anime__ ✅
+            -- __Aesthetic__ ✅
+            -- __Simple walls__ ✅
+            -- __Retro walls __✅
+            -- __Illustrations__ ✅
+
+[__Screenshots__](https://t.me/customisationfreaks/359?single)
+
+`Some fav Q`&A
+
+**Requirements ??**
+       -- Kwgt pro application for widgets 
+       -- A tiny amount of brain 🧠 
+       -- Flexify app itself xd 
+
+**Can I download wallpapers?**
+      -- outdated 
+**Is it paid ?**
+       -- __Yes only 69$ 💸__
+
+**Can I use is for free ? **
+       -- __Ofcourse guys __ (⁠◠⁠‿⁠◕⁠)  outdated 
+
+**Any support group? **
+       -- [__Here__](https://t.me/+N_5oElBZIE5kMTE1)
+
+**Future updates ?**
+      -- __~~yes~~ Depends🙃 on response __
+
+**What you wants for motivation**?
+      -- __~~Your juicy money 🤑~~__ __Just keep
+       sharing and supporting channel__
+
+
+**Credits 🤍:**
+
+• __Who builds the app? __ -- [Me](https://t.me/ineffabletg)🫣
+• __Who creates widgets ? __ -- [Me](https://t.me/Ineffabletg)🙋‍♂️
+• __Who picked wallpapers? __-- [Me](https://t.me/Ineffabletg) 👉👈
+
+• __Who wants it for free ? __-- [You🫵](tg://settings)
+
+-------------------------
+
+ID: 367
+DATE: 2024-09-08 15:45:34+00:00
+Some says, some wallpapers are of low quality in Flexify v1.0...
+I can give 4k quality in next update 😶 
+Difference is noticable but app size 😬😬😬
+
+-------------------------
+
+ID: 375
+DATE: 2024-09-11 15:59:45+00:00
+Iconify x Flexify 🤌💌
+
+-------------------------
+
+ID: 377
+DATE: 2024-09-11 16:04:50+00:00
+💌 Update Scheduled 💌
+
+Flexify V2.0 will release on either 5 october or 320 subs🤌 whichever comes first 😶‍🌫️😶‍🌫️
+
+You can check changelog
+200+ items in V2.0🫠💟
+
+-------------------------
+
+ID: 378
+DATE: 2024-09-13 05:15:20+00:00
+Added play pause animation + music cover will become transparent when it is paused so you don't have to see that shit white colour like previous one + you can resize, it will not become gay this time 😂
+
+-------------------------
+
+ID: 379
+DATE: 2024-09-13 12:39:12+00:00
+👀👀
+
+-------------------------
+
+ID: 381
+DATE: 2024-09-14 08:27:45+00:00
+Fuck 5 oct, v2.0 will release today 🥱
+
+-------------------------
+
+ID: 384
+DATE: 2024-09-14 11:31:58+00:00
+💌Here we go again 💌
+
+-------------------------
+
+ID: 385
+DATE: 2024-09-14 11:31:59+00:00
+There is a hidden message but only for pro users  🫠
+
+-------------------------
+
+ID: 386
+DATE: 2024-09-14 11:31:59+00:00
+::  🎀 Ｎｅｗ     ｕｐｄａｔｅ** **🎀  ::
+
+**𝐅𝐥𝐞𝐱𝐢𝐟𝐲 𝐕𝟐.𝟎 **👀 ( outdated ) 
+
+
+🌟**__Changelog__**
+-- __Redesign and optimised previous widgets
+-- Removed old walls and addded new 150 Full HD walls
+-- added 16 new widgets and 4 new Home setups
+-- added 13 Depth walls for Home screen
+-- Removed widget page tint ( App change )
+-- Removed save button ( not working dky )__
+ 
+ 🌟**Wallpapers category :** - 
+               __Why not just try ?__
+
+💫**Screenshots**  : __send yours first 😉__
+
+💫**Downloads** 
+💌Paid users : too late 
+
+💌Lazy users : too late 
+
+💌Normal users: too late 
+
+⭐**Some fav Q&A**
+
+🤌Can I download wallpapers?  Outdated 
+  
+**🤌Is it paid ?   **__Yes 69$ only__
+
+🤌**Can I use is for free ? ** __May be xd__
+
+**🤌Any support group?**    __Here__
+
+🤌**Future updates ?   **🥲 No
+
+🤌**What your motivation?**
+
+~~Your juicy money 🤑~~ ❌
+~~Subscribers~~ ❌
+~~Reactions~~❌
+I don't know ✅
+
+💟**Credits** 🤍:
+  
+🌟 For building app    [me🙋](https://t.me/Ineffabletg)
+🌟 For widgets     [me🙋](https://t.me/Ineffabletg)
+🌟 For wallpapers     [me🙋](https://t.me/Ineffabletg)
+🌟 For choosing release time @asim_playz
+
+🌟 For using brain to download it   [you🫵](tg://settings)
+
+-------------------------
+
+ID: 389
+DATE: 2024-09-14 12:01:42+00:00
+2 min silence for those who downloaded app from paid link 😜
+
+-------------------------
+
+ID: 390
+DATE: 2024-09-15 14:54:17+00:00
+File encrypted 😒
+
+-------------------------
+
+ID: 391
+DATE: 2024-09-18 16:59:40+00:00
+Rom : Bliss os 
+App used : Iconify + Weeabooify + Flexify
+
+-------------------------
+
+ID: 401
+DATE: 2024-09-24 02:23:40+00:00
+Launcher: stock los 
+Lockscreen: Iconify 
+Home screen widgets : Flexify
+
+-------------------------
+
+ID: 402
+DATE: 2024-09-27 12:43:19+00:00
+For those who cannot finds apk
+
+For Password join [discussion group](https://t.me/Flexify_discussion)
+And ask there
+
+-------------------------
+
+ID: 404
+DATE: 2024-09-30 05:44:00+00:00
+Rom : arrow os a11 🤡
+
+-------------------------
+
+ID: 409
+DATE: 2024-10-01 17:13:42+00:00
+Next update -----1 dec  to 21 dec
+
+Till then bye bye from tg
+
+-------------------------
+
+ID: 410
+DATE: 2024-10-19 17:21:43+00:00
+What you guys wants in next update ??? 
+
+I mean 
+ 👀 how many walls ? 
+🧐Which type of walls ?
+
+Which type of widgets ? 
+What about klwp ? 
+
+🫠 Just tell me what the hell you wants, I will try to add after my exams..
+
+
+✍Don't ask for dcrc shit 🥲🥲 coz me noob.
+✍ Whoever wants hawt gurl will get ban 🥲
+
+-------------------------
+
+ID: 417
+DATE: 2024-10-24 06:16:50+00:00
+Back to my first rom 😋
+
+-------------------------
+
+ID: 419
+DATE: 2024-10-29 16:23:38+00:00
+Sad news : there will be no flexify v3 update 
+
+Good news : there will be now Flexify plus as update 
+
+Some changelogs: 
+
+⭐ Now you will get 4 option to apply wallpaper : - 
+             💫 Set as home screen 
+             💫 Set as lock screen 
+             💫 Set as both 
+             💫 Set with external app
+
+⭐ Will try to make wallpaper server based 
+⭐ Will spam 100+ widgets 👻
+⭐ More  anime walls 
+⭐ May be klwp 
+⭐ And will make paid app for 69$ for real this time 🌝
+
+-------------------------
+
+ID: 420
+DATE: 2024-10-31 03:29:54+00:00
+"May this Diwali bring joy, peace, and laughter to your home. ...
+
+
+Now send diwali ki kharchi 😚🤪
+
+-------------------------
+
+ID: 421
+DATE: 2024-10-31 05:52:27+00:00
+Get ready for diwali surprise 💌
+
+-------------------------
+
+ID: 423
+DATE: 2024-10-31 11:20:54+00:00
+💌 💌 💌 💌
+
+-------------------------
+
+ID: 441
+DATE: 2024-10-31 11:23:32+00:00
+👀👀👀
+
+-------------------------
+
+ID: 448
+DATE: 2024-10-31 11:30:47+00:00
+Update is already posted as schedule message.....
+
+But we got a problem we lacks in promotion and shares💔
+
+Can you help ?? 🥺
+
+-------------------------
+
+ID: 449
+DATE: 2024-10-31 14:57:36+00:00
+::  🎀 New update 3.0🎀  ::
+
+Flexify Plus 👀
+
+__" Say no to boring widgets and walls😎"__
+
+
+🌟**__Changelog__**
+- Changed app dashboard to kuper __
+- Added 150 new walls ( 404 total ) 
+- Added 24 new widgets ( 69👻 total)
+-Added everything from first to till version 
+-__Added seperate options for home screen and lock screen wallpaper 
+-Added one iconify clock (will add rest soon) 
+
+[💫Screenshots](https://t.me/Flexify_updates/425?single)
+
+💫 How to download: 
+1️⃣ Follow flexify channel [click here](https://t.me/Flexify_updates) 
+2️⃣ Join discussion group  [click here](https://t.me/Flexify_discussion) 
+3️⃣ There is no steps download from [here](https://t.me/Flexify_updates/458).
+
+I wanna say sorry for those who forwarded but I have something better for you guys 🤞in next update 
+
+⭐**Some fav Q&A**
+
+🤌Can I download wallpapers?  - __No ( Taking SS and downloading is prohibited) __
+  
+**🤌Is it paid ?**  -__ Flexify was free and will always be free __
+**🤌Any support group?** [Here](https://t.me/Flexify_discussion) 
+
+🤌**Future update** - Depends on response 
+
+💟Major **Credits** 🤍:
+  
+🌟 For building app    [me🙋](https://t.me/Ineffabletg)
+🌟 For widgets     [me🙋](https://t.me/Ineffabletg)
+🌟 For wallpapers     [me🙋](https://t.me/Ineffabletg)
+🌟 For source code [Jahir😎](https://jahir.dev/)
+🌟 For using brain to download it   [you🫵](tg://settings)
+
+-------------------------
+
+ID: 451
+DATE: 2024-10-31 15:00:47+00:00
+Internet connection is mandatory 🤌
+
+-------------------------
+
+ID: 453
+DATE: 2024-11-03 04:25:44+00:00
+👀👀
+Setup details:-
+
+Widgets - [Flexify plus ](https://t.me/Flexify_updates/449)
+Wallpaper - [Flexify plus ](https://t.me/Flexify_updates/449)
+Icon pack - [Vaness](https://play.google.com/store/apps/details?id=com.vaness.iconpack.app)
+Launcher - [Nova](https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher)
+
+-------------------------
+
+ID: 457
+DATE: 2024-11-03 15:57:34+00:00
+I noticed that making you guys to forward posts to download app was a stupid idea because some groups don't allow promotion. I took this step just to reach more people but now I think it wasn't a good idea because you guys are getting warnings in the group just because of me.
+
+I am sorry for that.
+
+Now you can easily download, its all depends on you and also there is no compulsion to follow my channel or discussion group. If you like you can follow.
+
+I thankfully found some good friends during this channel and I am grateful to them for always supporting me💜
+
+-------------------------
+
+ID: 459
+DATE: 2024-11-08 03:56:38+00:00
+Guys I am cooking something hope you guys like 😁😁😁👀
+
+-------------------------
+
+ID: 460
+DATE: 2024-11-12 15:46:28+00:00
+Listen guys, I think this will be last update, idk about future so if you are really interested you can join 
+
+
+https://t.me/+HBKTDDvUo9hiYWFl
+
+
+**Link will only be active till 4:00pm 13-nov**-2024
+
+I don't want crowd so after this no user will allowed...
+
+I hope you guys understand
+
+-------------------------
+
+ID: 461
+DATE: 2024-11-13 10:12:36+00:00
+18 min remains ☠️
+
+-------------------------
+
+ID: 477
+DATE: 2024-11-13 12:41:45+00:00
+::  🎀 New update 4.0🎀  ::
+
+Flexify V4.0 👀
+
+" Say no to boring widgets and walls😎"
+
+
+🌟Changelog
+- Added 106 minimal walls
+- 39 anime walls  
+- 39 aesthetic walls
+-39 female character etc
+-Added 5 new home setups 
+- Added 8 new clock widgets
+-7 more widgets 
+
+Total resources 
+-600+ walls
+-85+ widgets 
+
+💫[Screenshots](https://t.me/Flexify_updates/471?single)
+
+💫 Download link : [Private users only](https://t.me/c/2435579252/11/2047)
+
+
+
+⭐️Some fav Q&A
+
+🤌Can I download wallpapers?  - No ( Taking SS and downloading is prohibited) 
+  
+🤌Is it paid ?  - Flexify was free and will always be free 
+🤌Any support group? [Here](https://t.me/Flexify_discussion) 
+
+
+💟Major Credits 🤍:
+  
+🌟 For building app    [me](https://t.me/Ineffabletg)🙋
+🌟 For widgets     [me](https://t.me/Ineffabletg)🙋
+🌟 For wallpapers     [me](https://t.me/Ineffabletg)🙋
+🌟 For using brain to download it   [you](tg://settings)
+
+-------------------------
+
+ID: 478
+DATE: 2024-11-13 12:46:06+00:00
+Link is closed now 🙃
+Download first cry later 🙏
+
+-------------------------
+
+ID: 479
+DATE: 2024-11-13 12:50:23+00:00
+Last update for this year 
+
+69 days, 4 updates 690+ assets💜
+
+
+👀👀👀
+
+-------------------------
+
+ID: 481
+DATE: 2024-11-16 10:34:49+00:00
+https://t.me/popMODS
+
+
+
+
+Guys check out this channel you can find some good and useful apps for your daily life 👀
+
+-------------------------
+
+ID: 482
+DATE: 2024-11-16 10:44:56+00:00
+https://t.me/+MvqN3f5FiBlhZTY1
+
+-------------------------
+
+ID: 483
+DATE: 2024-11-16 10:45:24+00:00
+Join fast ..... 👀👀 Expires soon
+
+-------------------------
+
+ID: 484
+DATE: 2024-11-16 11:00:41+00:00
+Expires ☠️
+
+-------------------------
+
+ID: 486
+DATE: 2024-11-20 07:14:38+00:00
+👀👀
+
+-------------------------
+
+ID: 487
+DATE: 2024-11-20 08:21:13+00:00
+Link open again 
+
+https://t.me/+q4jusWxMCzIxMjI1
+
+Join fast
+
+-------------------------
+
+ID: 492
+DATE: 2024-11-21 16:35:02+00:00
+Who taps on "I will pay for it " button 🤔🤔🤔🤔🤔🧐🧐
+
+-------------------------
+
+ID: 499
+DATE: 2024-11-23 07:49:13+00:00
+Linux is really amazing 🔥🔥
+Fuck windows for real☠️
+
+-------------------------
+
+ID: 500
+DATE: 2024-11-23 12:01:39+00:00
+__This message couldn't be displayed on your device because it violates the Telegram Terms of Service.__
+
+-------------------------
+
+ID: 501
+DATE: 2024-11-24 06:01:00+00:00
+Font magisk module for your system 
+
+Upto android 14 qpr2 👇 https://t.me/Flexify_discussion/20303
+
+For Android 14 qpr3+ (gmsfontkiller required)👇
+https://t.me/Flexify_discussion/20551
+
+-------------------------
+
+ID: 503
+DATE: 2024-11-25 11:40:27+00:00
+💌New announcement 💌 
+
+            **
+
+I have added these two lame bots just for fun 😂👀
+
+✨[Veronica 👀 ](https://t.me/Giftme_byineffable_bot)
+✨[Emiko-xd](https://t.me/Troller_byinff_bot)💌
+
+You can check by sending these commands: -
+           /Id
+           /roast
+           /future
+           /todays-list
+
+Please don't give too much stress to my bots because they are noob like meh 🤧🤧 also only use in our group Here
+
+Also I am hosting locally 🤡 if you know how to host without giving money and credit card info then please dm me @inefffabletg
+
+-------------------------
+
+ID: 505
+DATE: 2024-11-28 03:23:54+00:00
+Last night was cringe lol 😂 Nobara hitting on everyone🤡
+
+-------------------------
+
+ID: 506
+DATE: 2024-11-28 06:29:00+00:00
+Countdown starts 🌟
+
+-------------------------
+
+ID: 507
+DATE: 2024-11-28 06:49:44+00:00
+💜💜💜
+
+-------------------------
+
+ID: 508
+DATE: 2024-11-28 06:50:00+00:00
+📢 Big Announcement!
+
+I’m excited to announce that from now on, all aspects of our app development will be handled by the amazing @mayman007tg! 🎉
+
+He will be responsible for building, managing, and creating everything related to the app, ensuring a smoother and better experience for all of you. With his expertise and creativity, I’m confident the app will reach new heights in terms of functionality and innovation.
+
+This shift allows me to focus more on designing wallpapers, widgets, and other assets that will make your customization journey even more enjoyable. Together, we’re working to give you the best of both worlds: top-notch app features and stunning visual content.
+
+Let’s show @mayman007tg some love and support as he takes the lead on the app side! 🚀 Exciting things are on the way—stay tuned!
+
+
+---
+
+-------------------------
+
+ID: 523
+DATE: 2024-11-28 06:52:47+00:00
+Changelogs 💌
+
+-------------------------
+
+ID: 528
+DATE: 2024-11-28 06:52:50+00:00
+🌟 Flexify – Redefine Your Home Screen! 🌟
+
+Unleash your creativity and give your device a stunning makeover with Flexify! 🎨✨
+
+🔹 What’s Flexify?
+Your all-in-one customization app for:
+✨ KWGT Widgets – Create unique widgets for your home screen.
+✨ Wallpapers – Explore a vast collection of breathtaking designs with 4k+ quality.
+Completely free and opensource without any ads 
+
+🔹 Why Choose Flexify?
+✔️ Simple, intuitive interface.
+✔️ Endless customization possibilities.
+✔️ Make your device truly yours.
+
+[Screenshots](https://t.me/Flexify_updates/525?single)
+
+📥 Download Flexify Today!
+https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+Transform your home screen into a masterpiece. 
+
+🔗 Join Flexify Now
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion
+🌟 Created with passion by @ineffabletg @mayman007tg
+
+-------------------------
+
+ID: 529
+DATE: 2024-11-28 06:53:16+00:00
+We are finally available on playstore with just 7mb 💜
+
+-------------------------
+
+ID: 530
+DATE: 2024-11-28 06:53:47+00:00
+A big thanks to @mayman007tg for his hard work 💜
+
+-------------------------
+
+ID: 531
+DATE: 2024-11-28 07:21:53+00:00
+Share this app and write some reviews 🙃
+ https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+
+-------------------------
+
+ID: 533
+DATE: 2024-11-28 09:00:01+00:00
+Here how to use widgets as kwgt is restricted to list flexify widgets so it can bypass kwgt pro key.
+
+-------------------------
+
+ID: 537
+DATE: 2024-11-28 10:31:46+00:00
+**Hello viewers! **👋🏻
+
+I'd like to introduce my friend @fluphish, he maintaining a incredible channel @popMODS! ⚡️
+
+@popMODS**__, __**
+__brings your interests such as open-source applications, extensions, and websites. They also makes giveaways on your most favorite apps, icon packs, tools for free. 
+
+If you're interested in discovering open source, safe and essential apps daily. 
+__
+please check for once: 
+⚡️ https://t.me/popMODS
+
+#FriendlySuggestion
+
+-------------------------
+
+ID: 538
+DATE: 2024-11-28 14:45:33+00:00
+:: 🎀 New Announcement 🎀 ::  
+
+✨ **AppX²** ✨  
+"Your home for great apps and tools"  
+
+💡 **Join our Telegram Channel:** 
+ @appx2_com 
+
+💎 **What’s special about AppX²?**
+🚀 Exclusive apps and tools.  
+🚀 Updates on latest releases.  
+🚀 Community-driven support and innovation.  
+
+⭐ **Some FAQs**:  
+🤌 Why should I join?
+ – To discover amazing apps and tools curated just for you.  
+🤌 Can I suggest apps?
+– Yes! Community contributions are welcome.  
+
+
+Join and support **AppX²** today! Let’s build something amazing together.
+
+-------------------------
+
+ID: 539
+DATE: 2024-11-28 15:57:48+00:00
+💌 Announcement 💌 
+
+I've noticed that many of you create amazing widgets, so I've decided to share your work on our channel. However, please follow these rules:
+
+1. Send your KWGT file along with a preview.
+
+2. Mention your user ID so people can find you.
+
+3. Do not mention or forward posts from other channels.
+
+4. You can share setups too, but make sure to include the setup details.
+
+Tag me in the group or send it directly to my DM.
+
+You are free to use this channel to get recognition but please don't break any rule 🙏 🙏
+
+-------------------------
+
+ID: 542
+DATE: 2024-11-28 16:11:51+00:00
+Made by @Stomegfx 💌 here file 👇
+
+-------------------------
+
+ID: 545
+DATE: 2024-11-29 11:16:57+00:00
+Made by @miyqwx 💌
+Here file 👇👇
+
+-------------------------
+
+ID: 547
+DATE: 2024-11-30 04:43:06+00:00
+Made by @WQ2009s 💌
+👇👇 File here
+
+-------------------------
+
+ID: 549
+DATE: 2024-12-02 10:33:17+00:00
+Hey Flexify Fam! 💖
+
+It’s been a long journey, Flexify is now live on the Play Store after 4 amazing updates, featuring 80+ stunning widgets and 600+ cozy wallpapers! 🎨✨ and I couldn’t have done it without your incredible support and encouragement. Thank you for being part of this adventure! 🙏💌
+
+🎁 Want to Support Flexify?
+If you’ve enjoyed using Flexify, you can show your love by making a donation through the links below:
+
+💰Paypal : paypalharshit@gmail.com
+💰Google pay UPI id : [hrsaa00@okaxis](https://t.me/Flexify_discussion/23262)
+💰Kofi: https://ko-fi.com/flexify (Rn facing some issues)
+
+🌟👇
+Don’t worry—donations aren’t mandatory! You can also help by:
+🔗 Sharing this channel with your friends.
+📢 Promoting our app if you own any channel.
+
+🎉 What’s Next?
+We promise to keep bringing you tons of cozy stuff, completely ad-free and without any hidden costs! 🚀
+
+Thank you for being part of the Flexify family. Your support means allot for us! 🌍💖
+
+-------------------------
+
+ID: 551
+DATE: 2024-12-02 10:40:08+00:00
+"I’ll be offline for a while. Wishing you all the best, and see you soon  💌"
+
+-------------------------
+
+ID: 552
+DATE: 2024-12-05 14:44:46+00:00
+May be u see some shit like this in new update or may be you don't 💔😶.
+
+-------------------------
+
+ID: 553
+DATE: 2024-12-09 10:57:05+00:00
+We hit 500 installs on Play Store in under 2 weeks—thank you all!
+
+-------------------------
+
+ID: 555
+DATE: 2024-12-14 11:59:23+00:00
+Live Wallpaper made in KLWP
+
+-------------------------
+
+ID: 558
+DATE: 2024-12-14 12:03:24+00:00
+• The Edit button at the bottom opens the KLWP editor*
+• Icon colors change based on wallpaper.
+• Beautiful Blurred UI.
+• Music Panel & Next/Prev buttons automatically hide when not playing.
+• Gradient Blur on Music Panel.
+
+-------------------------
+
+ID: 559
+DATE: 2024-12-14 12:05:48+00:00
+Uploaded the wrong file lmao
+
+-------------------------
+
+ID: 560
+DATE: 2024-12-15 02:51:56+00:00
+BlurrUI v1.1
+• Fixed lockscreen wallpaper not working as intended.
+• Improved adaptive Icon colors.
+• Some other minor changes I don't remember bcz I was fixing stuff late at night & fell asleep...
+
+And now it's unlocked so you can export your custom edits :D (bcz I'm lazy to export twice..)
+
+-------------------------
+
+ID: 561
+DATE: 2024-12-15 15:26:48+00:00
+BlurrUI v2.0
+
+• Added Landscape support.
+• Some little changes like better gradient on music panel.
+• Made it easier to change blur amount.
+• Dock 2 Width changes with the length of text (not dynamic, so change values if you put custom text)
+
+(Landscape support ≠ Tablet support, its possible tho, just need to change positions to match the aspect ratio)
+
+-------------------------
+
+ID: 567
+DATE: 2024-12-15 15:28:03+00:00
+No more updates for now.
+Will update again if i learn how to animate better.
+
+-------------------------
+
+ID: 568
+DATE: 2024-12-16 00:53:35+00:00
+💌 Flexify update available 💌
+
+What's new? 💭 
+
+- Added a save button for wallpapers😎
+- Added a "set with" option when setting a wallpaper😸
+- Minor fixes and improvements❣️
+
+🔹 What’s Flexify?
+Your all-in-one customization app for:
+✨ KWGT Widgets – Create unique widgets for your home screen.
+✨ Wallpapers – Explore a vast collection of breathtaking designs with 4k+ quality.
+Completely free and opensource without any ads 
+
+🔹 Why Choose Flexify?
+✔️ Simple, intuitive interface.
+✔️ Endless customization possibilities.
+✔️ Make your device truly yours.
+
+[Screenshots](https://t.me/Flexify_updates/568?single&comment=25277)
+
+[Buy yourself a coffee ☕ ](tg://settings)
+
+📥 Download Flexify Today!
+https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+Transform your home screen into a masterpiece. 
+
+[Donate 🔗 ](https://t.me/Flexify_updates/549)
+
+🔗 Join Flexify Now
+
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion
+🌟 Created with passion by @ineffabletg @mayman007tg
+
+-------------------------
+
+ID: 570
+DATE: 2024-12-17 06:43:13+00:00
+| Minimal Home
+
+A simple home screen without much features & animations...
+Very minimal
+
+-------------------------
+
+ID: 574
+DATE: 2024-12-22 12:21:31+00:00
+BlurrUI v3.0
+
+• Made clock match the style!
+• Removed Mini Dock (useless)
+• Added Background Blur when big player is on.
+• Added Mini Player
+• Can switch pfp by clicking on pfp, & you can add your own too! (Also change username)
+
+Notes:
+Try not to modify the clock panels too much, it'll break easily.
+Install Pixel Search (& set it up) to use the search button.
+
+Enjoy!
+
+-------------------------
+
+ID: 581
+DATE: 2024-12-25 04:43:21+00:00
+🎄✨ Merry Christmas! 🎅🎁
+
+May your day be filled with joy, love, and laughter. ❤️✨ Cherish every moment, spread kindness, and soak in the magic of the season. ❄️🎶
+
+Wishing you and your loved ones peace, happiness, and a holiday full of warm memories. 🌟🎄
+
+Happy Holidays! 🥰🎉
+
+-------------------------
+
+ID: 582
+DATE: 2024-12-29 12:41:33+00:00
+Custom boot animations 🍌
+
+-------------------------
+
+ID: 583
+DATE: 2024-12-29 12:41:52+00:00
+Custom boot animations 👀
+
+How is it ? Rate out of 70🙂🙃
+
+-------------------------
+
+ID: 584
+DATE: 2024-12-30 20:35:54+00:00
+We finally did it! Flexify has hit an incredible milestone—1,000 installs on the Play Store in just about a month!
+
+-------------------------
+
+ID: 585
+DATE: 2024-12-31 14:21:21+00:00
+Hello everyone, I introduce myself, I am @Kitsuby2004. I thank the admin of the Flexify project for giving me permission to upload this Klwp project that I am working on. I hope you like it. 
+
+Kitsu UI SEN V1 
+
+-Animated Cover Músic
+-Lockscreen cover show and animated
+-music buttons Functional
+
+This project is in development, some animations still need to be polished, but I will let you know and publish updates. 
+
+‼️I tried it on HYPER OS 1 and a friend on aosp and it works but on other operating systems like OOS or ONE UI I don't know if they work (I'm talking about the animations on the lock screen)‼️
+
+STAY TUNED 🦊
+
+-------------------------
+
+ID: 586
+DATE: 2024-12-31 18:47:34+00:00
+🎉 Happy New Year from Flexify! 🎉
+
+Wishing you a year filled with happiness, creativity, and endless possibilities! 🎆✨
+
+Cheers to 2025! 🥳🎉
+
+-------------------------
+
+ID: 587
+DATE: 2024-12-31 21:09:18+00:00
+First day of this new year and my device stucks in bootloop  what a crazy start😒😒
+
+-------------------------
+
+ID: 588
+DATE: 2025-01-01 09:14:27+00:00
+Hola guys 😁👋 
+New year new setups 🔥
+
+-------------------------
+
+ID: 592
+DATE: 2025-01-01 09:34:10+00:00
+May your days be as overfilled with joy as my RAM is with unnecessary apps🤣🤣
+
+Again 🥳Happy New year
+
+-------------------------
+
+ID: 593
+DATE: 2025-01-02 05:02:10+00:00
+📬KITSU UI SEN VERSIÓN RELEASED 📬
+
+What does it bring?🤔
+
+• Lots of animations everywhere🫣
+• Cover art animated✨
+• Works on lock screen (Tested only on HYPER OS and AOSP)🐢
+• Functional music controls📼
+
+💌This is the beginning of a beautiful project. I hope it receives a lot of support and that you like it as much as I enjoyed creating it.🫂
+
+‼️This is an initial version High probability of bugs
+If you have any suggestions for the next version or a bug, let me know and I'll be happy to help.🤗
+
+👾Thanks to Flexify project for lending me this space to upload Kitsu UI SEN.
+
+Made by @Kitsuby2004 
+In the group of @flexify_updates
+FOX FOREVER🇧🇴🇧🇴🇧🇴
+
+-------------------------
+
+ID: 595
+DATE: 2025-01-04 00:20:52+00:00
+I just wanted to take a moment to celebrate what we’ve achieved together:
+
+- Over 1,000 downloads on the Play Store 📈
+
+- A consistent 5.0-star rating ⭐ 
+
+- Showing up at the top of Play Store searches 🔍
+
+
+These milestones wouldn’t have been possible without your incredible support. Whether it’s downloading the app, leaving a review, or simply spreading the word—you’ve all played a huge part in this journey.
+
+If you haven’t left a review yet, it would mean so much to hear your thoughts!
+
+📥 [Leave your review](https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify)
+
+Thank you for being part of this journey. Let’s see where we can go from here!
+
+-------------------------
+
+ID: 597
+DATE: 2025-01-06 12:18:03+00:00
+Do checkout guys 😁 may be you get some good themes and iconpack ideas
+
+https://x.com/homescreenvibes?t=OiLPeEP_bBYdxkzPnC3qtA&s=09
+
+-------------------------
+
+ID: 598
+DATE: 2025-01-10 13:17:12+00:00
+3 Fascinating Premium looking homescreens for you!
+
+Please help me reach 100 subs if you want these 😍😍
+
+Note: [Everything used in these setups is made by me from scratch so it took a lot of effort to make em 🫡]
+
+-------------------------
+
+ID: 601
+DATE: 2025-01-12 14:38:42+00:00
+Chrome customisation🔥
+
+-------------------------
+
+ID: 602
+DATE: 2025-01-18 18:30:39+00:00
+Well editing this will be very painful 😶‍🌫️
+
+-------------------------
+
+ID: 606
+DATE: 2025-01-19 15:57:47+00:00
+What you guys think 💬🤔.... 
+
+Is my edited ones are better not 😐😐
+
+-------------------------
+
+ID: 607
+DATE: 2025-01-20 04:11:59+00:00
+💌 New update available soon... 💌
+
+-------------------------
+
+ID: 612
+DATE: 2025-01-20 04:13:37+00:00
+Make sure to share channel 😶‍🌫️
+
+-------------------------
+
+ID: 613
+DATE: 2025-01-22 16:25:37+00:00
+🎉Alert! Flexify Just Got Better! 🚀
+
+We’re thrilled to introduce the latest update with some amazing additions to elevate your customization game! 😍
+
+✨ What’s New?
+
+🏠 8 Stunning Home Screen Setups – Fresh layouts to inspire your creativity!
+🌅 42 Brand-New 5K Wallpapers – Crisp, high-quality designs to level up your screen.
+📱 19 Awesome Widgets – Sleek, functional widgets to make your home screen shine.
+🛠 Minor Fixes and Improvements – Smoother performance and a better user experience.
+🔥 Update now and make your home screen truly flexible and fabulous!
+
+📸 Screenshots: [Click here to preview](https://t.me/Flexify_updates/611?single)
+💬 Join the Discussion Group: @Flexify_discussion
+☕️Wanna Donate : [Click here](https://t.me/Flexify_updates/549) 
+
+🙏 Credits: [This one lil mf for always motivating and supporting us😉🙃](tg://settings)
+
+📥 Download/Update Flexify: https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+
+💬 Let us know your favorite addition in the comments!
+
+~ by : @ineffabletg & @mayman007tg
+
+-------------------------
+
+ID: 614
+DATE: 2025-01-22 16:26:38+00:00
+Assets counter : 770+ total assets 😁
+
+-------------------------
+
+ID: 616
+DATE: 2025-01-22 16:29:12+00:00
+Tells us if you have any suggestions or any request regarding assets or app🙃🙃
+
+-------------------------
+
+ID: 617
+DATE: 2025-01-26 08:14:16+00:00
+Guys finally I am done with editing every icon like 800+ icons🥲.. 
+Here how it's looks. 
+
+Is it good or wot ?? 🤔🤔
+
+-------------------------
+
+ID: 620
+DATE: 2025-01-26 17:33:03+00:00
+🌟 Introducing Project Kintsugi 🌟
+
+We're excited to unveil Project Kintsugi! This project breathes new life into existing icon packs, transforming them with a unique touch to make them look even better. Using a blend of creativity and precision, we’ve taken popular icon designs and enhanced them, giving them a fresh, refined appearance.
+
+-------------------------
+
+ID: 621
+DATE: 2025-01-26 17:33:19+00:00
+✨ Kintsugi Icon Pack ✨
+
+🔹 What's New?
+Kintsugi refines existing icon packs with a new touch to make them stand out. Every icon is designed to bring more style and clarity, while maintaining the essence of the originals. + 404 old wallpapers.
+
+📸 [Screenshots](https://t.me/Flexify_updates/617)
+
+🔹 Base pack
+[Taco - Taco icon pack
+~ by ThemesOnFire](https://play.google.com/store/apps/details?id=com.themesonfire.iconpack.taco_taco.paid)
+
+🔹 Supported launcher 
+• Nova
+• ADW Ex
+• ADW
+• Action
+• Apex
+• Go
+• Google Now
+• Holo
+• Holo ICS
+• LG Home
+• Lineageos
+• Lucid
+• Moto
+• Niagra
+• Lawnchair
+• Pixel
+• Posidon
+• One Plus
+• Smart
+• Solo
+• Square Home
+• TSF
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: [Taco-taco packs ](https://play.google.com/store/apps/details?id=com.themesonfire.iconpack.taco_taco.paid)
+Special Thanks to jahir for his [blueprint dashboard](https://github.com/jahirfiquitiva/Blueprint)
+
+🔹Download : [Rn only for private members ](https://t.me/c/2435579252/8238/8241)
+
+🔹🤔How to apply?
+Open your launcher settings and select Kintsugi from the icon pack section.
+Enjoy your refreshed, modern home screen!
+
+✨ Ready to elevate your phone’s look?
+
+#KintsugiIcons #IconPack #HomeScreenCustomization #AndroidDesign
+
+-------------------------
+
+ID: 624
+DATE: 2025-01-27 14:16:57+00:00
+✨ Kintsugi Icon Pack  V1.1✨
+
+🔹 Changelogs 
+      Fixed small icons 
+
+🔹 Base pack
+Taco - Taco icon pack
+~ by ThemesOnFire
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: Taco-taco packs 
+Special Thanks to jahir for his blueprint dashboard
+
+🔹 [Download Here](https://t.me/Flexify_updates/625)
+
+-------------------------
+
+ID: 627
+DATE: 2025-01-28 06:32:30+00:00
+Guys you have 3 days to request icons which are missing in this icon pack..... So I can edit all at once. After 3 days I wouldn't consider any requests 💌
+
+-------------------------
+
+ID: 628
+DATE: 2025-01-28 06:40:09+00:00
+Here how to requests icon✅
+
+-------------------------
+
+ID: 629
+DATE: 2025-01-30 06:24:55+00:00
+Okei so I got like 134 icons request, I will add them now 🫠
+
+-------------------------
+
+ID: 630
+DATE: 2025-01-30 10:31:04+00:00
+💌 Update 1.0.2 💌
+
+Changelogs :
+    •✨ optimised icons to reduce pack size 
+    •🌟 added all requested icons 
+    • 🌟a lil design change 
+
+🫠🫠🫠🫠
+
+-------------------------
+
+ID: 631
+DATE: 2025-01-30 13:38:57+00:00
+🌟 Kintsugi monochrome 
+
+An icon pack based on Taco Taco 
+For Black ~~Cock~~ lovers 🖤
+*Color
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+• Xos laucher 
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: Taco-taco packs 
+Special Thanks to jahir for his blueprint dashboard
+
+🔹 [Download  Here](https://t.me/Flexify_updates/632)
+
+-------------------------
+
+ID: 633
+DATE: 2025-01-31 13:33:30+00:00
+Some new icons 🍄
+
+-------------------------
+
+ID: 637
+DATE: 2025-01-31 13:43:07+00:00
+Nice I used 'an' with seperate.... 
+My english cumunicotion skulls are getting improved
+
+-------------------------
+
+ID: 641
+DATE: 2025-01-31 16:48:20+00:00
+Ohk so GitHub said " fouck you " when I tried to upload 7k files 😂😂😂
+
+Anyway I will find some way.
+
+
+How about you guys help me to complete 10k walls by spamming walls in my dm @ineffabletg
+
+May be i give uh the app with downloadable walls feature🫠🫠
+
+-------------------------
+
+ID: 642
+DATE: 2025-01-31 18:47:19+00:00
+guys i mean send walls not the "wall" txt in my dm
+
+-------------------------
+
+ID: 645
+DATE: 2025-02-01 05:20:02+00:00
+🎉 1 Year of Flexify! From Customisation Freaks to a New Era 🚀
+
+A year ago, we started as [Customisation Freaks,](https://t.me/Flexify_updates/3) sharing unique setups with Iconify and header images. Over time, we evolved, refined our vision, and Flexify was born!
+
+From setups to a full-fledged customization experience with KWGT widgets, wallpapers, and more, this journey has been incredible—all thanks to YOU! 💙
+
+
+#FlexifyAnniversary #OneYearOfFlexify #FromCustomisationFreaksToFlexify
+
+-------------------------
+
+ID: 646
+DATE: 2025-02-01 05:27:43+00:00
+Some of funny posts 
+ • [Disco light ](https://t.me/Flexify_updates/8)
+ • [Dcrc moment](https://t.me/Flexify_updates/209)
+ • [200 watt charger ](https://t.me/Flexify_updates/273)
+ • [Heating issue](https://t.me/Flexify_updates/294?single)
+ • [best ram management ](https://t.me/Flexify_updates/319)
+ • [bugmi moment](https://t.me/Flexify_updates/644)
+
+-------------------------
+
+ID: 647
+DATE: 2025-02-01 08:09:11+00:00
+It almost reached 1 lakh number of code lines ☠️☠️
+
+-------------------------
+
+ID: 648
+DATE: 2025-02-01 12:40:26+00:00
+💌 Project 10k 💌
+
+-------------------------
+
+ID: 656
+DATE: 2025-02-01 12:40:56+00:00
+🎉 Project 10k – Celebrating 1 Year of Epic Customization! 🎉
+
+
+We’ve raised the bar with a mind-blowing collection of 10,068 wallpapers that will completely transform your customization game! 😍 Trust us, you don't want to miss this!
+
+✨ What’s New?
+
+• 10k wallpapers across multiple category – find the perfect one to match your style!
+
+🔥 Get ready to stand out – your home screen is about to get an epic makeover!
+
+📸 Screenshots: [Click here to preview](https://t.me/Flexify_updates/652?single)
+
+💬 Join the Discussion Group: @Flexify_discussion
+
+💜 Special Thanks to the incredible contributors:
+
+@Kitsuby2004
+@Saki_mura
+@diaryof_nil
+
+📥 Download Here – [Don’t wait, elevate your screen game NOW!](https://t.me/Flexify_updates/657)
+
+#Project10k #WallpaperGoals #Customization #LevelUpYourScreen #10kWallpapers #UltimateCustomization #TechStyle #HomeScreenMakeover #Flexify #WallpaperAddict #ScreenGoals
+
+~ by : @ineffabletg
+
+-------------------------
+
+ID: 658
+DATE: 2025-02-01 12:47:58+00:00
+I am going for a break 
+So sadly no New projects for some while🫠
+
+-------------------------
+
+ID: 660
+DATE: 2025-02-01 12:52:27+00:00
+" Till then keep spreading the word about the Flexify channel to help us reach even more people! 🌟"
+
+Hoping for 1K sub soon 📈
+
+-------------------------
+
+ID: 665
+DATE: 2025-02-01 17:19:34+00:00
+Black 🖤🖤
+
+-------------------------
+
+ID: 666
+DATE: 2025-02-08 05:59:13+00:00
+🌟 Kintsugi ghost 
+
+An icon pack based on Ghost 👻 
+For Black Lovers
+
+3.7k+ icons ❣️
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+• Xos laucher 
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+Design by @Ineffabletg
+
+🔹 [Download  Here](https://t.me/Flexify_updates/667)
+
+-------------------------
+
+ID: 670
+DATE: 2025-02-09 13:22:52+00:00
+| Minimal Home
+
+Minimal & Fancy AMOLED wallpaper.
+
+*Just a small update, no big changes or additions. More like a reupload.
+
+| [Download](https://t.me/zyrchive/4)
+
+-------------------------
+
+ID: 671
+DATE: 2025-02-15 19:33:08+00:00
+If any of you guys have RM6785 device you can try my build 
+https://t.me/ineffablebuilds/3
+
+-------------------------
+
+ID: 675
+DATE: 2025-02-16 12:08:12+00:00
+Check out aniset on X 🤞🌟 
+
+And follow if you likes 
+
+https://x.com/anisetkwgt
+
+Contact dev @skdev1,
+
+-------------------------
+
+ID: 681
+DATE: 2025-02-23 23:03:41+00:00
+ROM : Voltage OS
+
+-------------------------
+
+ID: 686
+DATE: 2025-03-08 15:50:59+00:00
+✩ Kaneki ✩
+
+➠Widget: Self made
+➠Wall: Pinterest 
+➠Icon Pack: Project Kintsugi by @Ineffabletg
+➠Launcher: Nova v8
+
+ ➪Support Me On
+➠ Instagram: @entropyy.x
+https://www.instagram.com/entropyy.x.exe?igsh=OGJxYjY4ejhra3Uy
+
+-------------------------
+
+ID: 687
+DATE: 2025-03-11 11:46:40+00:00
+🫠🫠 Rom : crdroid a13 
+Iconify+ weaboo 😸
+
+-------------------------
+
+ID: 694
+DATE: 2025-03-17 17:19:42+00:00
+Almost 10k people have installed Flexify 🔥
+
+-------------------------
+
+ID: 695
+DATE: 2025-04-20 12:44:16+00:00
+🔥 Flexify has officially crossed 10,000 installs on the Play Store! 🔥
+
+I honestly can't thank you all enough. When we started this project, we never expected it would grow this much. We’re incredibly grateful for every single one of you who downloaded, shared, and supported the app. 💙
+
+-------------------------
+
+ID: 696
+DATE: 2025-04-28 16:08:09+00:00
+Another group for customisation 
+Checkout this 
+
+https://t.me/allphonecustomization
+
+-------------------------
+
+ID: 697
+DATE: 2025-06-05 16:22:35+00:00
+New project soon 🤞💜😁😁
+
+-------------------------
+
+ID: 698
+DATE: 2025-06-06 14:21:45+00:00
+Suzu UI - KWLP Project
+By @kitsuby2004 🦊
+
+NOTE: 
+• Need Root for LSPosed.
+• Only for HyperOS.
+• Requires 'OShape' app to move Notifications down and for Dock.
+
+Features:
+• The closest thing to iOS📱
+• Includes Dock and Lockscreen cover
+
+For Non-Root:
+• If you don't have Root use this version.
+https://t.me/Flexify_discussion/27374
+
+
+• This is the first version, It will be updated soon with more options and bug fixes 🔥
+• I accept suggestions and bug reports ❤️
+• Most likely lag when using the Control Center, 
+You are warned, it is because of the LSPosed module
+• I recommend using this Launcher Module 😻
+https://t.me/kashis_cringey_stuffs/380
+
+• OShape Tutorial
+https://t.me/kitsucloud/4
+
+• OShape link
+https://t.me/HyperOShape/2/5576
+
+🔥🔥NEED KLWP PRO🔥🔥
+
+
+Credits
+@Ineffabletg - For giving me permission to upload the project 
+@Flexify_updates - For giving me this space
+@xzakota - for HyperOS OShape
+@kakashi1v1 - for launcher mod
+
+-------------------------
+
+ID: 700
+DATE: 2025-06-12 03:31:24+00:00
+Hey guys😋
+
+Ever wished for a unique place where you can find all your customization needs in one spot?🤪
+
+Tired of constantly asking others to make your favorite font module?
+
+What if you had a tool that lets you generate unlimited modules—whether it's for KSU or Magisk—on your own terms, no limits? 😶‍🌫️
+
+-------------------------
+
+ID: 704
+DATE: 2025-06-12 03:53:19+00:00
+Well what if there is an app with 
+
+• Awesome wallpapers
+
+• Even live wallpaper 
+
+• What about you can use your own media for live wallpaper on home screen ans lockscreen 
+
+• What if it has depth walls too + klwp theme 
+
+• What if it has a font module engine which lets you create unlimited module for Android 10 to android 15 for magisk + ksu 
+
+• What if it has allot of Awesome widgets 
+
+• What if you even get pre customised iconify configs for your cute custom rom 
+
+
+• What if it even offers you icon packs 
+
+
+• What if you get regular update even if dev is very busy IRL
+
+And 
+
+
+What if its for free 🤪
+
+-------------------------
+
+ID: 705
+DATE: 2025-06-12 03:55:58+00:00
+Well lets maintain the excitement 😁😅😁😉 
+
+Here some visual 🙃🙃
+
+But remember its just a prototype 
+
+Real thing can be far more different but you guys can trust me 😉 
+
+
+https://t.me/ineffablehub
+
+-------------------------
+
+ID: 708
+DATE: 2025-06-14 10:19:52+00:00
+I am still wondering why many ppls chooses " in testing" 👀
+
+-------------------------
+
+ID: 709
+DATE: 2025-06-14 10:20:02+00:00
+Well they are right partially 😁
+
+Here some ss of app
+
+-------------------------
+
+ID: 731
+DATE: 2025-06-16 06:29:17+00:00
+New depth walls added
+
+-------------------------
+
+ID: 736
+DATE: 2025-06-16 17:31:01+00:00
+Everything done 
+Now comment when should i release it 🫣
+
+-------------------------
+
+ID: 737
+DATE: 2025-06-16 20:11:28+00:00
+Release scheduled for today 06:09am (UTC+5:50) 🔥🔥🔥
+
+-------------------------
+
+ID: 738
+DATE: 2025-06-17 00:39:02+00:00
+✨ **Introducing Ineffable Hub – Your Ultimate Personalization Toolkit! **🔥📱
+
+Transform your Android device into a truly ineffable experience – aesthetic, powerful, and uniquely yours
+
+`🎞`Live Wallpapers
+‣ Handpicked animated visuals 🌌
+‣ Set your own videos as wallpapers 🎥
+
+🌀 Depth Wallpapers
+‣ iOS & HyperOS-inspired layered designs ⚡
+
+🧩 Widgets, Home Setups & Themes
+‣ KWGT widgets + Home layouts 🏠
+‣ Beautiful pre-built setups for every mood 🎨
+
+🔤 Font Engine (Android 10–16)
+‣ Generate Magisk / KSU / KSU-Next modules instantly 💾
+‣ Choose fonts ➜ Export ➜ Flash. No limits 🔧
+
+🌟 Awesome custom Icon packs
+
+🎨 Iconify awesome setups configs
+
+🖌 Elegant UI
+‣ Smooth, fast & modern interface 🪄
+
+💖 Whether you're into minimal, vibrant, techy or cozy looks,
+Ineffable Hub gives you the tools to craft your perfect Android.
+
+[Screenshots](https://t.me/ineffablehub/58?single)
+
+[Download](https://github.com/ineffablexd/Ineffable-Hub/tree/main/release) 
+
+#IneffableHub #AndroidCustomization #LiveWallpapers #KWGTWidgets #FontEngine #Iconify #DepthWallpapers #MagiskModules #Personalization #Themes #AndroidMods
+
+-------------------------
+
+ID: 739
+DATE: 2025-06-17 03:49:05+00:00
+Make sure to read guide first
+
+-------------------------
+
+ID: 740
+DATE: 2025-06-17 03:58:18+00:00
+Whoever facing depth walls import, just wait for some hours i will hotfix it
+
+-------------------------
+
+ID: 741
+DATE: 2025-06-17 06:34:42+00:00
+🌟 Ineffable hub Hotfix 🌟
+
+Changelog : 
+ • Fixed Depth walls import 
+ • Fixed duplicate assets in live wallpaper section 
+ • Fixed gay like ripple effect on dark mode toggle button.
+
+
+Download 🔗: 
+
+https://github.com/ineffablexd/Ineffable-Hub/releases/tag/v1.0.0
+
+-------------------------
+
+ID: 742
+DATE: 2025-06-17 14:01:12+00:00
+Come join us on Instagram aka Tik tok from temu 
+
+
+https://www.instagram.com/inff_hub?utm_source=qr&igsh=MXA3MWtnbWwyMnIzcQ==
+
+-------------------------
+
+ID: 743
+DATE: 2025-06-18 07:50:42+00:00
+New upcoming depth walls 🔥
+
+-------------------------
+
+ID: 752
+DATE: 2025-06-18 10:29:53+00:00
+New setup added
+
+-------------------------
+
+ID: 757
+DATE: 2025-06-18 11:58:46+00:00
+⚡ **Update notification for Ineffable Hub** 👀
+
+Update No. 01
+
+Changelogs: 
+   • Added 9 more depth wallpaper 
+   • Added one iconify setup config
+
+__" Update will soon reflect on app, no need to download again "__
+
+By @ineffabletg
+
+Update Channel 💬
+     @ineffablehub
+     @flexify_updates
+
+Support group: 
+     @flexify_discussion
+
+#IneffableHub #AndroidCustomization #LiveWallpapers #KWGTWidgets #FontEngine #Iconify #DepthWallpapers #MagiskModules #Personalization #Themes #AndroidMods
+
+-------------------------
+
+ID: 758
+DATE: 2025-06-19 04:36:04+00:00
+Upcoming... 
+
+Thanks to @KLxAlbin  for this idea
+
+-------------------------
+
+ID: 764
+DATE: 2025-06-21 06:11:39+00:00
+New responsive depth wallpapers coming in new asset update
+
+-------------------------
+
+ID: 770
+DATE: 2025-06-21 09:52:50+00:00
+⚡ Update notification for Ineffable Hub 👀
+
+Update No. 02
+
+Changelogs: 
+   • Added 5 more responsive depth wallpaper ( Klwp No 20 to 25 )
+   • Added one iconify setup config
+   • Unlocked 50 more walls for Lite users 
+   • Unlocked 10 more live wallpapers for lite users 
+
+" Update will soon reflect on app, no need to download again "
+
+By @ineffabletg
+
+Update Channel 💬
+     @ineffablehub
+     @flexify_updates
+
+Support group: 
+     @flexify_discussion
+
+#IneffableHub #AndroidCustomization #LiveWallpapers #KWGTWidgets #FontEngine #Iconify #DepthWallpapers #MagiskModules #Personalization #Themes #AndroidMod
+
+-------------------------
+
+ID: 773
+DATE: 2025-06-22 20:15:14+00:00
+Releasing tomorrow 
+
+An app for students and productive ppls
+
+-------------------------
+
+ID: 782
+DATE: 2025-06-23 10:25:56+00:00
+✨ **Introducing Time Vault** – Your Ultimate Study Tracker & Focus Companion! 🔥📚
+
+Master your time, stay consistent, and level up your focus
+
+🎯 **Daily Goals** __• Set custom focus targets • Visual progress tracker__
+
+⏱ **Session Tracker** • __Start, pause, resume, stop sessions • Track time per subject__
+
+📊 **Stats & Analytics** • __View charts & trends • Weekly/daily breakdowns__
+
+🌟 **Star Rewards** • __Earn stars for completing goals • Gamified motivation__
+
+📔 **Personal Diary** • __Write reflections • Attach images and notes__
+
+👤 **Custom Profile** • __Personalize avatar & username__
+
+💬 **Motivational Quotes** • __Get inspired everytime __
+
+🌗 **Dark / Light Mode** • __Comfortable UI, day or night__
+
+💾 **Offline Storage** • __Fast local data with Sembast__
+
+🖌 **Modern UI **• __Clean Material You design, smooth UX__
+
+📸 [Screenshots](https://t.me/ineffablehub/116?single)
+
+📥 [Download Now & Stay on Track!](https://github.com/ineffablexd/Time-Vault/releases/tag/Time-vault)
+
+
+Dev : @ineffabletg
+Update channel: @ineffablehub @flexify_updates
+Discussion: @flexify_discussion
+
+#TimeVault #StudyTracker #FocusApp #Productivity #FlutterApp #Motivation #IneffableApps #TimeManagement
+
+-------------------------
+
+ID: 784
+DATE: 2025-06-26 03:44:28+00:00
+**__🚀 Flexify v2.0 is here – our biggest update yet!__**
+
+We’ve been working hard to make Flexify better, more customizable, and smoother to use. Here’s what’s new in this major release:
+
+🈯 **Language Selection**
+Flexify now supports multiple languages! You can switch between English, Arabic, and Hindi — and you're welcome to contribute your own translation.
+
+🌌 **Ambient Effect**
+Add a subtle glow around images for a more immersive feel. This ambient visual effect is fully optional and can be toggled in the settings.
+
+🎨 **More Color Schemes**
+New beautiful color schemes are now available so you can personalize Flexify even further.
+
+🎞️ **Improved Animations**
+Enjoy smoother transitions and a more polished experience throughout the app.
+
+🔔 **Notification Support**
+Flexify can now receive notifications to keep you updated with the latest features, content, and news.
+
+🧭 **Persistent Page States**
+Flexify now remembers your scroll position and state when switching between pages.
+
+🛠️ **Under-the-Hood Improvements**
+The app and API have been refactored, optimized, and fully documented for easier maintenance and contributions.
+
+🧹 **Other Fixes & Enhancements**
+As always, we’ve included a bunch of smaller improvements and bug fixes to make your experience even better.
+
+---
+
+🙏 Thank you for all your support!
+Flexify has come a long way thanks to your feedback, encouragement, and love. We’re incredibly grateful to have such an amazing community. 💙
+
+📥 [Update Now](https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify)
+
+Credits:
+@ineffabletg - For designing and providing beautiful widgets & wallpapers. 
+@mayman007tg - For developing and maintaining the app & managing the server.
+[You 🫵](tg://settings) - For all of your continued support & love.
+
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion
+
+-------------------------
+
+ID: 785
+DATE: 2025-06-26 05:35:50+00:00
+Reminder: Both the Flexify app and API are fully open-source on GitHub!
+https://github.com/mayman007/Flexify
+
+The repo includes detailed setup instructions and a guide on how to [contribute by translating the app](https://github.com/mayman007/Flexify?tab=readme-ov-file#-translation-contributions) into your language.
+
+If you have any additional questions or need help, feel free to DM me at @mayman007tg.
+
+If you like the project, don’t forget to drop a ⭐ on GitHub
+
+-------------------------
+
+ID: 787
+DATE: 2025-06-26 14:47:14+00:00
+Flexify now has 20k+ users btw
+
+-------------------------
+
+ID: 788
+DATE: 2025-06-28 13:54:02+00:00
+∆Theme: Eclair v1.69 [KLWP]
+∆Status: Releasing on 4th July
+
+--__This is a preview image of home page--__
+
+**What will this theme have?**
+•A Fully functional Music Player Page
+•A Calendar and Weather Info Page
+•And ofcourse a Minimalist Home Page
+
+-------------------------
+
+ID: 789
+DATE: 2025-07-02 17:40:06+00:00
+Introducing KWGT Extractor Engine
+
+Tired of installing 69 different apps just to get a few widgets? Sick of wasting your storage on endless widget packs?
+
+Say hello to KWGT Extractor
+
+✅ Extract widgets from any app – choose one app or many at once, and KWGT Extractor will hunt down every single widget lurking inside
+
+✅ Skip the clutter – no need to install dozens of unknown apps just for one widget you like
+
+✅ Directly dump widgets into KWGT storage – use them right away, or keep them organized inside Inff Hub
+
+✅ Export your entire widget collection – all extracted widgets can be zipped up for safekeeping or easy sharing
+
+All your dumped widgets will instantly appear in your KWGT library if too many then take some while, get ready to customize your home screen without the storage bloat
+
+🚀 Save space. Save time
+
+🚨 This can even extract widgets from paid apps which don't uses server
+
+So please please respect other dev work and dont use it on paid apps
+
+How to get ?
+This isn't released yet
+
+-------------------------
+
+ID: 790
+DATE: 2025-07-03 10:14:22+00:00
+Anyone knows how to develop 
+Rozarpay X payroll payment gateway
+
+
+I have a client he will pay for your work
+
+-------------------------
+
+ID: 791
+DATE: 2025-07-03 12:46:46+00:00
+New font section 
+
+User can simply download ttf file or even can generate a font module directly
+
+-------------------------
+
+ID: 794
+DATE: 2025-07-04 12:38:42+00:00
+Every depth wallpaper images are upscaled  for sharpe and better quality.
+
+-------------------------
+
+ID: 797
+DATE: 2025-07-04 12:38:42+00:00
+107 new depth wallpapers for Inff hub plus version ( supports Homescreen + Lockscreen )
+
+-------------------------
+
+ID: 800
+DATE: 2025-07-05 13:03:45+00:00
+✨ [Ineffable HUB – Personalize Like Never Before] ✨
+🚀 Now Live! Get ready to unlock the ultimate customization experience on your Android device.
+
+🖼️ What’s Inside?
+🎨 4100+ stunning wallpapers with 35+ Categories 
+🎞️ 250+ live wallpapers (your own videos also supported)
+🌀 107 depth-style wallpapers ( supports Homescreen + Lockscreen)
+👤 1100+ aesthetic profile pictures
+🔤 685 fonts with a powerful Font Engine (Android 10–16)
+📦 Complete KWGT home setups & themes
+📈 100+ stylish widgets
+🧰 KWGT extractor tool
+🧊 5 unique icon packs
+🎨 Iconify configs – QS header, layout, and theme tweaks
+🖌️ Smooth Material You UI (M3 design)
+
+💸 Pricing
+🎉 Launch Offer: ₹250 / $2.99
+🛍️ Original Price: ₹400 / $4.99
+📆 Offer till 1 Aug 
+
+🌐 Payments Accepted:
+🇮🇳 India: UPI
+🌍 International: PayPal
+
+📥 DM @ineffabletg to buy
+
+🔗 Website: [Click here](https://ineffable-hub.vercel.app/)
+
+
+If you have any queries please ask me @ineffabletg or you can tag me in mutual groups 
+
+💬 Update channels
+@ineffablehub
+@flexify_updates
+@flexify_discussion
+
+-------------------------
+
+ID: 802
+DATE: 2025-07-05 14:36:52+00:00
+Giveaway 🎁 
+
+Total 5 lucky winners will be selected 🫣
+
+[App post](https://t.me/ineffablehub/194)
+
+Whats inside?
+🎨 4100+ stunning wallpapers with 35+ Categories 
+🎞️ 250+ live wallpapers (your own videos also supported)
+🌀 107 depth-style wallpapers ( supports Homescreen + Lockscreen)
+👤 1100+ aesthetic profile pictures
+🔤 685 fonts with a powerful Font Engine (Android 10–16)
+📦 Complete KWGT home setups & themes
+📈 100+ stylish widgets
+🧰 KWGT extractor tool
+🧊 5 unique icon packs
+🎨 Iconify configs – QS header, layout, and theme configs
+
+Some Preview: 
+ • [App Ui](https://t.me/ineffablehub/139?single)
+ • [walls](https://t.me/ineffablehub/152)
+ • [Depthwalls](https://t.me/ineffablehub/159?single)
+
+👀How to participate?
+
+1. Join Channel
+@ineffablehub
+@flexify_updates
+@flexify_discussion
+
+3. Share this event
+
+4. Join this Giveaway group ( [here](https://t.me/giveawaycorners) )
+
+5. Drop random Three numbers between 0 to 1000
+
+" I will select random number on 1 Aug (last day of offer ) "
+
+🚨If you have purchased it and still won then I will refund your money 
+
+🔗 Website: [Click here](https://ineffable-hub.vercel.app/)
+Free version: [Download](https://github.com/ineffablexd/Ineffable-Hub) 
+
+Dm @ineffabletg for any queries🤞
+
+-------------------------
+
+ID: 803
+DATE: 2025-07-08 04:12:44+00:00
+✨ Update! ✨
+
+My PayPal is now verified and ready to accept payments!
+
+One note: PayPal charges a fee on incoming payments, but you don’t have to pay extra. I’ll cover the PayPal fees myself, so prices stay fair for both Indian and international users.
+
+Thanks for your support! 💙
+
+-------------------------
+
+ID: 806
+DATE: 2025-07-10 11:11:04+00:00
+New feature "Preset Decompiler"
+
+It can extract kwgt and klwp from any apk and fetchs all fonts and images used in any kwgt preset or klwp theme.
+
+User can select multiple apks or multiple kwgt klwp files 
+
+
+Right now its under development needs more fixing and memory optimisation for large apks 🥴🥴🥴
+
+-------------------------
+
+ID: 807
+DATE: 2025-07-10 15:47:59+00:00
+🆕 Ineffable Hub Plus v1.0.1 Update is Live!
+⚙️ Refinements + New Power Tools!
+
+🔧 What's New:
+✅ Fixed Iconify page caching logic
+🖼️ Added Grid View + Toggle Button on Depth Wallpapers page for easier browsing
+👤 Added Grid View + Toggle Button on Profile Pictures page + improved caching
+🧩 New Feature: Preset Decompiler
+ – Extract fonts & images from any .apk, .kwgt, or .klwp widget file
+📦 Supports multiple APK extractions in one go
+
+[Preview](https://t.me/ineffablehub/201) 
+
+📥 Update Now from Private Group or DM @ineffabletg to buy the latest version.
+📣 Join update channels:
+@ineffablehub | @flexify_updates
+
+-------------------------
+
+ID: 809
+DATE: 2025-07-12 18:56:14+00:00
+Drop any ideas or any useful tool
+
+☠️☠️☠️ Inff hub becoming more complex day by day
+
+-------------------------
+
+ID: 810
+DATE: 2025-07-12 19:11:18+00:00
+Introducing a Brand New Feature in Ineffable HUB Plus version 
+
+🎨 Mockups Creator – Your Setup, Styled to Perfection!
+
+Tired of juggling dozens of apps just to show off your homescreen? Say hello to Mockups Creator, the easiest way to turn your customized setup into a clean, beautiful showcase.
+
+✨ Why it's better than HiShoot?
+
+✅ No need to install 69 random APKs from sketchy sources
+✅ No more endless scrolling to find “good” templates
+✅ No more manually loading and saving 69 images
+✅ Just select multiple screenshots and Ineffable HUB handles the rest
+✅ It can even extract required files directly from APKs – just spoonfeed it and relax 😌
+
+Turn chaos into clean mockups – effortlessly.
+
+Feature available soon in next update 
+
+#IneffableHub #MockupCreator #HomescreenSetup #AndroidCustomization
+
+-------------------------
+
+ID: 812
+DATE: 2025-07-14 19:19:30+00:00
+Ineffable Hub Plus V 1.0.2
+
+Releasing soon....
+
+-------------------------
+
+ID: 813
+DATE: 2025-07-15 10:16:20+00:00
+🚨 Ineffable Hub Public V.1.0.0 terminated 🚨
+
+-------------------------
+
+ID: 814
+DATE: 2025-07-15 10:56:50+00:00
+🆕 Ineffable Hub v1.0.1 (Public) is Here!
+
+✨ What’s New
+🏠 Home Page — Fully Redesigned  
+⚙️ Settings Page — Sleeker & Simpler  
+🖼️ +250 New Wallpapers — Fresh collection with vibrant styles  
+🌌 +40 New Live Wallpapers  
+
+🔓 Available on GitHub 
+📥 Download  Now or update today and transform your setup.
+
+Download Here : [Release Page ](https://github.com/ineffablexd/Ineffable-Hub/releases/tag/v1.0.1)
+
+📣 Stay connected
+
+DM @ineffabletg to buy Plus version.
+📣 Join update channels:
+@ineffablehub | @flexify_updates
+
+-------------------------
+
+ID: 816
+DATE: 2025-07-15 11:47:42+00:00
+🆕 Ineffable Hub Plus v1.0.2 Update is Here!
+📌 Pin Your Favorites + Brand-New Mockup Tool!
+
+🔧 What’s New in v1.0.2:
+📍 Added Pinning Feature to:
+ – Depth Wallpapers  
+ – Headers  
+ – Profile Pictures  
+ – Live Wallpapers  
+
+🖼️ Introducing: Mockup Tool  
+ – Create stunning device mockups to showcase your setups  
+ – Built-in templates for easy and beautiful previews  
+    – Also feature to extract template form your favourite apk 
+
+⚙️ Minor optimizations for a smoother, snappier experience
+
+📥 Get the update from Private Group or DM @ineffabletg to buy the latest version.
+
+📣 Stay tuned for more:
+@ineffablehub | @flexify_updates
+
+-------------------------
+
+ID: 818
+DATE: 2025-07-15 14:19:33+00:00
+🚨 Giveaway Update! 🚨
+
+Hey everyone! 👋
+
+We noticed that participation in the current giveaway has been a bit low lately, so instead of waiting until August 1, we've decided to end the giveaway early — TOMORROW! 🎁
+
+That means you still have one last chance to enter and win! 🏆
+If you haven't already, make sure to participate before it's too late ⏰
+
+Let's go out with a bang! 💥
+Winners will be announced shortly after the giveaway closes. Stay tuned! 🫶
+
+[GIVEAWAY LINK](https://t.me/ineffablehub/196)
+
+#IneffableHub #Giveaway #LastChance #WallpaperLovers
+
+-------------------------
+
+ID: 819
+DATE: 2025-07-16 10:55:30+00:00
+🎉 **GIVEAWAY RESULT TIME!** 🎉
+
+Out of **253** amazing participants who joined the Ineffable Hub Plus giveaway...
+💫 **Fate has spoken!** And here are the **5 lucky winners**:
+
+🔹 **#1**: `466`
+🔹 **#2**: `685`
+🔹 **#3**: `321`
+🔹 **#4**: `599`
+🔹 **#5**: `277`
+
+🏆 **Congratulations to all the winners!**
+Please DM @ineffabletg with your Email ID and password which you likes to use for login and claim your **Ineffable Hub Plus Access** — __and if you’ve already purchased it, you’ll get a full refund__ 🤝
+
+Thank you to everyone who participated 💖
+**More such events coming soon… stay tuned!**
+
+-------------------------
+
+ID: 820
+DATE: 2025-07-16 10:58:45+00:00
+Here our winners For Ineffable Hub Plus Giveaway 🏆 
+
+@VladimirPutin_777, 
+Shaitaan 
+@Kapil0198, 
+@ytarkadip, 
+@miauwews,
+
+[Winners choosing video ](https://t.me/Flexify_updates/821)
+[Bot source code](https://t.me/Flexify_updates/822)
+
+-------------------------
+
+ID: 823
+DATE: 2025-07-16 11:02:52+00:00
+Winners DM me fast within 48hr otherwise i would have to choose others 😋🙃🙃
+
+-------------------------
+
+ID: 824
+DATE: 2025-07-22 07:14:39+00:00
+🌟 COMING SOON TO INEFFABLE HUB + : ICON ENGINE 🔥
+A first-in-Android customization tool is about to drop!
+
+🎨 ICON ENGINE lets you:
+✅ Select any image from your gallery
+✅ Instantly generate custom app icons
+✅ Build your own icon pack APK — right inside the app
+
+📦 Manual Installation Required:
+After generation, simply sign the APK using MT Manager and install it to apply your icons.
+
+🔧 Tested & Fully Supported Launchers:
+✔️ Smart Launcher
+✔️ Nova Launcher
+✔️ Niagara Launcher
+
+🛠️ Why this is a big deal:
+This is the first tool in the Android community that allows users to build their own icon pack using personal images — fully offline, no PC, no root no coding 
+
+⚡ A new era of customization is almost here. Stay tuned — the update is coming soon!
+
+Update channel @ineffablehub @flexify_updates
+
+#IneffableHub #IconEngine #CustomIconPack #FirstInAndroid #NovaLauncher #SmartLauncher #NiagaraLauncher #MTManager #ComingSoon
+
+-------------------------
+
+ID: 827
+DATE: 2025-07-23 20:08:36+00:00
+Added 3 styles options in IconEngine so you don't need to crop or mask 69 images 
+
+
+Circle: creates all selected images into a circle icon 
+
+Square: create all selected images into a square with rounded corners icon
+
+Original: Only resizes it will keep original shape as it is
+
+Update soon 🌟
+
+-------------------------
+
+ID: 828
+DATE: 2025-07-24 15:04:02+00:00
+🆕 Ineffable Hub Plus v1.0.3 Update is Live!  
+
+🔥 ICON ENGINE ( First in Android community)  + Mockup Redesign + 2700 Wallpapers!
+
+🔧 Changelogs: 
+
+• ICON ENGINE  
+ – Generate custom icon packs from gallery images  
+ – Choose from 3 styles: Circle, Square, Original  
+ – Bulk image selector included  
+ – Output APK (sign via MT Manager)
+
+• Mockup Tool Overhaul  
+ – Fully redesigned mockup page  
+ – Fixed UI lag & freeze issues  
+ – Switched to Grid View 
+
+• Added 2700+ unlocked public wallpapers
+
+•  UI Fixes & Tweaks  
+ – Fixed overlapping with disabled gesture pill  
+ – Minor performance improvements throughout
+⚠️ Note: Gradle upgraded — clean install is required 
+
+Links 🔗 (For paid users only)
+
+.• [Download](https://t.me/c/2624096603/8985/9225) 
+ • [IconEngine Guide](https://t.me/c/2624096603/8900/9213)
+ • [Mt manager](https://t.me/c/2624096603/8900/9214) 
+ • [Filters zip](https://t.me/c/2624096603/8900/9215)
+
+   " Big thanks to @darkx_dev ( [Shonenx dev )](https://github.com/Darkx-dev/ShonenX) for improving UI and helping in fixing errors "
+ 
+📥 Update Now from Private Group or DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+
+-------------------------
+
+ID: 830
+DATE: 2025-07-24 15:26:03+00:00
+Please dont make gay icon Packs like me 😂😂😂😂
+
+-------------------------
+
+ID: 833
+DATE: 2025-07-24 15:33:46+00:00
+🚨 FINAL CALL: Ineffable Hub Plus SALE ENDS IN 8 DAYS!
+🗓️ Offer ends on 1st August
+
+🔥 Get Ineffable Hub Plus for just ₹250 / $3
+💸 After 1st August: Price goes up to ₹400 / $5
+
+✅ One-time purchase – No subscriptions
+🚀 Lifetime access to all future updates – FREE!
+
+Unlock powerful customizations, exclusive features, and full offline access to the most personalized Android experience.
+
+👉 Don’t wait – only 8 days left 
+
+DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+
+#IneffableHub #SaleAlert #OneTimePurchase #CustomizationApp #AndroidTools
+
+-------------------------
+
+ID: 836
+DATE: 2025-07-25 05:05:14+00:00
+🔥🔥🔥looks good tho
+Check notes for custom icons
+
+-------------------------
+
+ID: 842
+DATE: 2025-07-27 15:46:59+00:00
+📢 **Yooo gang! We up now! **
+
+Say hello to **Sayakawa** 💮 — where vibes meet visuals, and minimal turns *majestic* 💫
+
+✨ What's Sayakawa cookin’?  
+
+🔹 Sleek **Minimal KWGT widgets** to flex your homescreen
+  
+🔹 Clean **Card-style setups** – aesthetic & functional  
+
+🔹 **Lockscreen widgets** that hit harder than your Monday blues 
+
+🔹 Handpicked, upscale **4K wallpapers** that scream: *“Certified Vibe Check ✅”*
+
+🧊 Made for the real ones who love their phones lookin' like art – not ad boards.  
+
+📲 Designed with that lowkey zen 🔕 energy + modern drip 💧
+
+💭 Drop your setups, tag us, and let the gallery eat 🖼️  
+We outside.
+
+#Sayakawa — _not just an app, it’s a lifestyle_ 🕊️  
+
+⚡ Releasing soon on TG + Drive for the homies first.
+
+Thanks [🇮​​🇳​​🇪​​🇫​​🇫​​🇦​​🇧​​🇱​​🇪​](tg://user?id=1972239827) for letting me post it here ^_^
+
+-------------------------
+
+ID: 847
+DATE: 2025-07-28 05:10:38+00:00
+📣 **Fit-X is COMING SOON – Upgrade Your Grind!**
+
+Tired of just customizing your phone?
+💡 It’s time to customize the real MVP — **YOU**.
+
+**Welcome to Fit-X** — your all-in-one fitness app combining workouts, progress tracking, and music to keep you pumped and focused.
+
+🔥 **Why Fit-X?**
+Because fitness is more than just reps — it’s about consistency, vibes, and flow.
+
+🎽 **Features:**
+🔹 Full Exercise List – From full-body to focused sets
+🔹 Smart Progress Tracker – Know what’s done & what’s next
+🔹 Built-in Music Tab – Workout to your own beat 🎶
+🔹 Clean, Minimal UI – Zero clutter, full focus
+🔹 Smooth Vibes – Because fitness should feel good.
+
+From beginners to beast mode — Fit-X adapts to your journey.
+Stay consistent. Stay motivated.
+**Glow up from the inside out. 💥**
+
+In collaboration with :- @Ineffabletg  and @darkx_dev
+
+-------------------------
+
+ID: 849
+DATE: 2025-07-28 08:33:19+00:00
+🚨 Major Upgrade Alert: IconEngine 2.0
+
+We’ve been grinding non-stop for the last 5 days — day and night — just to make IconEngine finally feel like a real engine and not some painful ritual. 😵‍💫
+
+If you used v1.0.3, you know the struggle:
+
+Generate filters manually.
+
+Encode them into Android binary format.
+
+Upload to IconEngine.
+
+Use MT Manager, sign the APK, log in, blah blah blah...
+
+And for new apps you have to go through that painful cycle again
+
+💥 Say goodbye to that mess. 
+
+IconEngine 2.0 changes everything.
+
+✅ Native Bridge Integration
+We built our own native bridge that handles filter generation and compilation automatically
+
+✅ In-Built Compiler + APK Signer
+Forget MT Manager. IconEngine now includes its own compiler and APK signer. Just choose your icons and hit Generate APK -- it's literally one click now
+
+✅ Long-Term Signature Support
+We used our own signing keys -- valid until 2052
+All thanks to @darkx_dev for building and developing native bridge + signer
+
+[For native side code](https://play.google.com/store/apps/details?id=com.apk.explorer)
+
+-------------------------
+
+ID: 851
+DATE: 2025-07-29 11:21:23+00:00
+⏳ SALE ENDS IN 4 DAYS! 🔥
+Your chance to grab Ineffable HUB Plus at a discounted price is running out FAST!
+
+But that’s not all…
+
+🚨 Starting in just a few days, we’re dropping 4 brand-new features —
+Each one is a first of its kind, something the Android community has NEEDED but never had until now. 💥
+
+👀 No spoilers (yet), but trust me —
+This is the evolution of icon customization and personalization.
+
+⚡ Don't miss the discount
+⚡ Don’t miss what’s coming next
+Upgrade now… or catch up later 👇
+#IneffableHub #SaleEnding #4DaysLeft #FirstOfItsKind #NextLevelFeatures #AndroidMods
+
+-------------------------
+
+ID: 852
+DATE: 2025-07-29 11:21:55+00:00
+Hmm ig i don't wasted my time 😅😅😅
+
+-------------------------
+
+ID: 853
+DATE: 2025-07-29 11:25:33+00:00
+🚀 Introducing the World's First IPS Pack Converter!
+You heard that right — Ineffable HUB + just changed the game.
+
+Tired of Icon Pack Studio exports working only on Nova or Smart Launcher? 😤
+Now you can convert any exported IPS icon pack into a universal icon pack that works on any launcher — even stock launchers!
+
+✅ No more limits
+✅ Global launcher support
+✅ First tool of its kind — only in Ineffable HUB Plus 
+
+🔥 Available in Major update soon 
+
+DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+#IneffableHub #IconPackStudio #IPSConverter #AndroidMods #LauncherFreedom
+
+-------------------------
+
+ID: 854
+DATE: 2025-07-30 05:58:00+00:00
+🎯 Icon Assigner is Here – Say Goodbye to Missing Icons!
+
+Ever downloaded a pack with 800+ icons…
+but only 70 80 out  of your total apps actually got themed?
+Yeah, we hate that too. 😤
+
+Introducing Icon Assigner in Ineffable HUB Plus 🔧
+Now you can manually assign unused icons to your unthemed apps — no more wasted icons, no more blank spots.
+
+✅ Use every icon in the pack
+✅ Fix missing icons manually
+✅ Works perfectly with static/icon-based packs
+🚫 (Not for dynamic/adaptive – no need there 😉)
+
+First ever feature in Android community 😙
+
+Update coming soon....
+
+DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+#IconAssigner #IneffableHub #AndroidMods #IconEngine #FixMissingIcons
+
+-------------------------
+
+ID: 855
+DATE: 2025-07-31 02:23:26+00:00
+🛠️ Pack Editor – Edit Icon Packs Without Starting Over!
+
+Tired of rebuilding an entire icon pack just to add one icon?
+Yeah… we fixed that. 😉
+
+Introducing the Pack Editor in Ineffable HUB Plus: 
+
+✨ Add, replace, or update icons inside your existing icon packs
+⚡ No need to regenerate the whole thing
+🎯 Fully optimized for infficons packs (our custom structure)
+📦 Export the updated pack instantly
+
+Whether you're fixing one icon or tweaking 50 — the days of starting from scratch are over.
+Only works with our packs, but that’s what keeps it fast and seamless.
+
+No more headaches. Just efficient editing.
+
+Only in Ineffable HUB Plus soon 💼🔥
+
+DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+#IneffableHub #PackEditor #IconEngine #SmartCustomization #AndroidMods #EditIconPack
+
+-------------------------
+
+ID: 856
+DATE: 2025-08-01 04:09:21+00:00
+🧩 The Ultimate Icon Repo
+
+Say hello to the biggest icon customization upgrade in Ineffable HUB Plus yet 👇
+
+✨ Icon Repo
+A huge collection of 🔥 unique icons — all in one place.
+➤ Download as ZIP
+➤ Or build your own custom icon pack
+No more hunting around Telegram or Google for cool icons. 🎯
+
+⚡ Smart Icon Mapper
+Tired of assigning every icon manually?
+Let our auto-mapper handle it! It scans your apps and auto-assigns the best matching icons — saving you hours of work. 💡
+
+✔️ Custom packs
+✔️ No more hustle 
+✔️ Centralized, clean, and effortless
+
+This isn’t just a repo — it’s the future of icon customization.
+Only in Ineffable HUB  Plus 🧠🔥
+
+Soon in Update 😙
+
+DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates
+#IneffableHub #IconRepo #SmartMapper #CustomIconPacks #AndroidMods #IconEngine
+
+-------------------------
+
+ID: 857
+DATE: 2025-08-01 14:00:03+00:00
+🚨 THE WAIT IS OVER — AND SO IS THE SALE. 🛑
+The Ineffable HUB Plus offer has officially ended! 💥
+
+To everyone who grabbed the deal — welcome to our family  🔥
+
+-------------------------
+
+ID: 858
+DATE: 2025-08-01 14:07:29+00:00
+‼️ THE END OF CUSTOMIZATION CHAOS IS HERE ‼️
+
+Tired of juggling a dozen apps for icons, another for widgets, and endlessly hunting for the perfect wallpaper? The search is over. The fragmentation ends today.
+
+After months of sneak peeks, revolutionary feature drops, and non-stop development, we are proud to launch the definitive toolkit for every Android enthusiast:
+
+✨ Ineffable Hub v2.0.0 is LIVE! ✨
+
+This isn't just an update. We've unified all our groundbreaking, "world-first" tools into one seamless, powerful, and unmatched command center for your device.
+
+💠 [What's inside](https://t.me/ineffablehub/238) ? 💠
+
+-------------------------
+
+ID: 859
+DATE: 2025-08-01 14:07:29+00:00
+🔥 WHAT'S INSIDE THE v2.0.0 ARSENAL? 🔥
+
+🌌 THE ULTIMATE ICON UNIVERSE
+We didn’t just add icon tools; we built an entire ecosystem to solve every icon-related headache you've ever had.
+
+* IconEngine 2.0: Remember the painful ritual of manually generating filters and signing APKs in MT Manager? Say goodbye to that mess. Our custom native bridge and built-in compiler let you generate a fully signed icon pack in ONE CLICK.
+
+* World's-First IPS Converter: Tired of Icon Pack Studio exports only working on Nova or Smart Launcher? Our revolutionary tool converts ANY exported IPS pack into a universal icon pack that works on EVERY launcher—even stock! No more limits.
+
+* Icon Assigner: You know the pain: a pack has 800 icons, but only 80 of your apps get themed. We hate that too. The Assigner lets you manually apply unused icons to your unthemed apps. No more wasted icons, no more blank spots.
+
+* Pack Editor: Need to add or replace one icon? Don't rebuild the entire pack! Our Pack Editor lets you make changes to existing packs instantly. No more headaches, just efficient editing.
+
+* Icon Repo & Smart Mapper: Stop hunting for icons on Telegram. Our repo is a centralized collection of unique icons. Better yet, let our Smart Mapper auto-assign the best matching icons to your apps, saving you hours of manual work.
+
+🛠️ THE LEGENDARY KUSTOM TOOLKIT (KWGT & KLWP)
+For the true power users.
+
+* KWGT Extractor Engine: Stop installing 69 different apps just for a few widgets. The Extractor hunts down every single widget lurking inside your installed apps and dumps them directly into your KWGT library. Save space, save time, and end the widget clutter for good.
+* 🚨 A Note on the Extractor: This tool is powerful. It was built for convenience, not piracy. Please, please respect the hard work of other developers and do not use this feature on paid apps.
+
+🎨 A COMPLETE ARSENAL OF CONTENT & TOOLS
+Beyond the flagships, the Hub is packed with everything else you need.
+
+* Wallpapers Galore: 4100+ stunning 4K Wallpapers, 250+ Anime Live Wallpapers, and 107 iOS-like Depth Wallpapers.
+* Fonts & Font Modules: Over 685 fonts with a powerful engine (Android 10-16).
+* Full Setups: Complete KWGT home setups and themes ready to go.
+* Mockup Tool: Create stunning device mockups to showcase your setups, and even extract templates from other APKs.
+* System Styling: Iconify configs for QS headers, layout tweaks, and 1100+ aesthetic Profile Pictures.
+### 💸 GET INEFFABLE HUB v2.0.0 NOW! 💸
+
+~~🎉 LAUNCH PRICE: ₹250 / $2.99~~ ( Expired on 1 Aug ) 
+🛍️ (Original Price: ₹400 / $4.99)
+
+HOW TO BUY:
+Send a direct message (DM) to @ineffabletg on Telegram.
+
+PAYMENTS ACCEPTED:
+* 🇮🇳 India: UPI
+* 🌍 International: PayPal
+
+✅ One-time purchase
+✅ Lifetime access
+✅ Offline-ready
+✅ Exclusive updates & features
+
+Have questions? Ask @ineffabletg directly or tag us in our groups.
+
+JOIN OUR COMMUNITY:
+* Update Channels: @ineffablehub, @flexify_updates
+* Discussion Group: @flexify_discussion
+
+Thank you for being part of this journey. Now, go create something truly ineffable.
+
+[Download and update now](https://t.me/c/2624096603/8985/9747) 🔗
+( For paid users only ) 
+
+#IneffableHub #IneffableHubV2 #AndroidCustomization #LaunchDay #IconEngine #KWGT #KLWP #IconPack #AndroidMods #TechLaunch
+
+-------------------------
+
+ID: 860
+DATE: 2025-08-04 08:46:26+00:00
+✨ **FitX (BETA)– The Ultimate Fitness Companion** ✨
+
+Empower your fitness journey with FitX!  
+Built with ❤️ using Flutter, FitX is designed for all—beginners to pros.
+
+**What’s inside?**
+🏋️‍♂️ Set & complete your fitness goals  
+📊 Instantly view analytics & progress  
+🎵 Inbuilt music player: switch between Glass & A13 styles—no need to leave the app!  
+🌗 Themes: Dark, Light, and auto System theme  
+📅 Smart Scheduler (coming soon)  
+🏆 Challenges & Achievements (coming soon)  
+🤝 Connect with the community  
+🖌 Material You UI (Material 3)
+
+
+**Built with:**  
+🧩 Flutter | 💡 Dart | 🎨 Material 3
+
+**Download Now!**  
+🌐 GitHub: [FitX on GitHub](https://github.com/Bhanu7773-dev/FIT-X-Releases)
+📢 Telegram: [@fitx_updates](https://telegram.me/fitx_updates)
+👨‍💻 By: [@darkdevil7773](https://telegram.me/darkdevil7773)
+
+Special thanks to [@ineffabletg ](https://telegram.me/ineffabletg)& [@darkx_dev](https://telegram.me/darkx_dev) for inspiration!_
+
+-------------------------
+
+ID: 871
+DATE: 2025-08-06 03:14:14+00:00
+🚀 App Update! 🚀
+
+New Features:
+
+    ✨ Exercises are now sorted by specific training types for a more customized experience.
+    🎵 In the Music tab, you can now:
+        Add tracks to a Blacklist to skip unwanted songs.
+        Mark songs as Favorites for quick access during workouts.
+
+Bug Fix:
+
+    📊 Time-based exercise graph now works correctly! See your actual progress for time-based workouts in the weekly stats.
+
+Update the app now to enjoy these improvements and keep crushing your goals! 💪🎶
+
+⚠️Caution:- Please Update the App dont uninstall old and install new it may loose ur progress data its stored in internal storage and use same package which u used before like if u used arm64-v8a then use the same (soon ill implement online data storing and user login untill then adjust)
+
+Thank You
+
+[Download](https://github.com/Bhanu7773-dev/FIT-X-Releases/releases/tag/v1.0.0-production)
+
+#appupdate #fitness #newfeatures #bugfix
+
+-------------------------
+
+ID: 872
+DATE: 2025-08-06 14:01:58+00:00
+🚀 Fit-X App Update! 🚀
+
+✨ We’ve just rolled out a fresh update for Fit-X:
+
+    🌊 New wavy animated login page for a modern & motivating vibe!
+    🔐 Google login for faster, secure sign-in.
+    ☁️ Exercise data now syncs with the cloud – your progress is safe and accessible anywhere!
+    🛠 Minor bug fixes and polish for a smoother experience.
+
+Update now and keep smashing your fitness goals! 💪
+
+[Dowload](https://github.com/Bhanu7773-dev/FIT-X-Releases/releases/tag/v1.0.2)
+
+updates:- @fitx_updates
+
+#FitX #AppUpdate #Fitness #GoogleLogin #CloudSync #StayMotivated
+
+-------------------------
+
+ID: 873
+DATE: 2025-09-09 14:33:50+00:00
+Total launcher anyone? Maybe no...
+
+-------------------------
+
+ID: 874
+DATE: 2025-09-16 18:33:40+00:00
+🌌 PlayWaves — Your Galaxy of Music 🚀
+
+⚠️ **Beta Disclaimer:**  
+PlayWaves is in beta! This isn’t the final product—features and visuals may change. Your feedback helps us improve!
+
+Experience music like never before. PlayWaves combines a stunning animated galaxy theme with high-quality streaming and full personalization.
+
+• Stream in ultra-clear 320kbps 🎶  
+• Animated galaxy UI, wave effects, and a glass mini player 🦋  
+• Download tracks for offline listening ⬇️
+• Synced Lyrics (swipe cover)  
+• Playlists and favorites synced in the cloud 🔄  
+• Like songs to access them anywhere ❤️  
+• Customize colors and apply stylish presets 🎨  
+• Set streaming and download quality ⚙️  
+• Secure Google login 🔑  
+• Real-time listening stats 📊  
+
+Why PlayWaves?
+• Personalize your vibe  
+• Sync across your devices  
+• Enjoy stunning cosmic visuals  
+• Control your audio and downloads
+
+Ready for a new music journey? Download PlayWaves and explore the galaxy of sound! 🌠
+
+[Download](https://playwaves.vercel.app/)
+
+#PlayWaves #Beta #MusicApp #GalaxyTheme #Streaming
+
+-------------------------
+
+ID: 883
+DATE: 2025-09-20 07:05:52+00:00
+🎉 New Update Available!
+We’ve made some important improvements:
+
+Fixed a bug on the Welcome Page
+
+Added support for OTA (Over-the-Air) updates for smoother, faster upgrades
+
+Update now to enjoy the best experience with PlayWaves!
+
+[Download](https://github.com/Bhanu7773-dev/PlayWaves-Releases/releases/tag/v1.0.1)
+
+-------------------------
+
+ID: 886
+DATE: 2025-09-21 08:11:36+00:00
+🚀 PlayWaves Update Alert!
+
+🎨 New Feature: You can now change your app launcher icon right from PlayWaves! Make your home screen match your style.
+
+✨ Extra Fun: Got a cool icon idea? Submit your own icon to the dev and it might get added for everyone to use!
+
+📲 Update now and personalize your PlayWaves experience!
+
+Update available at PlayWaves app
+
+-------------------------
+
+ID: 888
+DATE: 2025-10-20 05:05:53+00:00
+🎆✨ Happy Diwali, Everyone! ✨🎆
+
+Wishing you all a very Happy and Prosperous Diwali!
+May this festival of lights fill your homes with joy, your hearts with love, and your lives with success and positivity. 🌟
+
+Let’s continue to spread light, kindness, and inspiration—both in our work and in our lives.
+Have a safe, joyful, and sparkling celebration with your loved ones! 🪔💫
+
+Happy Diwali once again! 💥
+
+-------------------------
+
+ID: 889
+DATE: 2025-11-25 16:16:21+00:00
+Yoooo, okay, real talk. I am SO sorry for ghosting y'all on the updates 😭. The tea is, I recently leveled up and became a government employee, which sounds major, but honestly, my schedule is now 💯 chaotic. Finding time to work on apps felt impossible. My bad! 🙏
+
+But peep this: I hustled and managed to drop a MASSIVE update for you!
+
+We're talking 1300 brand new, fire wallpapers just hit the app. That's a whole vibe shift for your phone, for real.
+
+Thanks for not unfollowing me during the hiatus. Your patience is literally the best!
+
+✨ Update the app now, get your phone looking fresh! ✨
+
+-------------------------
+
+ID: 890
+DATE: 2025-11-25 16:16:21+00:00
+🚨 NEW UPDATE ALERT! Ineffable Hub+ 🤩
+Stop scrolling, the 👑 of custom is back with a massive glow-up. Get ready to flex! ✨
+
+🔥 The Tea: What's New?
+
+ * 1300+ new walls just dropped! Yes, you read that right. Your phone is about to be looking SNATCHED. 💅
+ * We sorted all the vibes into 20 premium categories so you can find your aesthetic fast. 🔎
+
+🖼️ WALLPAPER VIBE CHECK 
+
+| Anime 🍥 | 110 |
+| Art 🎨 | 145 |
+| Blur 🌫️ | 55 |
+| Character 🧑‍🎤 | 65 |
+| Colors 🌈 | 53 |
+| DBZ 🐉 | 56 |
+| DMC 😈 | 51 |
+| Forts 🏰 | 50 |
+| Galaxy 🌌 | 61 |
+| Games 🎮 | 58 |
+| Humandroid 🤖 | 57 |
+| Illustration 🖍️ | 63 |
+| Islands 🏝️ | 53 |
+| KaijuNo8 🦖 | 50 |
+| MHA 💪 | 49 |
+| Mountains ⛰️ | 65 |
+| Nothing 🖤 | 56 |
+| Redemption ✨ | 50 |
+| Valorant 🎯 | 67 |
+| Waifu2 💖 | 103 |
+
+> NO CAP! The update hits automatically, so you're already set. No need to download again! ✅
+> 
+
+HOW TO BUY:
+Send a DM to @ineffabletg on Telegram.
+
+📲 Join the Flex
+ * Updates Channel: @ineffablehub
+ * More Updates: @flexify_updates
+ * Chat: @flexify_discussion
+
+-------------------------
+
+ID: 892
+DATE: 2025-11-26 04:38:13+00:00
+💰 **PENNYWISE - Your Personal Finance Companion**
+
+Take control of your money with PennyWise, a beautiful and intuitive expense tracking app designed for the modern user.
+
+✨ **KEY FEATURES**
+
+📊 **Smart Analytics**
+
+- Visual pie charts showing spending by category
+- Track daily spending trends
+- Understand where your money goes
+
+💸 **Transaction Management**
+
+- Quick add income & expenses
+- Custom categories
+- Edit or delete transactions easily
+- Complete transaction history
+
+🎯 **Budget Tracking**
+
+- Set monthly spending limits
+- Real-time progress indicators
+- Stay on top of your finances
+
+📱 **Beautiful Experience**
+
+- Stunning dark theme with gradients
+- Smooth animations
+- Multi-currency support (₹, $, €, etc.)
+
+📤 **Data Export**
+
+- Export to CSV format
+- Generate PDF reports
+
+🔒 **Privacy & Security**
+
+- 100% offline
+- Your data stays on your device
+- No ads
+
+📥 **DOWNLOAD NOW**
+
+🌟 Open Source on GitHub
+👉 [DOWNLOAD](http://github.com/Bhanu7773-dev/PennyWise)
+
+Start tracking, budgeting, and prospering today! 🚀
+
+#PennyWise  #ExpenseTracker #MoneyManagement #Flutter #Android #OpenSource
+
+-------------------------
+
+ID: 899
+DATE: 2025-11-29 15:15:21+00:00
+🚀 **DevHub: The Ultimate Developer Toolkit is Here!**
+
+Announcing **DevHub**, an open-source, offline utility app for **Android & Linux**. Replace random websites with one privacy-focused app.
+
+🔥 **What’s Inside? (20+ Tools)**
+
+🎨 **Design & Colors**
+• **Website Color Extractor (Beta)**: Extract colors from any URL.
+• **Image Color Extractor**: Get palettes from images.
+• **Font Pairs** : Discover typography combos (10).
+
+🛠 **Converters & Formatters**
+• **JSON <> YAML/XML**: Instant conversion.
+• **Formatter Suite**: JSON, SQL, XML, CSS.
+• **Number Base**: Binary, Octal, Hex.
+
+⚡️ **Essentials**
+• **Regex Tester**: Test patterns in real-time.
+• **Mock Data**: Generate fake users/data.
+• **Encoders**: Base64, JWT, URL.
+
+👇 [Download ](https://github.com/Bhanu7773-dev/DevHub/tree/v1.0.0)
+
+#DevHub #OpenSource #Flutter #Linux #Android
+
+-------------------------
+
+ID: 908
+DATE: 2025-12-02 06:19:13+00:00
+🚀 PennyWise (Beta) – Master Your Money
+
+✨ Key Features: 
+
+📩 Auto SMS Expense Tracking (Beta) 
+
+📊 Visual Analytics & Interactive Charts 
+
+💰 Smart Budgeting & Financial Goals 
+
+🤝 Loan Manager (Track Lent/Borrowed) 
+
+🔐 Biometric Security Lock (Face/Fingerprint) 
+
+💱 Real-time Currency Converter
+
+🌑 Premium Dark Mode Interface
+
+👨🏻‍🔧 OTA updates
+
+⚠️ Beta Notice: 
+
+🐛 This is a pre-release version 🛠 You may encounter minor bugs 📝 Your feedback is highly appreciated
+
+📲 Installation Guide (Important): 
+
+🛡 Google Play Protect may flag this app ✅ The app is 100% Safe & Harmless and disable the playprotect to install this app then re-enable
+
+[DOWNLOAD](https://github.com/Bhanu7773-dev/PennyWise/tree/main)
+
+#PennyWise #Finance #Beta #Flutter #OpenSource
+
+-------------------------
+
+ID: 916
+DATE: 2025-12-03 08:27:50+00:00
+✨ Introducing Prism: The Ultimate Animated Weather Experience! 🌦
+
+Get ready to experience weather like never before! Prism is a stunning, open-source weather app built with Flutter that brings your forecast to life with immersive animations and a premium glassmorphism design.
+
+🔥 Key Features:
+
+- Dynamic Backgrounds: Watch the app come alive with animations for Sunrise, Sunset, Rain, and more! 🌅⛈
+
+- Glassmorphism UI: Sleek, modern, and visually satisfying. 💎
+
+- Real-Time Accuracy: Precise weather data for your exact location. 📍
+
+- Global Search: Check the weather anywhere in the world. 🌍
+
+- Detailed Insights: Temperature, humidity, wind speed, and comprehensive forecasts. 🌡
+
+- Customizable: Switch between Celsius and Fahrenheit with ease. ⚙️
+
+👨‍💻 Developer: Built with ❤️ by Bhanu 📩 Contact: @darkdevil7773
+
+🚀 Try it out & Contribute: Check out the code and star the repo on GitHub! 🔗
+
+[Download](https://github.com/Bhanu7773-dev/Prism)
+
+#Flutter #WeatherApp #OpenSource #UIUX #MobileDev #Prism
+
+-------------------------
+
+ID: 924
+DATE: 2025-12-12 07:06:16+00:00
+**Introducing Riceify **✨
+
+- A standalone theming engine made to easily Customise your Android devices running Android 12-15 AOSP or Pixel Stock. Its primarily focused on customising your Android UI like QS Panel, Lockscreen, Icons and much more. 
+
+Developer: @cypher022
+[Join Here ✨](https://t.me/Riceify)
+
+-------------------------
+
+ID: 926
+DATE: 2025-12-25 05:31:33+00:00
+Merry Christmas, Flexify Community! 🎄❄️
+
+Wishing you all a season filled with joy, creativity, and positive vibes. Thank you for being such an amazing part of Flexify — your energy and support truly make this community special.
+
+Have a wonderful Christmas and a powerful start to the New Year! ☺️
+
+-------------------------
+
+ID: 927
+DATE: 2026-01-23 05:24:12+00:00
+**⭐️⭐️V**asant Panchami Special Giveaway ⭐️⭐️
+
+[__Demo of true liquid 🫟 glass app__](https://t.me/TrueLiquidGlass/15)
+
+We are dropping tons of code of 
+[**True Liquid Glass App**](https://play.google.com/store/apps/details?id=com.pau.liqglass)
+
+In collaboration with [**__True Liquid Glass Team❤️__**](https://t.me/TrueLiquidGlass)
+
+also Join [True Liquid Glass Official channel](https://t.me/TrueLiquidGlass/15) for future updates & giveaways.
+
+✨Giveaway ✨ Time Dot 15:00 pm onwards here [(ORION_App_Store)](https://t.me/Orionzindahai)
+🍁 Happy Basant Panchami 🍁
+
+Also winners of the giveaway don't forget to review the app on the playstore & share ss here too..
+We will appreciate your efforts and do further giveaways in future based on this process.
+
+🍁🍁🍁🍁🍁🍁🍁🍁
+
+-------------------------
+
+ID: 928
+DATE: 2026-01-26 04:30:57+00:00
+Happy Republic Day 🇮🇳
+
+-------------------------
+
+ID: 930
+DATE: 2026-01-27 14:09:54+00:00
+[✨Giveaway ✨] Time : 21:00 pm(today)
+
+__We do not use bots for giveaways Come Fast Serve first .__
+
+**WE ARE GIVING AWAY TONS OF CODES.**
+
+[Liquid Glass For KLWP](https://play.google.com/store/apps/details?id=com.liquidglass.klwp)
+
+Get fully customizable glass effect directly on your homescreen using the preset
+
+Transform your Android device with stunning liquid and frosted glass effects inspired by premium design aesthetics. This professional KIWP template collection delivers two exquisite presets featuring the coveted liquid glass effect and sophisticated frosted glass styling, both fully customizable to match your personal taste.
+
+✅
+Rules of the giveaway: Join these channels 
+
+[**ORION_App_Gallery**](https://t.me/Orionzindahai)**
+**[**ORION_App_Gallery_Discussion**](https://t.me/orionbhai)
+[**True_Liquid_Glass**](https://t.me/TrueLiquidGlass)
+
+Review app on the playstore.
+
+⭐️ [Last Giveaway Link Here](https://t.me/Orionzindahai/2462) ⭐️
+
+-------------------------
+
+ID: 931
+DATE: 2026-02-01 05:17:44+00:00
+🧪 Looking for Android App Testers (Play Store)
+I need 12 testers for 14 days to complete Google Play closed testing.
+📱 What you need to do:
+• Install the app
+• Keep it installed for 14 days
+• Maybe open it once in a while
+📧 Important:
+Send me your Gmail ID to @ineffabletg (the one linked to Play Store), because testing is invite-only.
+If you want to help and get early access, DM me your Gmail.
+Thanks for saving my sanity 🙏
+
+-------------------------
+
+ID: 932
+DATE: 2026-03-02 09:17:29+00:00
+🚀 VORTEX v1.0.0-beta is LIVE! 🚀
+
+"Unleash the speed of seamless sharing." ⚡️
+
+Whether you're moving massive documents, high-res photos, or heavy videos, Vortex is built to handle it all without breaking a sweat.
+
+What to expect in v1.0.0-beta: 💨 Lightning-Fast Transfers: No more staring at loading bars. 🎨 Modern UI: A stunning, deep blue and cyan interface that feels premium. 🔒 Seamless & Secure: Your files, moved safely.
+
+Since this is our beta release, your feedback is super important. Try it out, break things, and let me know what features you want to see next! adn what are the bugs.
+
+📥 [Download Now](https://github.com/Bhanu7773-dev/Vortex_releases) 💬 Drop your feedback in the comments!
+
+Special thanks to @OM3RSUSIN for  multi channel idea and repo.
+
+NOTE:- Its a BETA release so it could run in some devices and may crash in some devices so if any crash happens do share android version  with device name or linux logs and name for future fix. source is rn private will opensource after full developement.
+
+— Built with 🩵 by Dark (@darkdevil7773).
+
+-------------------------
+
+ID: 934
+DATE: 2026-03-12 03:37:10+00:00
+I’m preparing to launch Ineffable Hub on Google Play and need 12 testers for a 14-day closed test.
+📱 What you need to do:
+• Install the app from Play Store
+• Keep it installed for 14 days
+• Open it occasionally and explore
+📧 Important:
+Closed testing is invite-only, so I need your Gmail linked to the Play Store.
+Send your Gmail ID to @ineffabletg to join the test.
+🚀 Testers will get early access to Ineffable Hub and future apps.
+Thanks to anyone willing to help!
+
+
+Join testing group 
+https://t.me/+4LIq9UjvaYk2NDc1
+
+-------------------------
+

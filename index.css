@@ -460,3 +460,126 @@ main {
         height: 240px;
     }
 }
+/* Modal System */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+    background: #111;
+    border: 1px solid var(--border-color);
+    max-width: 900px;
+    width: 100%;
+    border-radius: 40px;
+    position: relative;
+    padding: 60px;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: modalSlideIn 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes modalSlideIn {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-close {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: var(--transition-smooth);
+}
+
+.modal-close:hover {
+    background: var(--accent-orange);
+    border-color: var(--accent-orange);
+}
+
+.modal-header {
+    margin-bottom: 30px;
+}
+
+.modal-tag {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.modal-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.modal-body {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ccc;
+    white-space: pre-wrap;
+}
+
+.modal-links {
+    margin-top: 50px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.modal-btn {
+    padding: 14px 30px;
+    border-radius: 100px;
+    background: #fff;
+    color: #000;
+    font-weight: 800;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-btn:hover {
+    transform: scale(1.05);
+    background: var(--accent-orange);
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .modal-content {
+        padding: 30px;
+        border-radius: 24px;
+    }
+    .modal-title {
+        font-size: 2rem;
+    }
+}

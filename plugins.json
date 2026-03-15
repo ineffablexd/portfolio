@@ -1,0 +1,32 @@
+[
+    {
+        "id": "4844",
+        "name": "Auto Layout Generator",
+        "description": "Professional cartographic layout automation tool designed for automating professional map layouts. It handles complex coordinate transformations to ensure valid rendering of map extents, grids (WGS84), and scale bars. Key features include adaptive scale units (switches between meters and km), dynamic 'North' labels, automated legend synchronization, and a sleek progress-tracking UI. Developed to streamline cartographic workflows for GIS professionals, ensuring stable and aesthetically pleasing map outputs every time.",
+        "icon": "fa-map"
+    },
+    {
+        "id": "4842",
+        "name": "DEM Resample Interpolator",
+        "description": "Professional DEM resampling tool for high-resolution terrain analysis using Bilinear, Bicubic, and Lanczos interpolation methods. It supports three high-quality interpolation algorithms: Bilinear (smooth gradients, ideal for general terrain), Bicubic (sharper, higher-order, suited for DEM upsampling), and Lanczos (sinc-based, best quality for significant resolution increases). The plugin includes a built-in method description panel so users understand how each algorithm works and when to use it, a live progress bar, and error handling. Developed for GIS professionals in power transmission, infrastructure, and terrain analysis workflows.",
+        "icon": "fa-mountain"
+    },
+    {
+        "id": "4800",
+        "name": "Smart Dynamic Route Analyser",
+        "description": "Real-time dynamic route analysis tool for QGIS that calculates vertex angles and segment lengths in meters using automatic CRS detection and UTM projection handling. Dynamically updates vertex angles and segment distances in real time when geometry is modified. Automatically handles projected and geographic coordinate systems using intelligent UTM reprojection. Designed for engineering workflows and transmission line route validation.",
+        "icon": "fa-route"
+    },
+    {
+        "id": "4799",
+        "name": "Tower Spotter",
+        "description": "Generates tower polygons at each vertex of LineString layers or imported KML files. Automatically performs dynamic UTM reprojection for accurate meter-based radius calculations. Output can be exported as Google Earth compatible KML (WGS84). Tower Spotter creates tower footprint polygons for towers in transmission line and infrastructure planning workflows. Designed for engineering use cases requiring accurate tower spotting from geographic CRS layers. Supports customizable radius, polygon sides, and colors.",
+        "icon": "fa-tower-broadcast"
+    },
+    {
+        "id": "4841",
+        "name": "Viewshed Analyzer",
+        "description": "Advanced batch viewshed and point-based visibility analysis tool with cumulative mapping and curvature correction. Designed for engineering and transmission line workflows. Includes cumulative mapping, earth curvature correction, and batch processing capabilities.",
+        "icon": "fa-eye"
+    }
+]

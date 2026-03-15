@@ -72,7 +72,7 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
             <!-- Stats -->
             <section class="stats-grid reveal" id="experience">
               <div class="stat-item">
-                    <h2>+15</h2>
+                    <h2>+23</h2>
                     <p>ROMs </p>
                 </div>
                 <div class="stat-item">
@@ -99,11 +99,11 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
                     </div>
                     <div class="icon-arrow"><i class="fas fa-arrow-right"></i></div>
                 </a>
-                <a href="projects.html" class="f-card projects lime">
+                <a href="plugins.html" class="f-card projects lime">
                     <div>
-                        <i class="fas fa-project-diagram" style="font-size: 2.22rem; margin-bottom: 25px;"></i>
-                        <h3>Detailed Projects<br>Overview</h3>
-                        <p>A collection of my work in engineering and code.</p>
+                        <i class="fas fa-layer-group" style="font-size: 2.22rem; margin-bottom: 25px;"></i>
+                        <h3>Qgis<br>plugins</h3>
+                        <p>Advanced geospatial tools for professional map automation and terrain analysis.</p>
                     </div>
                     <div class="icon-arrow" style="position: absolute; bottom: 35px; right: 35px;"><i class="fas fa-arrow-right"></i></div>
                 </a>
@@ -117,7 +117,7 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
                 <a href="roms.html" class="f-card roms purple">
                     <div>
                         <i class="fas fa-microchip" style="font-size: 2.22rem; margin-bottom: 25px;"></i>
-                        <h3>ROMS Overview</h3>
+                        <h3>ROMS Archive</h3>
                     </div>
                     <div class="icon-arrow" style="width: 32px; height: 32px; font-size: 0.8rem;"><i class="fas fa-arrow-right"></i></div>
                 </a>
@@ -128,33 +128,14 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
                 <h2>Recent<br>Projects</h2>
             </section>
 
-            <div class="projects-list">
-                <!-- Project 1 -->
-                <article class="project-item reveal">
-                    <div class="project-meta">
-                        <h3>NajmAI</h3>
-                        <p>SaaS Framer Template</p>
-                    </div>
-                    <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
-                </article>
+            <div class="projects-list" id="recent-projects-list">
+                <!-- Projects will be loaded dynamically here -->
+            </div>
 
-                <!-- Project 2 -->
-                <article class="project-item reveal">
-                    <div class="project-meta">
-                        <h3>Damas</h3>
-                        <p>Creative Portfolio</p>
-                    </div>
-                    <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
-                </article>
-
-                <!-- Project 3 -->
-                <article class="project-item reveal">
-                    <div class="project-meta">
-                        <h3>Faseelh</h3>
-                        <p>E-commerce Solution</p>
-                    </div>
-                    <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
-                </article>
+            <div style="text-align: center; margin-top: 40px; margin-bottom: 80px;" class="reveal">
+                <button id="load-more-btn" class="social-btn" style="width: auto; border-radius: 12px; padding: 12px 40px; border: 1px solid var(--border-color); cursor: pointer; display: none;">
+                    <i class="fas fa-plus"></i> Load More Projects
+                </button>
             </div>
 
             <!-- Contact Section Placeholder -->
@@ -172,6 +153,21 @@ Engineer and developer working with code, Android customization, QGIS plugins, a
 
         </div>
     </main>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="close-modal-btn">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <span class="modal-tag" id="modal-tag"></span>
+                <h2 class="modal-title" id="modal-title"></h2>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+            <div class="modal-links" id="modal-links"></div>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer style="text-align: center; padding: 100px 0; color: var(--text-secondary); font-size: 0.9rem;">

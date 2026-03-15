@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROMS Archive | Ineffable</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+    <style>
+        :root {
+            --accent-orange: #ff7b00;
+            --accent-lime: #b5e61d;
+            --bg-darker: #0a0a0a;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --text-dim: #999;
+        }
+
+        body {
+            background-color: var(--bg-darker);
+        }
+
+        .terminal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 25px;
+        }
+
+        .terminal-card {
+            background: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            font-family: 'Courier New', Courier, monospace;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+        }
+
+        .terminal-card:hover {
+            border-color: var(--accent-orange);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5), 0 0 20px rgba(255, 123, 0, 0.1);
+        }
+
+        .terminal-header {
+            background: #1a1a1a;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .dot { width: 10px; height: 10px; border-radius: 50%; opacity: 0.8; }
+        .red { background: #ff5f56; }
+        .yellow { background: #ffbd2e; }
+        .green { background: #27c93f; }
+
+        .terminal-body {
+            padding: 24px;
+            color: #ececec;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .terminal-body .cmd { color: var(--accent-orange); font-weight: 700; display: block; margin-bottom: 5px; opacity: 0.9; }
+        .terminal-body .sep { color: #333; margin: 12px 0; border-bottom: 1px dashed #222; padding-bottom: 8px; font-weight: bold; letter-spacing: 2px; }
+        .terminal-body .label { color: var(--accent-lime); font-weight: bold; margin-right: 8px; }
+        .info-row { margin-bottom: 4px; border-left: 2px solid transparent; transition: 0.3s; }
+        .info-row:hover { border-left-color: var(--accent-lime); padding-left: 8px; color: #fff; }
+
+        .terminal-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            color: #ddd;
+            padding: 8px 16px;
+            font-size: 0.75rem;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: 800;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terminal-btn:hover {
+            background: var(--accent-orange);
+            color: #000;
+            border-color: var(--accent-orange);
+            transform: scale(1.05);
+        }
+
+        /* Modal Styles */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.95);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(15px);
+            padding: 20px;
+        }
+
+        .modal.active { display: flex; }
+
+        .modal-content {
+            background: #0f0f0f;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            max-width: 850px;
+            width: 100%;
+            max-height: 90vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+        }
+
+        .modal-body {
+            overflow-y: auto;
+            flex-grow: 1;
+            padding-right: 10px;
+        }
+
+        .modal-body pre {
+            white-space: pre-wrap;
+            color: #ccc;
+            line-height: 1.8;
+            font-size: 0.95rem;
+            background: rgba(0,0,0,0.4);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            font-family: 'Fira Code', 'Courier New', monospace;
+        }
+
+        /* Custom Header Styles */
+        .header-spec-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 30px;
+            margin-top: 40px;
+            max-width: 800px;
+            font-family: monospace;
+        }
+
+        .spec-line { margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; }
+        .spec-line i { color: var(--accent-orange); margin-top: 4px; }
+        .spec-tag { background: #222; color: var(--accent-lime); padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; border: 1px solid #333; }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; transition: 0.3s; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent-orange); }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Navigation -->
+    <nav class="nav-container">
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+            <li><a href="index.html#projects"><i class="fas fa-folder-open"></i></a></li>
+            <li><a href="devinfo.html"><i class="fas fa-user"></i></a></li>
+            <li><a href="roms.html" class="active"><i class="fas fa-microchip"></i></a></li>
+            <li><a href="apps.html"><i class="fas fa-mobile-alt"></i></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="content-area" style="width: 100%; max-width: 1300px; margin: 0 auto; padding: 120px 20px;">
+            <section class="reveal">
+                <h1 style="font-size: clamp(3rem, 10vw, 6rem); font-weight: 900; line-height: 0.8; margin-bottom: 30px; letter-spacing: -3px; text-transform: uppercase;">
+                    ROM <span style="color: var(--accent-orange);">DATABASE</span>
+                </h1>
+                
+                <div class="header-spec-card">
+                    <div class="spec-line" style="font-size: 1.2rem; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                        <i class="fas fa-code-branch"></i> Custom ROMs for RM6785
+                    </div>
+                    <div class="spec-line">
+                        <i class="fas fa-microchip"></i> <span>Dedicated to <strong>4GB RAM</strong> users. Minimal & optimized for peak performance.</span>
+                    </div>
+                    <div class="spec-line">
+                        <i class="fas fa-mobile-alt"></i> 
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                            <span class="spec-tag">Realme 6 / 6i / 6s</span>
+                            <span class="spec-tag">Realme 7</span>
+                            <span class="spec-tag">Narzo 20 Pro</span>
+                            <span class="spec-tag">Narzo 30 4G</span>
+                        </div>
+                    </div>
+                    <div class="spec-line" style="margin-top: 20px; color: var(--text-dim); font-size: 0.85rem;">
+                        > Found 23 release(s) in local registry... Ready for deployment.
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="reveal" style="margin-top: 80px;">
+                <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--accent-orange); margin-bottom: 30px; border-left: 5px solid var(--accent-orange); padding-left: 20px; font-family: monospace; letter-spacing: -1px;">
+                    BEAST ROMS ⚡
+                </h2>
+                <div class="terminal-grid">
+        
+                    <!-- Post ID: 111 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:111</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 111</span>
+                            <div class="sep">--- [ LINEAGEOS 20 EXP ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 24-Apr-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/96" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/93?single&comment=41026" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-111')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 81 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:81</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 81</span>
+                            <div class="sep">--- [ ARROWOS 13.1 EOL2.1 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 14-March-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/68" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="None" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-81')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 57 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:57</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 57</span>
+                            <div class="sep">--- [ CRDROID 9.20 EOL 2.0 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 10-March-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/58" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/57?single&comment=3477" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-57')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            </div></section>
+            <section class="reveal" style="margin-top: 80px;">
+                <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--accent-orange); margin-bottom: 30px; border-left: 5px solid var(--accent-orange); padding-left: 20px; font-family: monospace; letter-spacing: -1px;">
+                    ANDROID 15
+                </h2>
+                <div class="terminal-grid">
+        
+                    <!-- Post ID: 36 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:36</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 36</span>
+                            <div class="sep">--- [ VOLTAGE OS 4.2 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 15.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 24-Feb-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/37" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuildschat/1642?single" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-36')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 25 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:25</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 25</span>
+                            <div class="sep">--- [ CRDROIDOS 11.2 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 15.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 19-Feb-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/25?single&comment=492" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/25?single&comment=459" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-25')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 11 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:11</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 11</span>
+                            <div class="sep">--- [ LINEAGEOS 22.1 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 15.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 16-Feb-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/12" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/11?single&comment=140" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-11')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 3 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:3</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 3</span>
+                            <div class="sep">--- [ RUI2
+
+MISTOS ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 15</div>
+                            <div class="info-row"><span class="label">DATE:</span> N/A</div>
+                            <div class="info-row"><span class="label">MAINT:</span> N/A</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="#" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="None" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-3')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            </div></section>
+            <section class="reveal" style="margin-top: 80px;">
+                <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--accent-orange); margin-bottom: 30px; border-left: 5px solid var(--accent-orange); padding-left: 20px; font-family: monospace; letter-spacing: -1px;">
+                    ANDROID 14
+                </h2>
+                <div class="terminal-grid">
+        
+                    <!-- Post ID: 147 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:147</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 147</span>
+                            <div class="sep">--- [ EVOLUTIONX 9.9.3 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 05-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/118" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/147?single&comment=59745" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-147')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 145 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:145</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 145</span>
+                            <div class="sep">--- [ PROJECT SAKURA 9.5 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 05-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/146" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/145?single&comment=59723" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-145')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 143 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:143</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 143</span>
+                            <div class="sep">--- [ PROJECT BLAZE 3.8 EOL ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 05-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/144" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/143?single&comment=59682" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-143')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 140 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:140</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 140</span>
+                            <div class="sep">--- [ LINEAGEOS 21 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 03-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/141" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/140?single&comment=57859" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-140')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 128 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:128</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 128</span>
+                            <div class="sep">--- [ CRDROID 10.13 EOL ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 27-Apr-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/129" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/128?single&comment=48086" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-128')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 122 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:122</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 122</span>
+                            <div class="sep">--- [ PROJECT INFINITY 1.7 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 27-Apr-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/124?single" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/122?single&comment=48061" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-122')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 117 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:117</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 117</span>
+                            <div class="sep">--- [ MATRIXXOS 10.12 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 14.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 26-Apr-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/119" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/117?single&comment=47200" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-117')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            </div></section>
+            <section class="reveal" style="margin-top: 80px;">
+                <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--accent-orange); margin-bottom: 30px; border-left: 5px solid var(--accent-orange); padding-left: 20px; font-family: monospace; letter-spacing: -1px;">
+                    ANDROID 13
+                </h2>
+                <div class="terminal-grid">
+        
+                    <!-- Post ID: 187 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:187</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 187</span>
+                            <div class="sep">--- [ LINEAGEOS
+
+LINEAGEOS 20 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 09-Jul-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/189?single" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="None" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-187')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 170 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:170</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 170</span>
+                            <div class="sep">--- [ ARROWOS 13.1 EXP ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 18-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> N/A</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/172" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="None" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-170')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 163 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:163</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 163</span>
+                            <div class="sep">--- [ SPARK OS EXP ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 13-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/164?single" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/163?single&comment=72553" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-163')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 160 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:160</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 160</span>
+                            <div class="sep">--- [ MIKU UI ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 13-May-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/161" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/160?single&comment=69776" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-160')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 106 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:106</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 106</span>
+                            <div class="sep">--- [ CRDROID ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 23-April-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/107" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/57?single&comment=3477" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-106')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 93 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:93</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 93</span>
+                            <div class="sep">--- [ LINEAGEOS 20 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 13-Apr-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/94?single" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/93?single&comment=41026" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-93')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 74 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:74</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 74</span>
+                            <div class="sep">--- [ ARROWOS 13.1 EOL2 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 13-March-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/74?single&comment=7254" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="None" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-74')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 69 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:69</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 69</span>
+                            <div class="sep">--- [ ARROWOS 13.1 EOL ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 13-March-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/70" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/69?single&comment=5627" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-69')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Post ID: 65 -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">PID:65</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="cmd">ineffable@rm6785:~$ info --id 65</span>
+                            <div class="sep">--- [ ARROWOS EXTENDED 13.1 ] ---</div>
+                            <div class="info-row"><span class="label">OS_V:</span> Android 13.0</div>
+                            <div class="info-row"><span class="label">DATE:</span> 11-March-2025</div>
+                            <div class="info-row"><span class="label">MAINT:</span> @ineffabletg (Vanilla)</div>
+                            <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                                <a href="https://t.me/ineffablebuilds/68" class="terminal-btn"><i class="fas fa-download"></i> DOWNLOAD</a>
+                                <a href="https://t.me/ineffablebuilds/65?single&comment=4602" class="terminal-btn"><i class="fas fa-image"></i> PREVIEW</a>
+                                <button class="terminal-btn" onclick="openModal('modal-65')"><i class="fas fa-list-ul"></i> CHANGELOG</button>
+                            </div>
+                        </div>
+                    </div>
+            </div></section>
+
+            <footer style="text-align: center; padding: 120px 0; color: var(--text-dim); font-size: 0.9rem; font-family: monospace;">
+                <div style="margin-bottom: 10px; color: #444;">----------------------------------</div>
+                [ END OF LOGS ] &bull; &copy; 2026 Ineffable &bull; RM6785 Builds
+            </footer>
+        </div>
+    </main>
+
+    <!-- Modals -->
+    
+    <div id="modal-111" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "LineageOS 20 exp"</span>
+                <button class="close-modal" onclick="closeModal('modal-111')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">LINEAGEOS 20 EXP LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on 5 March 2025 ASB
+• Sarcastic build with sus strings
+• Shipped with  4.14.318-neOliT ( Op kernel )
+• Ear piece speaker gain increased by +5db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+• Fixed call sound issue in JIO SIM for indian users
+• Increased touch sampling rates 
+• [Improved and kanged some touch and ram related modules for fluid like experience in 4gb](https://t.me/ineffablebuildschat/45664?single)
+• Improved TCP
+[Detailed tweaks with explanation](https://t.me/ineffablebuilds/111?comment=45659)
+
+📌 Recommendation
+✓ Highly recommend for those who wants butter like ui experience in 4gb ram
+✓ Beast for gaming
+Smoothness ++
+
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-81" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "ArrowOs 13.1 EOL2.1"</span>
+                <button class="close-modal" onclick="closeModal('modal-81')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">ARROWOS 13.1 EOL2.1 LOGS</h2>
+            <div class="modal-body">
+                <pre>For : Realme 6/6i(Indian)/6s/7/Narzo/Narzo 20 Pro/Narzo 30 4G [STABLE]
+
+• 👤 Maintainer: @ineffabletg 
+• 📌 Android version: 13.0
+• 🗓 Build date: 14-March-2025
+• 🔧 Based on:  JAN 2024 ASB 
+
+⚠️" Clean flash is necessary from old EOL builds " 
+
+Ram tests and graphs: Check post 
+
+Gaming ( same as eol 2 build ) 
+
+Final changelogs :
+
+• Blur disabled
+• Performance oriented build
+• Shipped with  4.14.318-neOliT ( Op kernel )
+
+• Fixed UI jitter while using built in screen recoder
+• Updated codecs ( audio mute issue fixed )
+• Updated Vendor & Sepolicy from Samar's trees
+• Kanged Launcher from ArrowOS-Extended ( As it has option to show memory usage in recent) 
+• Nuked system wide logs
+
+• Fixed DRM
+• Fixed Brightness values (kanged from samar's DT)
+• Added some props for better gaming + battery saving
+• Improved Smoothness</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-57" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "crDroid 9.20 EOL 2.0"</span>
+                <button class="close-modal" onclick="closeModal('modal-57')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">CRDROID 9.20 EOL 2.0 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Blur enabled
+• Give atleast 24hr to settle rom 
+• Shipped with  4.14.318-neOliT ( Op kernel ) 
+• ❌ KSU Next (Flash any KSU Next kernel).
+• Signed with private keys 
+• Battery + performance orientated ROM
+• **UI smooth as hell **
+• Force LTE CA support
+• Parallel space + Unlimited Google photos + Unlock higher fps + Integrity spoof support
+
+
+📌</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-36" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Voltage OS 4.2"</span>
+                <button class="close-modal" onclick="closeModal('modal-36')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">VOLTAGE OS 4.2 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Blur disabled 
+• Give atleast 48hr to settle rom 
+• Shipped 4.14.348-openela kernel 
+• ❌ KSU Next (Flash any KSU Next kernel).
+• Sandgapps support
+• Force LTE CA & Private DNS
+• Some Graphen OS features 
+
+🛠 [Extra tweaks for 4gb users ](https://t.me/ineffablebuilds/36?comment=1667)
+
+📌</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-25" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "CrdroidOs 11.2"</span>
+                <button class="close-modal" onclick="closeModal('modal-25')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">CRDROIDOS 11.2 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Blur disabled 
+• Give atleast 48hr to settle rom 
+• Shipped 4.14.348-openela kernel 
+• ❌ KSU Next (Flash any KSU Next kernel).
+
+⚙️ [Kernel 1](https://t.me/Roms_Kernels_Builds/558) | 
+
+🏷 -- For 4GB RAM users
+• 🤡Blur disabled 
+• ✨ Smooth UI & app switching.
+• 📊 Fine RAM management (1.1-1.7GB free RAM).
+
+🛠 Extra tweaks for 4gb users 
+• 🚫 Disable notification dots of launcher.
+• 🚫 Disable system profile.
+• 🚫 Disable enhanced notifications.
+• ❌ Don’t enable memory usage profiling.
+
+📌</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-11" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "LineageOS 22.1"</span>
+                <button class="close-modal" onclick="closeModal('modal-11')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">LINEAGEOS 22.1 LOGS</h2>
+            <div class="modal-body">
+                <pre>• 🚫 Removed LOS recovery (won’t replace your existing recovery).
+• 🎯 Built as minimalist as possible.
+• ❌ KSU Next (Flash any KSU Next kernel).
+
+⚙️ [Kernel 1](https://t.me/RM6785_Chat_OT/198313/199335) | 
+
+🏷 -- For 4GB RAM users
+• ⚡️ Minimal build, no extra features.
+• ✨ Smooth UI & app switching.
+• 📊 Good RAM management (1.3-1.8GB free RAM).
+
+🛠 Extra tweaks for 4gb users 
+• 🚫 Disable notification dots of launcher.
+• 🚫 Disable system profile.
+• 🚫 Disable enhanced notifications.
+• ❌ Don’t enable memory usage profiling.
+
+📌</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-3" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "RUI2
+
+MistOS"</span>
+                <button class="close-modal" onclick="closeModal('modal-3')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">RUI2
+
+MISTOS LOGS</h2>
+            <div class="modal-body">
+                <pre>- Device : A15 Build ( my first build ) 
+- Source :  [Here](https://t.me/MistOSUpdate/122)
+
+- First boot takes time ~ 7min ( if not booted then restart it will boot ) 
+- Don't tick on " replace recovery to MistOs recovery" as recovery is not included 
+- Give time to settle for rom 
+
+ ! ! For 4gb users !!
+- don't use qs widgets 
+- turn on zram from battery section 
+- not recommended for daily usage 
+
+[Battery stats ](https://t.me/ineffablebuilds/3?comment=122)
+
+Bug : screen recorder</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-147" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "EvolutionX 9.9.3"</span>
+                <button class="close-modal" onclick="closeModal('modal-147')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">EVOLUTIONX 9.9.3 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on latest 1 April 2025 android security patch 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+
+Gapps : 
+• Includes Pixel launcher, Ai wallpaper, Gemini etc.
+• Device is certified and safetynet passed by default
+• Shipped with neural kernel 
+
+Vanilla :
+• Basic integrity passed by default
+• Added tweaks for better smoothness and ram management in 4gb ram (1.3 to 1.8gb free) 
+
+📌 Recommendation
+• For 4gb users don't you ever dare to flash gms one
+• Vanilla one runs smoother in 4gb ram
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-145" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Project Sakura 9.5"</span>
+                <button class="close-modal" onclick="closeModal('modal-145')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">PROJECT SAKURA 9.5 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on latest 1 April 2025 android security patch 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+• Basic integrity passed by default
+• Shipped with Takoyaki r4 kernel by elohim ( non ksu )
+
+
+📌Recommendation 
+✓ Good for daily usage, smooth like los as it's a los fork with some customisation 
+✓ Recommended for 4gb users
+
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-143" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Project Blaze 3.8 EOL"</span>
+                <button class="close-modal" onclick="closeModal('modal-143')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">PROJECT BLAZE 3.8 EOL LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with  Takoyaki R4  -Non-KSU kernel by elohim
+• Passes basic integrity by default 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+
+📌 Recommendation
+✓ Good and stable for 6gb+ users 
+~ Kinda laggy in heavy tasks for 4gb users 
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-140" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "LineageOS 21"</span>
+                <button class="close-modal" onclick="closeModal('modal-140')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">LINEAGEOS 21 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on latest 1 April 2025 android security patch
+• Shipped with  Takoyaki R4  -Non-KSU kernel by elohim
+• Passes basic integrity by default 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• A lil volume boost on main speaker
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+• Imported tweaks from los20 exp 
+• No ksu kernel, no viper, no Dolby, no realme driac, no customisation, no random reboots, no jitters
+
+__"First boot takes time so don't panic 🙏"__
+
+📌 Recommendation
+✓ Smooth and stable for daily usage
+Bb decent ~ 11-14℅per hr ( depends on user)
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-128" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Crdroid 10.13 eol"</span>
+                <button class="close-modal" onclick="closeModal('modal-128')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">CRDROID 10.13 EOL LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with [Nostalgic kernel](https://t.me/ineffablebuilds/125) (Non KSU)
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• Ui smoothness improved 
+• Enhanced touch response 
+
+📌 Recommendation
+✓ Recommended for gaming and heavy tasks
+✓ Great for stability and daily usage
+✓ Good for customisation
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-122" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Project infinity 1.7"</span>
+                <button class="close-modal" onclick="closeModal('modal-122')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">PROJECT INFINITY 1.7 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with [Nostalgic kernel](https://t.me/ineffablebuilds/125) (Non KSU)
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• fixed fp issue 
+
+📌 Recommendation
+✓ Good for customisation
+✓ Great for 6gb+ users as it's a heavy rom so kinda lag in 4gb while doing heavy tasks
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-117" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "MatrixxOS 10.12"</span>
+                <button class="close-modal" onclick="closeModal('modal-117')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">MATRIXXOS 10.12 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on 1 April 2025 ASB
+• Shipped with  openela kernel (Non KSU)
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• Improved touch response for fluid like experience in 4gb
+
+📌 Recommendation
+✓ Good and stable for daily usage 
+✓ Better ram management in 4gb 
+Bb is needs tweaks
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-187" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "LineageOs
+
+LineageOS 20"</span>
+                <button class="close-modal" onclick="closeModal('modal-187')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">LINEAGEOS
+
+LINEAGEOS 20 LOGS</h2>
+            <div class="modal-body">
+                <pre>No detailed changelog provided for this build.</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-170" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "ArrowOs 13.1 EXP"</span>
+                <button class="close-modal" onclick="closeModal('modal-170')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">ARROWOS 13.1 EXP LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with  Takoyaki R4 (Non-ksu kernel)
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Roger new lk added
+• New realme logo added
+• Improved touch response
+• Improved scrolling and app switching 
+• Blur enabled
+• DRM L1 support 
+• Improved ram management in 4gb device for multitasking
+• Kanged all los exp + extra modules 
+• No ksu, viper, doly, bla bla
+
+💌Recommendations
+• Turn off blur in 4gb ram
+• Great for daily usage
+• Don't flash encore moudle
+• For KSU use tako r4 KSU kernel
+• [Suitable Gaming modules](https://t.me/ineffablebuilds/175)
+
+📥 Download: [Vanilla](https://t.me/ineffablebuilds/172)
+[Nikk gapps](https://t.me/ineffablebuilds/162)
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-163" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Spark OS exp"</span>
+                <button class="close-modal" onclick="closeModal('modal-163')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">SPARK OS EXP LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with  4.14.318-neOliT 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+• Improved touch response 
+• Improved scrolling and app switching 
+• Improved TCP
+• Blur enabled 
+• DRM L1 support 
+• Kanged all los exp + extra modules 
+• No ksu, viper, doly, bla bla 
+
+Rom has allot of options so feel free to explore 🤞
+
+📌 Recommendation
+✓ Recommended for daily usage
+✓ Recommended for gaming in 6gb+ ram 
+
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-160" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "Miku UI"</span>
+                <button class="close-modal" onclick="closeModal('modal-160')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">MIKU UI LOGS</h2>
+            <div class="modal-body">
+                <pre>• Shipped with  4.14.318-neOliT 
+• Ear piece speaker gain increased by +7db ( calling volume increased )
+• Signed with private keys
+• Roger new lk added
+• New realme logo added
+• Fixed bluetooth 
+• Fixed IMS services 
+• Fixed lag in qs tile editing 
+• Fixed camera issue 
+• Added tweaks from los20 exp && kanged some other modules for smoother ui
+• Improved TCP
+• Blur enabled 
+• DRM L1 support 
+• No ksu, viper, doly, bla bla 
+
+"Fp deletes after reboot"
+
+📌 Recommendation
+✓ Recommended for daily usage
+
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-106" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "crDroid"</span>
+                <button class="close-modal" onclick="closeModal('modal-106')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">CRDROID LOGS</h2>
+            <div class="modal-body">
+                <pre>• Blur enabled
+• Give atleast 24hr to settle rom 
+• Shipped with  4.14.318-neOliT kernel
+• [Signed with private keys](https://t.me/ineffablebuilds/106?single&comment=45237) 
+• [Drm issue fixed](https://t.me/ineffablebuilds/106?comment=45235) 
+• lockscreen cutout fixed 
+• PGA gain doubled 
+• Roger's new lk included ( no need to flash orange state error module )
+• Battery + performance orientated ROM
+
+📌 Overview:
+✓ Recommended for daily usage + gaming
+✓ Use default kernel with loda lasan mods for hard-core gaming 
+
+❌ Cons:
+• 🚫 Built-in screen recorder not working ( source side issue ) [Use this for Screen recording](https://t.me/ineffablebuilds/62)
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-93" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "LineageOS 20"</span>
+                <button class="close-modal" onclick="closeModal('modal-93')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">LINEAGEOS 20 LOGS</h2>
+            <div class="modal-body">
+                <pre>• Based on 5 March 2025 ASB
+• Blur disabled
+• Sarcastic build with sus strings
+• Tuned props for best performance and UI response 
+• Tuned LMKD for better multitasking 
+• Shipped with  4.14.318-neOliT ( Op kernel )
+• ❌ KSU Next (Flash any KSU Next kernel)
+• Ear piece speaker gain increased by +5db ( calling volume increased )
+• [Drm fixed
+• Signed with private keys](https://t.me/ineffablebuilds/93?single&comment=41080)
+• Roger new lk added
+
+📌 Recommendation
+✓ Best for daily usage and multitasking.
+🚫 Gaming not as good as Arrow or nusa so not recommended for hardcore gamers
+
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-74" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "ArrowOs 13.1 EOL2"</span>
+                <button class="close-modal" onclick="closeModal('modal-74')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">ARROWOS 13.1 EOL2 LOGS</h2>
+            <div class="modal-body">
+                <pre>• [Fixed UI jitter while using built in screen recoder ](https://t.me/ineffablebuilds/74?comment=7253)
+• Updated codecs ( audio mute issue fixed ) 
+• Updated Vendor & Sepolicy from Samar's trees
+• [Kanged Launcher from ArrowOS-Extended ](https://t.me/ineffablebuilds/74?single&comment=7254)
+  ( As it has option to show memory usage in recent) 
+• Nuked system wide logs and some minor fixes for better  performance 
+
+Rest things are untouched 😋 performance is improved for sure 
+
+[EOL CPU throttling](https://t.me/ineffablebuildschat/5612) vs [EOL2 CPU throttling ](https://t.me/ineffablebuilds/74?comment=7258)
+( Both Raw without mods ) 
+
+📥 Download: 🌿 Vanilla ~ [1.2GiB](https://t.me/ineffablebuilds/75)
+
+[Bgmi 90fps test](https://t.me/ineffablebuilds/76) 
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-69" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "ArrowOs 13.1 EOL"</span>
+                <button class="close-modal" onclick="closeModal('modal-69')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">ARROWOS 13.1 EOL LOGS</h2>
+            <div class="modal-body">
+                <pre>• Blur disabled
+• Performance oriented build 
+• Shipped with  4.14.318-neOliT ( Op kernel ) 
+• ❌ KSU Next (Flash any KSU Next kernel).
+• [How to pass safetynet with Magisk?](https://t.me/ineffablebuildschat/5650?single)
+• [Extra features (module based)](https://t.me/ineffablebuildschat/5647)
+
+📌 Recommendation:
+✓ Best for gaming
+✓ Best for battery with bolt v3 kernel
+✓ Highly recommended for daily usage
+
+"Right now it's signed with test keys as signing with private keys kills BT function"
+
+"[A short note by dev](https://t.me/ineffablebuilds/71)" 
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+    <div id="modal-65" class="modal">
+        <div class="modal-content">
+            <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">changelog_viewer.sh --target "ArrowOs Extended 13.1"</span>
+                <button class="close-modal" onclick="closeModal('modal-65')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+            </div>
+            <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">ARROWOS EXTENDED 13.1 LOGS</h2>
+            <div class="modal-body">
+                <pre>#Vanilla
+• Blur enabled
+• Shipped with  4.14.318-neOliT ( Op kernel ) 
+• ❌ KSU Next (Flash any KSU Next kernel).
+• Signed with private keys 
+• Switched to pratham's DT
+
+#gapps
+Blur enabled
+• Shipped with  4.14.320-Blaze+ kernel 
+• ❌ KSU Next (Flash any KSU Next kernel).
+• Signed with private keys 
+• Safety net passed by default 💌
+
+📌 Suggestions : 
+✓ Recommended for daily usage
+✓ Gaming needs mods 
+
+Update channel: @ineffablebuilds
+Support Group: @ineffablebuildschat</pre>
+            </div>
+        </div>
+    </div>
+            
+
+    <script>
+        function openModal(id) {
+            const m = document.getElementById(id);
+            m.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            // Animation for modal content
+            m.querySelector('.modal-content').style.animation = 'modalAppear 0.4s cubic-bezier(0.165, 0.84, 0.44, 1)';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+    <style>
+        @keyframes modalAppear {
+            from { transform: scale(0.9) translateY(40px); opacity: 0; }
+            to { transform: scale(1) translateY(0); opacity: 1; }
+        }
+    </style>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,2486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPS Portfolio | Ineffable</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+    <style>
+        :root {
+            --accent-orange: #ff7b00;
+            --accent-lime: #b5e61d;
+            --bg-darker: #0a0a0a;
+            --border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        body { background-color: var(--bg-darker); }
+
+        .terminal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .terminal-card {
+            background: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            font-family: 'Courier New', Courier, monospace;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .terminal-card:hover {
+            border-color: var(--accent-orange);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5), 0 0 20px rgba(255, 123, 0, 0.1);
+        }
+
+        .terminal-header {
+            background: #1a1a1a;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .dot { width: 10px; height: 10px; border-radius: 50%; opacity: 0.8; }
+        .red { background: #ff5f56; }
+        .yellow { background: #ffbd2e; }
+        .green { background: #27c93f; }
+
+        .terminal-body {
+            padding: 24px;
+            color: #ececec;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .terminal-body .cmd { color: var(--accent-orange); font-weight: 700; display: block; margin-bottom: 5px; }
+        .terminal-body .sep { color: #333; margin: 12px 0; border-bottom: 1px dashed #222; padding-bottom: 8px; font-weight: bold; }
+        
+        .terminal-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            color: #ddd;
+            padding: 8px 16px;
+            font-size: 0.75rem;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: 800;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terminal-btn:hover {
+            background: var(--accent-orange);
+            color: #000;
+            border-color: var(--accent-orange);
+            transform: scale(1.05);
+        }
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.95);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(15px);
+            padding: 20px;
+        }
+
+        .modal.active { display: flex; }
+
+        .modal-content {
+            background: #0f0f0f;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            max-width: 850px;
+            width: 100%;
+            max-height: 90vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 40px;
+        }
+
+        .modal-body { overflow-y: auto; flex-grow: 1; }
+        .modal-body pre {
+            white-space: pre-wrap;
+            color: #ccc;
+            line-height: 1.8;
+            font-size: 0.95rem;
+            background: rgba(0,0,0,0.4);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            font-family: monospace;
+        }
+
+        .header-spec-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 30px;
+            margin-top: 40px;
+            max-width: 800px;
+            font-family: monospace;
+        }
+
+        .spec-line { margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; }
+        .spec-line i { color: var(--accent-orange); margin-top: 4px; }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Navigation -->
+    <nav class="nav-container">
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+            <li><a href="projects.html"><i class="fas fa-folder-open"></i></a></li>
+            <li><a href="devinfo.html"><i class="fas fa-user"></i></a></li>
+            <li><a href="roms.html"><i class="fas fa-microchip"></i></a></li>
+            <li><a href="mapps.html" class="active"><i class="fas fa-mobile-alt"></i></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="content-area" style="width: 100%; max-width: 1300px; margin: 0 auto; padding: 120px 20px;">
+            <section class="reveal">
+                <h1 style="font-size: clamp(3rem, 10vw, 6rem); font-weight: 900; line-height: 0.8; margin-bottom: 30px; letter-spacing: -3px; text-transform: uppercase;">
+                    APPS <span style="color: var(--accent-orange);">Archive</span>
+                </h1>
+                
+                <div class="header-spec-card">
+                    <div class="spec-line" style="font-size: 1.2rem; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                        <i class="fas fa-rocket"></i> Custom Applications
+                    </div>
+                    <div class="spec-line">
+                        <i class="fas fa-code"></i> <span>Developed with Flutter, Python, and Java. Optimized for Android & Linux.</span>
+                    </div>
+                    <div class="spec-line" style="margin-top: 20px; color: #666; font-size: 0.85rem;">
+                        > Syncing registry... 35 app(s) retrieved.
+                    </div>
+                </div>
+            </section>
+
+            
+        <section class="reveal" style="margin-top: 40px;">
+            <div class="terminal-grid">
+    
+                <!-- App ID: 932 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:932</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app vortex_v1.0.0</span>
+                        <div class="sep">--- [ VORTEX V1.0.0 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🚀 VORTEX v1.0.0-beta is LIVE! 🚀
+
+"Unleash the speed of seamless sharing." ⚡️
+
+Whether you're moving ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/Bhanu7773-dev/Vortex_releases" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-932')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 899 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:899</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app devhub</span>
+                        <div class="sep">--- [ DEVHUB ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🚀 **DevHub: The Ultimate Developer Toolkit is Here!**
+
+Announcing **DevHub**, an open-source, offlin...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/Bhanu7773-dev/DevHub/tree/v1.0.0" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-899')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 883 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:883</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app playwaves</span>
+                        <div class="sep">--- [ PLAYWAVES ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🎉 New Update Available!
+We’ve made some important improvements:
+
+Fixed a bug on the Welcome Page
+
+Ad...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/Bhanu7773-dev/PlayWaves-Releases/releases/tag/v1.0.1" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-883')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 872 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:872</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app fit-x</span>
+                        <div class="sep">--- [ FIT-X ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🚀 Fit-X App Update! 🚀
+
+✨ We’ve just rolled out a fresh update for Fit-X:
+
+    🌊 New wavy animated lo...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-872')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 871 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:871</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app fit-x</span>
+                        <div class="sep">--- [ FIT-X ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🚀 App Update! 🚀
+
+New Features:
+
+    ✨ Exercises are now sorted by specific training types for a more...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/Bhanu7773-dev/FIT-X-Releases/releases/tag/v1.0.0-production" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-871')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 860 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:860</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app fit-x</span>
+                        <div class="sep">--- [ FIT-X ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ✨ **FitX (BETA)– The Ultimate Fitness Companion** ✨
+
+Empower your fitness journey with FitX!  
+Built...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/Bhanu7773-dev/FIT-X-Releases" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-860')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 859 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:859</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🔥_what's_inside_the_v2.0.0_arsenal?_🔥</span>
+                        <div class="sep">--- [ 🔥 WHAT'S INSIDE THE V2.0.0 ARSENAL? 🔥 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🔥 WHAT'S INSIDE THE v2.0.0 ARSENAL? 🔥
+
+🌌 THE ULTIMATE ICON UNIVERSE
+We didn’t just add icon tools; w...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/c/2624096603/8985/9747" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-859')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 858 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:858</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ✨_ineffable_hub_v2.0.0_is_live!_✨</span>
+                        <div class="sep">--- [ ✨ INEFFABLE HUB V2.0.0 IS LIVE! ✨ ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ‼️ THE END OF CUSTOMIZATION CHAOS IS HERE ‼️
+
+Tired of juggling a dozen apps for icons, another for ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-858')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 828 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:828</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ineffable_hub_plus</span>
+                        <div class="sep">--- [ INEFFABLE HUB PLUS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🆕 Ineffable Hub Plus v1.0.3 Update is Live!  
+
+🔥 ICON ENGINE ( First in Android community)  + Mockup...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/c/2624096603/8985/9225" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-828')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 820 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:820</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ineffable_hub_plus</span>
+                        <div class="sep">--- [ INEFFABLE HUB PLUS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Here our winners For Ineffable Hub Plus Giveaway 🏆 
+
+@VladimirPutin_777, 
+Shaitaan 
+@Kapil0198, 
+@yt...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-820')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 814 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:814</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ✨_what’s_new</span>
+                        <div class="sep">--- [ ✨ WHAT’S NEW ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🆕 Ineffable Hub v1.0.1 (Public) is Here!
+
+✨ What’s New
+🏠 Home Page — Fully Redesigned  
+⚙️ Settings ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-814')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 807 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:807</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ineffable_hub_plus</span>
+                        <div class="sep">--- [ INEFFABLE HUB PLUS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🆕 Ineffable Hub Plus v1.0.1 Update is Live!
+⚙️ Refinements + New Power Tools!
+
+🔧 What's New:
+✅ Fixed...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-807')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 802 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:802</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app giveaway_🎁</span>
+                        <div class="sep">--- [ GIVEAWAY 🎁 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Giveaway 🎁 
+
+Total 5 lucky winners will be selected 🫣
+
+[App post](https://t.me/ineffablehub/194)
+
+Wh...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/ineffablexd/Ineffable-Hub" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-802')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 785 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:785</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app https://github.com/mayman007/flexify</span>
+                        <div class="sep">--- [ HTTPS://GITHUB.COM/MAYMAN007/FLEXIFY ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Reminder: Both the Flexify app and API are fully open-source on GitHub!
+https://github.com/mayman007...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/mayman007/Flexify" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-785')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 784 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:784</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app flexify_v2.0</span>
+                        <div class="sep">--- [ FLEXIFY V2.0 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            **__🚀 Flexify v2.0 is here – our biggest update yet!__**
+
+We’ve been working hard to make Flexify be...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-784')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 782 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:782</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app dev_:_@ineffabletg</span>
+                        <div class="sep">--- [ DEV : @INEFFABLETG ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ✨ **Introducing Time Vault** – Your Ultimate Study Tracker & Focus Companion! 🔥📚
+
+Master your time, ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/ineffablexd/Time-Vault/releases/tag/Time-vault" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-782')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 741 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:741</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🌟_ineffable_hub_hotfix_🌟</span>
+                        <div class="sep">--- [ 🌟 INEFFABLE HUB HOTFIX 🌟 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🌟 Ineffable hub Hotfix 🌟
+
+Changelog : 
+ • Fixed Depth walls import 
+ • Fixed duplicate assets in liv...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/ineffablexd/Ineffable-Hub/releases/tag/v1.0.0" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-741')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 738 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:738</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🎞live_wallpapers</span>
+                        <div class="sep">--- [ 🎞LIVE WALLPAPERS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ✨ **Introducing Ineffable Hub – Your Ultimate Personalization Toolkit! **🔥📱
+
+Transform your Android ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/ineffablexd/Ineffable-Hub/tree/main/release" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-738')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 698 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:698</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app suzu_ui_-_kwlp_project</span>
+                        <div class="sep">--- [ SUZU UI - KWLP PROJECT ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Suzu UI - KWLP Project
+By @kitsuby2004 🦊
+
+NOTE: 
+• Need Root for LSPosed.
+• Only for HyperOS.
+• Requ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/Flexify_discussion/27374" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-698')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 666 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:666</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🌟_kintsugi_ghost</span>
+                        <div class="sep">--- [ 🌟 KINTSUGI GHOST ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🌟 Kintsugi ghost 
+
+An icon pack based on Ghost 👻 
+For Black Lovers
+
+3.7k+ icons ❣️
+
+🔹 Supported laun...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/Flexify_updates/667" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-666')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 656 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:656</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ✨_what’s_new?</span>
+                        <div class="sep">--- [ ✨ WHAT’S NEW? ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🎉 Project 10k – Celebrating 1 Year of Epic Customization! 🎉
+
+
+We’ve raised the bar with a mind-blowi...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-656')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 631 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:631</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🌟_kintsugi_monochrome</span>
+                        <div class="sep">--- [ 🌟 KINTSUGI MONOCHROME ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🌟 Kintsugi monochrome 
+
+An icon pack based on Taco Taco 
+For Black ~~Cock~~ lovers 🖤
+*Color
+
+🔹 Suppo...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/Flexify_updates/632" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-631')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 624 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:624</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ✨_kintsugi_icon_pack__v1.1✨</span>
+                        <div class="sep">--- [ ✨ KINTSUGI ICON PACK  V1.1✨ ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ✨ Kintsugi Icon Pack  V1.1✨
+
+🔹 Changelogs 
+      Fixed small icons 
+
+🔹 Base pack
+Taco - Taco icon pa...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://t.me/Flexify_updates/625" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-624')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 621 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:621</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ✨_kintsugi_icon_pack_✨</span>
+                        <div class="sep">--- [ ✨ KINTSUGI ICON PACK ✨ ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ✨ Kintsugi Icon Pack ✨
+
+🔹 What's New?
+Kintsugi refines existing icon packs with a new touch to make ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-621')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 613 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:613</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🎉alert!_flexify_just_got_better!_🚀</span>
+                        <div class="sep">--- [ 🎉ALERT! FLEXIFY JUST GOT BETTER! 🚀 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🎉Alert! Flexify Just Got Better! 🚀
+
+We’re thrilled to introduce the latest update with some amazing ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-613')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 595 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:595</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app -_a_consistent_5.0-star_rating_⭐</span>
+                        <div class="sep">--- [ - A CONSISTENT 5.0-STAR RATING ⭐ ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            I just wanted to take a moment to celebrate what we’ve achieved together:
+
+- Over 1,000 downloads on...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-595')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 568 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:568</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 💌_flexify_update_available_💌</span>
+                        <div class="sep">--- [ 💌 FLEXIFY UPDATE AVAILABLE 💌 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            💌 Flexify update available 💌
+
+What's new? 💭 
+
+- Added a save button for wallpapers😎
+- Added a "set w...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-568')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 549 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:549</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app hey_flexify_fam!_💖</span>
+                        <div class="sep">--- [ HEY FLEXIFY FAM! 💖 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Hey Flexify Fam! 💖
+
+It’s been a long journey, Flexify is now live on the Play Store after 4 amazing ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-549')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 531 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:531</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app share_this_app_and_write_some_reviews_🙃</span>
+                        <div class="sep">--- [ SHARE THIS APP AND WRITE SOME REVIEWS 🙃 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            Share this app and write some reviews 🙃
+ https://play.google.com/store/apps/details?id=com.maymanxin...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-531')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 528 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:528</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 🔹_what’s_flexify?</span>
+                        <div class="sep">--- [ 🔹 WHAT’S FLEXIFY? ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            🌟 Flexify – Redefine Your Home Screen! 🌟
+
+Unleash your creativity and give your device a stunning ma...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-528')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 477 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:477</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app flexify_v4.0</span>
+                        <div class="sep">--- [ FLEXIFY V4.0 ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ::  🎀 New update 4.0🎀  ::
+
+Flexify V4.0 👀
+
+" Say no to boring widgets and walls😎"
+
+
+🌟Changelog
+- Add...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-477')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 453 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:453</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app flexify_plus</span>
+                        <div class="sep">--- [ FLEXIFY PLUS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            👀👀
+Setup details:-
+
+Widgets - [Flexify plus ](https://t.me/Flexify_updates/449)
+Wallpaper - [Flexify...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-453')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 449 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:449</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app flexify_plus</span>
+                        <div class="sep">--- [ FLEXIFY PLUS ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ::  🎀 New update 3.0🎀  ::
+
+Flexify Plus 👀
+
+__" Say no to boring widgets and walls😎"__
+
+
+🌟**__Changel...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-449')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 386 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:386</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app ::__🎀_ｎｅｗ_____ｕｐｄａｔｅ_🎀__::</span>
+                        <div class="sep">--- [ ::  🎀 ＮＥＷ     ＵＰＤＡＴＥ 🎀  :: ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            ::  🎀 Ｎｅｗ     ｕｐｄａｔｅ** **🎀  ::
+
+**𝐅𝐥𝐞𝐱𝐢𝐟𝐲 𝐕𝟐.𝟎 **👀 ( outdated ) 
+
+
+🌟**__Changelog__**
+-- __Redesign ...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-386')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- App ID: 364 -->
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span style="margin-left: auto; font-size: 0.75rem; color: #777; font-family: monospace; font-weight: bold;">APP_ID:364</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@dev:~$ launch --app 𝗙𝗹𝗲𝘅𝗶𝗳𝘆_𝗩𝟭.𝟬_🍄_(_outdated)</span>
+                        <div class="sep">--- [ 𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( OUTDATED) ] ---</div>
+                        <div class="app-desc-short" style="color: #aaa; font-size: 0.8rem; margin-bottom: 15px; height: 3.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">
+                            𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( outdated)
+               💜💜💜
+__What's inside?__
+     -- 💠 **Seven** Functional Home...
+                        </div>
+                        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="#" class="terminal-btn"><i class="fas fa-external-link-alt"></i> GET APP</a>
+                            <button class="terminal-btn" onclick="openModal('modal-364')"><i class="fas fa-info-circle"></i> DETAILS</button>
+                        </div>
+                    </div>
+                </div>
+        </div></section>
+
+            <footer style="text-align: center; padding: 120px 0; color: #444; font-size: 0.9rem; font-family: monospace;">
+                [ END OF REGISTRY ] &bull; &copy; 2026 Ineffable
+            </footer>
+        </div>
+    </main>
+
+    <!-- Modals -->
+    
+<div id="modal-932" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "VORTEX V1.0.0"</span>
+            <button class="close-modal" onclick="closeModal('modal-932')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">VORTEX V1.0.0</h2>
+        <div class="modal-body">
+            <pre>🚀 VORTEX v1.0.0-beta is LIVE! 🚀
+
+"Unleash the speed of seamless sharing." ⚡️
+
+Whether you're moving massive documents, high-res photos, or heavy videos, Vortex is built to handle it all without breaking a sweat.
+
+What to expect in v1.0.0-beta: 💨 Lightning-Fast Transfers: No more staring at loading bars. 🎨 Modern UI: A stunning, deep blue and cyan interface that feels premium. 🔒 Seamless & Secure: Your files, moved safely.
+
+Since this is our beta release, your feedback is super important. Try it out, break things, and let me know what features you want to see next! adn what are the bugs.
+
+📥 [Download Now](https://github.com/Bhanu7773-dev/Vortex_releases) 💬 Drop your feedback in the comments!
+
+Special thanks to @OM3RSUSIN for  multi channel idea and repo.
+
+NOTE:- Its a BETA release so it could run in some devices and may crash in some devices so if any crash happens do share android version  with device name or linux logs and name for future fix. source is rn private will opensource after full developement.
+
+— Built with 🩵 by Dark (@darkdevil7773).</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-899" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "DEVHUB"</span>
+            <button class="close-modal" onclick="closeModal('modal-899')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">DEVHUB</h2>
+        <div class="modal-body">
+            <pre>🚀 **DevHub: The Ultimate Developer Toolkit is Here!**
+
+Announcing **DevHub**, an open-source, offline utility app for **Android & Linux**. Replace random websites with one privacy-focused app.
+
+🔥 **What’s Inside? (20+ Tools)**
+
+🎨 **Design & Colors**
+• **Website Color Extractor (Beta)**: Extract colors from any URL.
+• **Image Color Extractor**: Get palettes from images.
+• **Font Pairs** : Discover typography combos (10).
+
+🛠 **Converters & Formatters**
+• **JSON <> YAML/XML**: Instant conversion.
+• **Formatter Suite**: JSON, SQL, XML, CSS.
+• **Number Base**: Binary, Octal, Hex.
+
+⚡️ **Essentials**
+• **Regex Tester**: Test patterns in real-time.
+• **Mock Data**: Generate fake users/data.
+• **Encoders**: Base64, JWT, URL.
+
+👇 [Download ](https://github.com/Bhanu7773-dev/DevHub/tree/v1.0.0)
+
+#DevHub #OpenSource #Flutter #Linux #Android</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-883" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "PLAYWAVES"</span>
+            <button class="close-modal" onclick="closeModal('modal-883')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">PLAYWAVES</h2>
+        <div class="modal-body">
+            <pre>🎉 New Update Available!
+We’ve made some important improvements:
+
+Fixed a bug on the Welcome Page
+
+Added support for OTA (Over-the-Air) updates for smoother, faster upgrades
+
+Update now to enjoy the best experience with PlayWaves!
+
+[Download](https://github.com/Bhanu7773-dev/PlayWaves-Releases/releases/tag/v1.0.1)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-872" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FIT-X"</span>
+            <button class="close-modal" onclick="closeModal('modal-872')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FIT-X</h2>
+        <div class="modal-body">
+            <pre>🚀 Fit-X App Update! 🚀
+
+✨ We’ve just rolled out a fresh update for Fit-X:
+
+    🌊 New wavy animated login page for a modern & motivating vibe!
+    🔐 Google login for faster, secure sign-in.
+    ☁️ Exercise data now syncs with the cloud – your progress is safe and accessible anywhere!
+    🛠 Minor bug fixes and polish for a smoother experience.
+
+Update now and keep smashing your fitness goals! 💪
+
+[Dowload](https://github.com/Bhanu7773-dev/FIT-X-Releases/releases/tag/v1.0.2)
+
+updates:- @fitx_updates
+
+#FitX #AppUpdate #Fitness #GoogleLogin #CloudSync #StayMotivated</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-871" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FIT-X"</span>
+            <button class="close-modal" onclick="closeModal('modal-871')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FIT-X</h2>
+        <div class="modal-body">
+            <pre>🚀 App Update! 🚀
+
+New Features:
+
+    ✨ Exercises are now sorted by specific training types for a more customized experience.
+    🎵 In the Music tab, you can now:
+        Add tracks to a Blacklist to skip unwanted songs.
+        Mark songs as Favorites for quick access during workouts.
+
+Bug Fix:
+
+    📊 Time-based exercise graph now works correctly! See your actual progress for time-based workouts in the weekly stats.
+
+Update the app now to enjoy these improvements and keep crushing your goals! 💪🎶
+
+⚠️Caution:- Please Update the App dont uninstall old and install new it may loose ur progress data its stored in internal storage and use same package which u used before like if u used arm64-v8a then use the same (soon ill implement online data storing and user login untill then adjust)
+
+Thank You
+
+[Download](https://github.com/Bhanu7773-dev/FIT-X-Releases/releases/tag/v1.0.0-production)
+
+#appupdate #fitness #newfeatures #bugfix</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-860" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FIT-X"</span>
+            <button class="close-modal" onclick="closeModal('modal-860')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FIT-X</h2>
+        <div class="modal-body">
+            <pre>✨ **FitX (BETA)– The Ultimate Fitness Companion** ✨
+
+Empower your fitness journey with FitX!  
+Built with ❤️ using Flutter, FitX is designed for all—beginners to pros.
+
+**What’s inside?**
+🏋️‍♂️ Set & complete your fitness goals  
+📊 Instantly view analytics & progress  
+🎵 Inbuilt music player: switch between Glass & A13 styles—no need to leave the app!  
+🌗 Themes: Dark, Light, and auto System theme  
+📅 Smart Scheduler (coming soon)  
+🏆 Challenges & Achievements (coming soon)  
+🤝 Connect with the community  
+🖌 Material You UI (Material 3)
+
+
+**Built with:**  
+🧩 Flutter | 💡 Dart | 🎨 Material 3
+
+**Download Now!**  
+🌐 GitHub: [FitX on GitHub](https://github.com/Bhanu7773-dev/FIT-X-Releases)
+📢 Telegram: [@fitx_updates](https://telegram.me/fitx_updates)
+👨‍💻 By: [@darkdevil7773](https://telegram.me/darkdevil7773)
+
+Special thanks to [@ineffabletg ](https://telegram.me/ineffabletg)& [@darkx_dev](https://telegram.me/darkx_dev) for inspiration!_</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-859" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🔥 WHAT'S INSIDE THE V2.0.0 ARSENAL? 🔥"</span>
+            <button class="close-modal" onclick="closeModal('modal-859')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🔥 WHAT'S INSIDE THE V2.0.0 ARSENAL? 🔥</h2>
+        <div class="modal-body">
+            <pre>🔥 WHAT'S INSIDE THE v2.0.0 ARSENAL? 🔥
+
+🌌 THE ULTIMATE ICON UNIVERSE
+We didn’t just add icon tools; we built an entire ecosystem to solve every icon-related headache you've ever had.
+
+* IconEngine 2.0: Remember the painful ritual of manually generating filters and signing APKs in MT Manager? Say goodbye to that mess. Our custom native bridge and built-in compiler let you generate a fully signed icon pack in ONE CLICK.
+
+* World's-First IPS Converter: Tired of Icon Pack Studio exports only working on Nova or Smart Launcher? Our revolutionary tool converts ANY exported IPS pack into a universal icon pack that works on EVERY launcher—even stock! No more limits.
+
+* Icon Assigner: You know the pain: a pack has 800 icons, but only 80 of your apps get themed. We hate that too. The Assigner lets you manually apply unused icons to your unthemed apps. No more wasted icons, no more blank spots.
+
+* Pack Editor: Need to add or replace one icon? Don't rebuild the entire pack! Our Pack Editor lets you make changes to existing packs instantly. No more headaches, just efficient editing.
+
+* Icon Repo & Smart Mapper: Stop hunting for icons on Telegram. Our repo is a centralized collection of unique icons. Better yet, let our Smart Mapper auto-assign the best matching icons to your apps, saving you hours of manual work.
+
+🛠️ THE LEGENDARY KUSTOM TOOLKIT (KWGT & KLWP)
+For the true power users.
+
+* KWGT Extractor Engine: Stop installing 69 different apps just for a few widgets. The Extractor hunts down every single widget lurking inside your installed apps and dumps them directly into your KWGT library. Save space, save time, and end the widget clutter for good.
+* 🚨 A Note on the Extractor: This tool is powerful. It was built for convenience, not piracy. Please, please respect the hard work of other developers and do not use this feature on paid apps.
+
+🎨 A COMPLETE ARSENAL OF CONTENT & TOOLS
+Beyond the flagships, the Hub is packed with everything else you need.
+
+* Wallpapers Galore: 4100+ stunning 4K Wallpapers, 250+ Anime Live Wallpapers, and 107 iOS-like Depth Wallpapers.
+* Fonts & Font Modules: Over 685 fonts with a powerful engine (Android 10-16).
+* Full Setups: Complete KWGT home setups and themes ready to go.
+* Mockup Tool: Create stunning device mockups to showcase your setups, and even extract templates from other APKs.
+* System Styling: Iconify configs for QS headers, layout tweaks, and 1100+ aesthetic Profile Pictures.
+### 💸 GET INEFFABLE HUB v2.0.0 NOW! 💸
+
+~~🎉 LAUNCH PRICE: ₹250 / $2.99~~ ( Expired on 1 Aug ) 
+🛍️ (Original Price: ₹400 / $4.99)
+
+HOW TO BUY:
+Send a direct message (DM) to @ineffabletg on Telegram.
+
+PAYMENTS ACCEPTED:
+* 🇮🇳 India: UPI
+* 🌍 International: PayPal
+
+✅ One-time purchase
+✅ Lifetime access
+✅ Offline-ready
+✅ Exclusive updates & features
+
+Have questions? Ask @ineffabletg directly or tag us in our groups.
+
+JOIN OUR COMMUNITY:
+* Update Channels: @ineffablehub, @flexify_updates
+* Discussion Group: @flexify_discussion
+
+Thank you for being part of this journey. Now, go create something truly ineffable.
+
+[Download and update now](https://t.me/c/2624096603/8985/9747) 🔗
+( For paid users only ) 
+
+#IneffableHub #IneffableHubV2 #AndroidCustomization #LaunchDay #IconEngine #KWGT #KLWP #IconPack #AndroidMods #TechLaunch</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-858" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "✨ INEFFABLE HUB V2.0.0 IS LIVE! ✨"</span>
+            <button class="close-modal" onclick="closeModal('modal-858')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">✨ INEFFABLE HUB V2.0.0 IS LIVE! ✨</h2>
+        <div class="modal-body">
+            <pre>‼️ THE END OF CUSTOMIZATION CHAOS IS HERE ‼️
+
+Tired of juggling a dozen apps for icons, another for widgets, and endlessly hunting for the perfect wallpaper? The search is over. The fragmentation ends today.
+
+After months of sneak peeks, revolutionary feature drops, and non-stop development, we are proud to launch the definitive toolkit for every Android enthusiast:
+
+✨ Ineffable Hub v2.0.0 is LIVE! ✨
+
+This isn't just an update. We've unified all our groundbreaking, "world-first" tools into one seamless, powerful, and unmatched command center for your device.
+
+💠 [What's inside](https://t.me/ineffablehub/238) ? 💠</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-828" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "INEFFABLE HUB PLUS"</span>
+            <button class="close-modal" onclick="closeModal('modal-828')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">INEFFABLE HUB PLUS</h2>
+        <div class="modal-body">
+            <pre>🆕 Ineffable Hub Plus v1.0.3 Update is Live!  
+
+🔥 ICON ENGINE ( First in Android community)  + Mockup Redesign + 2700 Wallpapers!
+
+🔧 Changelogs: 
+
+• ICON ENGINE  
+ – Generate custom icon packs from gallery images  
+ – Choose from 3 styles: Circle, Square, Original  
+ – Bulk image selector included  
+ – Output APK (sign via MT Manager)
+
+• Mockup Tool Overhaul  
+ – Fully redesigned mockup page  
+ – Fixed UI lag & freeze issues  
+ – Switched to Grid View 
+
+• Added 2700+ unlocked public wallpapers
+
+•  UI Fixes & Tweaks  
+ – Fixed overlapping with disabled gesture pill  
+ – Minor performance improvements throughout
+⚠️ Note: Gradle upgraded — clean install is required 
+
+Links 🔗 (For paid users only)
+
+.• [Download](https://t.me/c/2624096603/8985/9225) 
+ • [IconEngine Guide](https://t.me/c/2624096603/8900/9213)
+ • [Mt manager](https://t.me/c/2624096603/8900/9214) 
+ • [Filters zip](https://t.me/c/2624096603/8900/9215)
+
+   " Big thanks to @darkx_dev ( [Shonenx dev )](https://github.com/Darkx-dev/ShonenX) for improving UI and helping in fixing errors "
+ 
+📥 Update Now from Private Group or DM @ineffabletg to buy the latest version.  
+📣 Join update channels:  
+@ineffablehub | @flexify_updates</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-820" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "INEFFABLE HUB PLUS"</span>
+            <button class="close-modal" onclick="closeModal('modal-820')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">INEFFABLE HUB PLUS</h2>
+        <div class="modal-body">
+            <pre>Here our winners For Ineffable Hub Plus Giveaway 🏆 
+
+@VladimirPutin_777, 
+Shaitaan 
+@Kapil0198, 
+@ytarkadip, 
+@miauwews,
+
+[Winners choosing video ](https://t.me/Flexify_updates/821)
+[Bot source code](https://t.me/Flexify_updates/822)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-814" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "✨ WHAT’S NEW"</span>
+            <button class="close-modal" onclick="closeModal('modal-814')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">✨ WHAT’S NEW</h2>
+        <div class="modal-body">
+            <pre>🆕 Ineffable Hub v1.0.1 (Public) is Here!
+
+✨ What’s New
+🏠 Home Page — Fully Redesigned  
+⚙️ Settings Page — Sleeker & Simpler  
+🖼️ +250 New Wallpapers — Fresh collection with vibrant styles  
+🌌 +40 New Live Wallpapers  
+
+🔓 Available on GitHub 
+📥 Download  Now or update today and transform your setup.
+
+Download Here : [Release Page ](https://github.com/ineffablexd/Ineffable-Hub/releases/tag/v1.0.1)
+
+📣 Stay connected
+
+DM @ineffabletg to buy Plus version.
+📣 Join update channels:
+@ineffablehub | @flexify_updates</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-807" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "INEFFABLE HUB PLUS"</span>
+            <button class="close-modal" onclick="closeModal('modal-807')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">INEFFABLE HUB PLUS</h2>
+        <div class="modal-body">
+            <pre>🆕 Ineffable Hub Plus v1.0.1 Update is Live!
+⚙️ Refinements + New Power Tools!
+
+🔧 What's New:
+✅ Fixed Iconify page caching logic
+🖼️ Added Grid View + Toggle Button on Depth Wallpapers page for easier browsing
+👤 Added Grid View + Toggle Button on Profile Pictures page + improved caching
+🧩 New Feature: Preset Decompiler
+ – Extract fonts & images from any .apk, .kwgt, or .klwp widget file
+📦 Supports multiple APK extractions in one go
+
+[Preview](https://t.me/ineffablehub/201) 
+
+📥 Update Now from Private Group or DM @ineffabletg to buy the latest version.
+📣 Join update channels:
+@ineffablehub | @flexify_updates</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-802" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "GIVEAWAY 🎁"</span>
+            <button class="close-modal" onclick="closeModal('modal-802')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">GIVEAWAY 🎁</h2>
+        <div class="modal-body">
+            <pre>Giveaway 🎁 
+
+Total 5 lucky winners will be selected 🫣
+
+[App post](https://t.me/ineffablehub/194)
+
+Whats inside?
+🎨 4100+ stunning wallpapers with 35+ Categories 
+🎞️ 250+ live wallpapers (your own videos also supported)
+🌀 107 depth-style wallpapers ( supports Homescreen + Lockscreen)
+👤 1100+ aesthetic profile pictures
+🔤 685 fonts with a powerful Font Engine (Android 10–16)
+📦 Complete KWGT home setups & themes
+📈 100+ stylish widgets
+🧰 KWGT extractor tool
+🧊 5 unique icon packs
+🎨 Iconify configs – QS header, layout, and theme configs
+
+Some Preview: 
+ • [App Ui](https://t.me/ineffablehub/139?single)
+ • [walls](https://t.me/ineffablehub/152)
+ • [Depthwalls](https://t.me/ineffablehub/159?single)
+
+👀How to participate?
+
+1. Join Channel
+@ineffablehub
+@flexify_updates
+@flexify_discussion
+
+3. Share this event
+
+4. Join this Giveaway group ( [here](https://t.me/giveawaycorners) )
+
+5. Drop random Three numbers between 0 to 1000
+
+" I will select random number on 1 Aug (last day of offer ) "
+
+🚨If you have purchased it and still won then I will refund your money 
+
+🔗 Website: [Click here](https://ineffable-hub.vercel.app/)
+Free version: [Download](https://github.com/ineffablexd/Ineffable-Hub) 
+
+Dm @ineffabletg for any queries🤞</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-785" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "HTTPS://GITHUB.COM/MAYMAN007/FLEXIFY"</span>
+            <button class="close-modal" onclick="closeModal('modal-785')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">HTTPS://GITHUB.COM/MAYMAN007/FLEXIFY</h2>
+        <div class="modal-body">
+            <pre>Reminder: Both the Flexify app and API are fully open-source on GitHub!
+https://github.com/mayman007/Flexify
+
+The repo includes detailed setup instructions and a guide on how to [contribute by translating the app](https://github.com/mayman007/Flexify?tab=readme-ov-file#-translation-contributions) into your language.
+
+If you have any additional questions or need help, feel free to DM me at @mayman007tg.
+
+If you like the project, don’t forget to drop a ⭐ on GitHub</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-784" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FLEXIFY V2.0"</span>
+            <button class="close-modal" onclick="closeModal('modal-784')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FLEXIFY V2.0</h2>
+        <div class="modal-body">
+            <pre>**__🚀 Flexify v2.0 is here – our biggest update yet!__**
+
+We’ve been working hard to make Flexify better, more customizable, and smoother to use. Here’s what’s new in this major release:
+
+🈯 **Language Selection**
+Flexify now supports multiple languages! You can switch between English, Arabic, and Hindi — and you're welcome to contribute your own translation.
+
+🌌 **Ambient Effect**
+Add a subtle glow around images for a more immersive feel. This ambient visual effect is fully optional and can be toggled in the settings.
+
+🎨 **More Color Schemes**
+New beautiful color schemes are now available so you can personalize Flexify even further.
+
+🎞️ **Improved Animations**
+Enjoy smoother transitions and a more polished experience throughout the app.
+
+🔔 **Notification Support**
+Flexify can now receive notifications to keep you updated with the latest features, content, and news.
+
+🧭 **Persistent Page States**
+Flexify now remembers your scroll position and state when switching between pages.
+
+🛠️ **Under-the-Hood Improvements**
+The app and API have been refactored, optimized, and fully documented for easier maintenance and contributions.
+
+🧹 **Other Fixes & Enhancements**
+As always, we’ve included a bunch of smaller improvements and bug fixes to make your experience even better.
+
+---
+
+🙏 Thank you for all your support!
+Flexify has come a long way thanks to your feedback, encouragement, and love. We’re incredibly grateful to have such an amazing community. 💙
+
+📥 [Update Now](https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify)
+
+Credits:
+@ineffabletg - For designing and providing beautiful widgets & wallpapers. 
+@mayman007tg - For developing and maintaining the app & managing the server.
+[You 🫵](tg://settings) - For all of your continued support & love.
+
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-782" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "DEV : @INEFFABLETG"</span>
+            <button class="close-modal" onclick="closeModal('modal-782')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">DEV : @INEFFABLETG</h2>
+        <div class="modal-body">
+            <pre>✨ **Introducing Time Vault** – Your Ultimate Study Tracker & Focus Companion! 🔥📚
+
+Master your time, stay consistent, and level up your focus
+
+🎯 **Daily Goals** __• Set custom focus targets • Visual progress tracker__
+
+⏱ **Session Tracker** • __Start, pause, resume, stop sessions • Track time per subject__
+
+📊 **Stats & Analytics** • __View charts & trends • Weekly/daily breakdowns__
+
+🌟 **Star Rewards** • __Earn stars for completing goals • Gamified motivation__
+
+📔 **Personal Diary** • __Write reflections • Attach images and notes__
+
+👤 **Custom Profile** • __Personalize avatar & username__
+
+💬 **Motivational Quotes** • __Get inspired everytime __
+
+🌗 **Dark / Light Mode** • __Comfortable UI, day or night__
+
+💾 **Offline Storage** • __Fast local data with Sembast__
+
+🖌 **Modern UI **• __Clean Material You design, smooth UX__
+
+📸 [Screenshots](https://t.me/ineffablehub/116?single)
+
+📥 [Download Now & Stay on Track!](https://github.com/ineffablexd/Time-Vault/releases/tag/Time-vault)
+
+
+Dev : @ineffabletg
+Update channel: @ineffablehub @flexify_updates
+Discussion: @flexify_discussion
+
+#TimeVault #StudyTracker #FocusApp #Productivity #FlutterApp #Motivation #IneffableApps #TimeManagement</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-741" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🌟 INEFFABLE HUB HOTFIX 🌟"</span>
+            <button class="close-modal" onclick="closeModal('modal-741')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🌟 INEFFABLE HUB HOTFIX 🌟</h2>
+        <div class="modal-body">
+            <pre>🌟 Ineffable hub Hotfix 🌟
+
+Changelog : 
+ • Fixed Depth walls import 
+ • Fixed duplicate assets in live wallpaper section 
+ • Fixed gay like ripple effect on dark mode toggle button.
+
+
+Download 🔗: 
+
+https://github.com/ineffablexd/Ineffable-Hub/releases/tag/v1.0.0</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-738" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🎞LIVE WALLPAPERS"</span>
+            <button class="close-modal" onclick="closeModal('modal-738')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🎞LIVE WALLPAPERS</h2>
+        <div class="modal-body">
+            <pre>✨ **Introducing Ineffable Hub – Your Ultimate Personalization Toolkit! **🔥📱
+
+Transform your Android device into a truly ineffable experience – aesthetic, powerful, and uniquely yours
+
+`🎞`Live Wallpapers
+‣ Handpicked animated visuals 🌌
+‣ Set your own videos as wallpapers 🎥
+
+🌀 Depth Wallpapers
+‣ iOS & HyperOS-inspired layered designs ⚡
+
+🧩 Widgets, Home Setups & Themes
+‣ KWGT widgets + Home layouts 🏠
+‣ Beautiful pre-built setups for every mood 🎨
+
+🔤 Font Engine (Android 10–16)
+‣ Generate Magisk / KSU / KSU-Next modules instantly 💾
+‣ Choose fonts ➜ Export ➜ Flash. No limits 🔧
+
+🌟 Awesome custom Icon packs
+
+🎨 Iconify awesome setups configs
+
+🖌 Elegant UI
+‣ Smooth, fast & modern interface 🪄
+
+💖 Whether you're into minimal, vibrant, techy or cozy looks,
+Ineffable Hub gives you the tools to craft your perfect Android.
+
+[Screenshots](https://t.me/ineffablehub/58?single)
+
+[Download](https://github.com/ineffablexd/Ineffable-Hub/tree/main/release) 
+
+#IneffableHub #AndroidCustomization #LiveWallpapers #KWGTWidgets #FontEngine #Iconify #DepthWallpapers #MagiskModules #Personalization #Themes #AndroidMods</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-698" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "SUZU UI - KWLP PROJECT"</span>
+            <button class="close-modal" onclick="closeModal('modal-698')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">SUZU UI - KWLP PROJECT</h2>
+        <div class="modal-body">
+            <pre>Suzu UI - KWLP Project
+By @kitsuby2004 🦊
+
+NOTE: 
+• Need Root for LSPosed.
+• Only for HyperOS.
+• Requires 'OShape' app to move Notifications down and for Dock.
+
+Features:
+• The closest thing to iOS📱
+• Includes Dock and Lockscreen cover
+
+For Non-Root:
+• If you don't have Root use this version.
+https://t.me/Flexify_discussion/27374
+
+
+• This is the first version, It will be updated soon with more options and bug fixes 🔥
+• I accept suggestions and bug reports ❤️
+• Most likely lag when using the Control Center, 
+You are warned, it is because of the LSPosed module
+• I recommend using this Launcher Module 😻
+https://t.me/kashis_cringey_stuffs/380
+
+• OShape Tutorial
+https://t.me/kitsucloud/4
+
+• OShape link
+https://t.me/HyperOShape/2/5576
+
+🔥🔥NEED KLWP PRO🔥🔥
+
+
+Credits
+@Ineffabletg - For giving me permission to upload the project 
+@Flexify_updates - For giving me this space
+@xzakota - for HyperOS OShape
+@kakashi1v1 - for launcher mod</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-666" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🌟 KINTSUGI GHOST"</span>
+            <button class="close-modal" onclick="closeModal('modal-666')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🌟 KINTSUGI GHOST</h2>
+        <div class="modal-body">
+            <pre>🌟 Kintsugi ghost 
+
+An icon pack based on Ghost 👻 
+For Black Lovers
+
+3.7k+ icons ❣️
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+• Xos laucher 
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+Design by @Ineffabletg
+
+🔹 [Download  Here](https://t.me/Flexify_updates/667)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-656" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "✨ WHAT’S NEW?"</span>
+            <button class="close-modal" onclick="closeModal('modal-656')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">✨ WHAT’S NEW?</h2>
+        <div class="modal-body">
+            <pre>🎉 Project 10k – Celebrating 1 Year of Epic Customization! 🎉
+
+
+We’ve raised the bar with a mind-blowing collection of 10,068 wallpapers that will completely transform your customization game! 😍 Trust us, you don't want to miss this!
+
+✨ What’s New?
+
+• 10k wallpapers across multiple category – find the perfect one to match your style!
+
+🔥 Get ready to stand out – your home screen is about to get an epic makeover!
+
+📸 Screenshots: [Click here to preview](https://t.me/Flexify_updates/652?single)
+
+💬 Join the Discussion Group: @Flexify_discussion
+
+💜 Special Thanks to the incredible contributors:
+
+@Kitsuby2004
+@Saki_mura
+@diaryof_nil
+
+📥 Download Here – [Don’t wait, elevate your screen game NOW!](https://t.me/Flexify_updates/657)
+
+#Project10k #WallpaperGoals #Customization #LevelUpYourScreen #10kWallpapers #UltimateCustomization #TechStyle #HomeScreenMakeover #Flexify #WallpaperAddict #ScreenGoals
+
+~ by : @ineffabletg</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-631" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🌟 KINTSUGI MONOCHROME"</span>
+            <button class="close-modal" onclick="closeModal('modal-631')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🌟 KINTSUGI MONOCHROME</h2>
+        <div class="modal-body">
+            <pre>🌟 Kintsugi monochrome 
+
+An icon pack based on Taco Taco 
+For Black ~~Cock~~ lovers 🖤
+*Color
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+• Xos laucher 
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: Taco-taco packs 
+Special Thanks to jahir for his blueprint dashboard
+
+🔹 [Download  Here](https://t.me/Flexify_updates/632)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-624" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "✨ KINTSUGI ICON PACK  V1.1✨"</span>
+            <button class="close-modal" onclick="closeModal('modal-624')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">✨ KINTSUGI ICON PACK  V1.1✨</h2>
+        <div class="modal-body">
+            <pre>✨ Kintsugi Icon Pack  V1.1✨
+
+🔹 Changelogs 
+      Fixed small icons 
+
+🔹 Base pack
+Taco - Taco icon pack
+~ by ThemesOnFire
+
+🔹 Supported launcher 
+
+• Nova• ADW Ex
+• ADW • Action • Apex
+• Go • Google Now • Holo
+• Holo ICS • LG Home • Lineageos
+• Lucid • Moto • Niagra
+• Lawnchair • Pixel • Posidon
+• One Plus • Smart
+• Solo • Square Home • TSF
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: Taco-taco packs 
+Special Thanks to jahir for his blueprint dashboard
+
+🔹 [Download Here](https://t.me/Flexify_updates/625)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-621" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "✨ KINTSUGI ICON PACK ✨"</span>
+            <button class="close-modal" onclick="closeModal('modal-621')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">✨ KINTSUGI ICON PACK ✨</h2>
+        <div class="modal-body">
+            <pre>✨ Kintsugi Icon Pack ✨
+
+🔹 What's New?
+Kintsugi refines existing icon packs with a new touch to make them stand out. Every icon is designed to bring more style and clarity, while maintaining the essence of the originals. + 404 old wallpapers.
+
+📸 [Screenshots](https://t.me/Flexify_updates/617)
+
+🔹 Base pack
+[Taco - Taco icon pack
+~ by ThemesOnFire](https://play.google.com/store/apps/details?id=com.themesonfire.iconpack.taco_taco.paid)
+
+🔹 Supported launcher 
+• Nova
+• ADW Ex
+• ADW
+• Action
+• Apex
+• Go
+• Google Now
+• Holo
+• Holo ICS
+• LG Home
+• Lineageos
+• Lucid
+• Moto
+• Niagra
+• Lawnchair
+• Pixel
+• Posidon
+• One Plus
+• Smart
+• Solo
+• Square Home
+• TSF
+
+🔹 Discussion group @flexify_discussion
+🔹 Join Channel @flexify_updates 
+
+🔹Credits:
+Design by @Ineffabletg 
+Icon Resources: [Taco-taco packs ](https://play.google.com/store/apps/details?id=com.themesonfire.iconpack.taco_taco.paid)
+Special Thanks to jahir for his [blueprint dashboard](https://github.com/jahirfiquitiva/Blueprint)
+
+🔹Download : [Rn only for private members ](https://t.me/c/2435579252/8238/8241)
+
+🔹🤔How to apply?
+Open your launcher settings and select Kintsugi from the icon pack section.
+Enjoy your refreshed, modern home screen!
+
+✨ Ready to elevate your phone’s look?
+
+#KintsugiIcons #IconPack #HomeScreenCustomization #AndroidDesign</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-613" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🎉ALERT! FLEXIFY JUST GOT BETTER! 🚀"</span>
+            <button class="close-modal" onclick="closeModal('modal-613')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🎉ALERT! FLEXIFY JUST GOT BETTER! 🚀</h2>
+        <div class="modal-body">
+            <pre>🎉Alert! Flexify Just Got Better! 🚀
+
+We’re thrilled to introduce the latest update with some amazing additions to elevate your customization game! 😍
+
+✨ What’s New?
+
+🏠 8 Stunning Home Screen Setups – Fresh layouts to inspire your creativity!
+🌅 42 Brand-New 5K Wallpapers – Crisp, high-quality designs to level up your screen.
+📱 19 Awesome Widgets – Sleek, functional widgets to make your home screen shine.
+🛠 Minor Fixes and Improvements – Smoother performance and a better user experience.
+🔥 Update now and make your home screen truly flexible and fabulous!
+
+📸 Screenshots: [Click here to preview](https://t.me/Flexify_updates/611?single)
+💬 Join the Discussion Group: @Flexify_discussion
+☕️Wanna Donate : [Click here](https://t.me/Flexify_updates/549) 
+
+🙏 Credits: [This one lil mf for always motivating and supporting us😉🙃](tg://settings)
+
+📥 Download/Update Flexify: https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+
+💬 Let us know your favorite addition in the comments!
+
+~ by : @ineffabletg & @mayman007tg</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-595" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "- A CONSISTENT 5.0-STAR RATING ⭐"</span>
+            <button class="close-modal" onclick="closeModal('modal-595')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">- A CONSISTENT 5.0-STAR RATING ⭐</h2>
+        <div class="modal-body">
+            <pre>I just wanted to take a moment to celebrate what we’ve achieved together:
+
+- Over 1,000 downloads on the Play Store 📈
+
+- A consistent 5.0-star rating ⭐ 
+
+- Showing up at the top of Play Store searches 🔍
+
+
+These milestones wouldn’t have been possible without your incredible support. Whether it’s downloading the app, leaving a review, or simply spreading the word—you’ve all played a huge part in this journey.
+
+If you haven’t left a review yet, it would mean so much to hear your thoughts!
+
+📥 [Leave your review](https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify)
+
+Thank you for being part of this journey. Let’s see where we can go from here!</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-568" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "💌 FLEXIFY UPDATE AVAILABLE 💌"</span>
+            <button class="close-modal" onclick="closeModal('modal-568')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">💌 FLEXIFY UPDATE AVAILABLE 💌</h2>
+        <div class="modal-body">
+            <pre>💌 Flexify update available 💌
+
+What's new? 💭 
+
+- Added a save button for wallpapers😎
+- Added a "set with" option when setting a wallpaper😸
+- Minor fixes and improvements❣️
+
+🔹 What’s Flexify?
+Your all-in-one customization app for:
+✨ KWGT Widgets – Create unique widgets for your home screen.
+✨ Wallpapers – Explore a vast collection of breathtaking designs with 4k+ quality.
+Completely free and opensource without any ads 
+
+🔹 Why Choose Flexify?
+✔️ Simple, intuitive interface.
+✔️ Endless customization possibilities.
+✔️ Make your device truly yours.
+
+[Screenshots](https://t.me/Flexify_updates/568?single&comment=25277)
+
+[Buy yourself a coffee ☕ ](tg://settings)
+
+📥 Download Flexify Today!
+https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+Transform your home screen into a masterpiece. 
+
+[Donate 🔗 ](https://t.me/Flexify_updates/549)
+
+🔗 Join Flexify Now
+
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion
+🌟 Created with passion by @ineffabletg @mayman007tg</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-549" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "HEY FLEXIFY FAM! 💖"</span>
+            <button class="close-modal" onclick="closeModal('modal-549')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">HEY FLEXIFY FAM! 💖</h2>
+        <div class="modal-body">
+            <pre>Hey Flexify Fam! 💖
+
+It’s been a long journey, Flexify is now live on the Play Store after 4 amazing updates, featuring 80+ stunning widgets and 600+ cozy wallpapers! 🎨✨ and I couldn’t have done it without your incredible support and encouragement. Thank you for being part of this adventure! 🙏💌
+
+🎁 Want to Support Flexify?
+If you’ve enjoyed using Flexify, you can show your love by making a donation through the links below:
+
+💰Paypal : paypalharshit@gmail.com
+💰Google pay UPI id : [hrsaa00@okaxis](https://t.me/Flexify_discussion/23262)
+💰Kofi: https://ko-fi.com/flexify (Rn facing some issues)
+
+🌟👇
+Don’t worry—donations aren’t mandatory! You can also help by:
+🔗 Sharing this channel with your friends.
+📢 Promoting our app if you own any channel.
+
+🎉 What’s Next?
+We promise to keep bringing you tons of cozy stuff, completely ad-free and without any hidden costs! 🚀
+
+Thank you for being part of the Flexify family. Your support means allot for us! 🌍💖</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-531" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "SHARE THIS APP AND WRITE SOME REVIEWS 🙃"</span>
+            <button class="close-modal" onclick="closeModal('modal-531')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">SHARE THIS APP AND WRITE SOME REVIEWS 🙃</h2>
+        <div class="modal-body">
+            <pre>Share this app and write some reviews 🙃
+ https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-528" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "🔹 WHAT’S FLEXIFY?"</span>
+            <button class="close-modal" onclick="closeModal('modal-528')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">🔹 WHAT’S FLEXIFY?</h2>
+        <div class="modal-body">
+            <pre>🌟 Flexify – Redefine Your Home Screen! 🌟
+
+Unleash your creativity and give your device a stunning makeover with Flexify! 🎨✨
+
+🔹 What’s Flexify?
+Your all-in-one customization app for:
+✨ KWGT Widgets – Create unique widgets for your home screen.
+✨ Wallpapers – Explore a vast collection of breathtaking designs with 4k+ quality.
+Completely free and opensource without any ads 
+
+🔹 Why Choose Flexify?
+✔️ Simple, intuitive interface.
+✔️ Endless customization possibilities.
+✔️ Make your device truly yours.
+
+[Screenshots](https://t.me/Flexify_updates/525?single)
+
+📥 Download Flexify Today!
+https://play.google.com/store/apps/details?id=com.maymanxineffable.flexify
+Transform your home screen into a masterpiece. 
+
+🔗 Join Flexify Now
+Update channel: @flexify_updates
+Discussion group: @flexify_discussion
+🌟 Created with passion by @ineffabletg @mayman007tg</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-477" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FLEXIFY V4.0"</span>
+            <button class="close-modal" onclick="closeModal('modal-477')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FLEXIFY V4.0</h2>
+        <div class="modal-body">
+            <pre>::  🎀 New update 4.0🎀  ::
+
+Flexify V4.0 👀
+
+" Say no to boring widgets and walls😎"
+
+
+🌟Changelog
+- Added 106 minimal walls
+- 39 anime walls  
+- 39 aesthetic walls
+-39 female character etc
+-Added 5 new home setups 
+- Added 8 new clock widgets
+-7 more widgets 
+
+Total resources 
+-600+ walls
+-85+ widgets 
+
+💫[Screenshots](https://t.me/Flexify_updates/471?single)
+
+💫 Download link : [Private users only](https://t.me/c/2435579252/11/2047)
+
+
+
+⭐️Some fav Q&A
+
+🤌Can I download wallpapers?  - No ( Taking SS and downloading is prohibited) 
+  
+🤌Is it paid ?  - Flexify was free and will always be free 
+🤌Any support group? [Here](https://t.me/Flexify_discussion) 
+
+
+💟Major Credits 🤍:
+  
+🌟 For building app    [me](https://t.me/Ineffabletg)🙋
+🌟 For widgets     [me](https://t.me/Ineffabletg)🙋
+🌟 For wallpapers     [me](https://t.me/Ineffabletg)🙋
+🌟 For using brain to download it   [you](tg://settings)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-453" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FLEXIFY PLUS"</span>
+            <button class="close-modal" onclick="closeModal('modal-453')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FLEXIFY PLUS</h2>
+        <div class="modal-body">
+            <pre>👀👀
+Setup details:-
+
+Widgets - [Flexify plus ](https://t.me/Flexify_updates/449)
+Wallpaper - [Flexify plus ](https://t.me/Flexify_updates/449)
+Icon pack - [Vaness](https://play.google.com/store/apps/details?id=com.vaness.iconpack.app)
+Launcher - [Nova](https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-449" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "FLEXIFY PLUS"</span>
+            <button class="close-modal" onclick="closeModal('modal-449')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">FLEXIFY PLUS</h2>
+        <div class="modal-body">
+            <pre>::  🎀 New update 3.0🎀  ::
+
+Flexify Plus 👀
+
+__" Say no to boring widgets and walls😎"__
+
+
+🌟**__Changelog__**
+- Changed app dashboard to kuper __
+- Added 150 new walls ( 404 total ) 
+- Added 24 new widgets ( 69👻 total)
+-Added everything from first to till version 
+-__Added seperate options for home screen and lock screen wallpaper 
+-Added one iconify clock (will add rest soon) 
+
+[💫Screenshots](https://t.me/Flexify_updates/425?single)
+
+💫 How to download: 
+1️⃣ Follow flexify channel [click here](https://t.me/Flexify_updates) 
+2️⃣ Join discussion group  [click here](https://t.me/Flexify_discussion) 
+3️⃣ There is no steps download from [here](https://t.me/Flexify_updates/458).
+
+I wanna say sorry for those who forwarded but I have something better for you guys 🤞in next update 
+
+⭐**Some fav Q&A**
+
+🤌Can I download wallpapers?  - __No ( Taking SS and downloading is prohibited) __
+  
+**🤌Is it paid ?**  -__ Flexify was free and will always be free __
+**🤌Any support group?** [Here](https://t.me/Flexify_discussion) 
+
+🤌**Future update** - Depends on response 
+
+💟Major **Credits** 🤍:
+  
+🌟 For building app    [me🙋](https://t.me/Ineffabletg)
+🌟 For widgets     [me🙋](https://t.me/Ineffabletg)
+🌟 For wallpapers     [me🙋](https://t.me/Ineffabletg)
+🌟 For source code [Jahir😎](https://jahir.dev/)
+🌟 For using brain to download it   [you🫵](tg://settings)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-386" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "::  🎀 ＮＥＷ     ＵＰＤＡＴＥ 🎀  ::"</span>
+            <button class="close-modal" onclick="closeModal('modal-386')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">::  🎀 ＮＥＷ     ＵＰＤＡＴＥ 🎀  ::</h2>
+        <div class="modal-body">
+            <pre>::  🎀 Ｎｅｗ     ｕｐｄａｔｅ** **🎀  ::
+
+**𝐅𝐥𝐞𝐱𝐢𝐟𝐲 𝐕𝟐.𝟎 **👀 ( outdated ) 
+
+
+🌟**__Changelog__**
+-- __Redesign and optimised previous widgets
+-- Removed old walls and addded new 150 Full HD walls
+-- added 16 new widgets and 4 new Home setups
+-- added 13 Depth walls for Home screen
+-- Removed widget page tint ( App change )
+-- Removed save button ( not working dky )__
+ 
+ 🌟**Wallpapers category :** - 
+               __Why not just try ?__
+
+💫**Screenshots**  : __send yours first 😉__
+
+💫**Downloads** 
+💌Paid users : too late 
+
+💌Lazy users : too late 
+
+💌Normal users: too late 
+
+⭐**Some fav Q&A**
+
+🤌Can I download wallpapers?  Outdated 
+  
+**🤌Is it paid ?   **__Yes 69$ only__
+
+🤌**Can I use is for free ? ** __May be xd__
+
+**🤌Any support group?**    __Here__
+
+🤌**Future updates ?   **🥲 No
+
+🤌**What your motivation?**
+
+~~Your juicy money 🤑~~ ❌
+~~Subscribers~~ ❌
+~~Reactions~~❌
+I don't know ✅
+
+💟**Credits** 🤍:
+  
+🌟 For building app    [me🙋](https://t.me/Ineffabletg)
+🌟 For widgets     [me🙋](https://t.me/Ineffabletg)
+🌟 For wallpapers     [me🙋](https://t.me/Ineffabletg)
+🌟 For choosing release time @asim_playz
+
+🌟 For using brain to download it   [you🫵](tg://settings)</pre>
+        </div>
+    </div>
+</div>
+        
+<div id="modal-364" class="modal">
+    <div class="modal-content">
+        <div class="terminal-header" style="margin: -40px -40px 30px -40px; border-radius: 12px 12px 0 0;">
+            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+            <span style="margin-left: 20px; font-family: monospace; font-size: 0.9rem; color: #aaa;">app_inspector --target "𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( OUTDATED)"</span>
+            <button class="close-modal" onclick="closeModal('modal-364')" style="margin-left: auto; position: static; background: transparent; font-size: 1.5rem; height: auto; width: auto; color: #555;">&times;</button>
+        </div>
+        <h2 style="margin-bottom: 25px; font-family: monospace; color: var(--accent-orange); font-size: 1.8rem; letter-spacing: -1px;">𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( OUTDATED)</h2>
+        <div class="modal-body">
+            <pre>𝗙𝗹𝗲𝘅𝗶𝗳𝘆 𝗩𝟭.𝟬 🍄 ( outdated)
+               💜💜💜
+__What's inside?__
+     -- 💠 **Seven** Functional Home screen setups 
+     -- 💠 **Eighteen** Widgets 🌟
+     -- 💠 **One Hundred** Handpicked wallpapers 
+     
+        __Wallpapers category : - __
+            -- __Anime__ ✅
+            -- __Aesthetic__ ✅
+            -- __Simple walls__ ✅
+            -- __Retro walls __✅
+            -- __Illustrations__ ✅
+
+[__Screenshots__](https://t.me/customisationfreaks/359?single)
+
+`Some fav Q`&A
+
+**Requirements ??**
+       -- Kwgt pro application for widgets 
+       -- A tiny amount of brain 🧠 
+       -- Flexify app itself xd 
+
+**Can I download wallpapers?**
+      -- outdated 
+**Is it paid ?**
+       -- __Yes only 69$ 💸__
+
+**Can I use is for free ? **
+       -- __Ofcourse guys __ (⁠◠⁠‿⁠◕⁠)  outdated 
+
+**Any support group? **
+       -- [__Here__](https://t.me/+N_5oElBZIE5kMTE1)
+
+**Future updates ?**
+      -- __~~yes~~ Depends🙃 on response __
+
+**What you wants for motivation**?
+      -- __~~Your juicy money 🤑~~__ __Just keep
+       sharing and supporting channel__
+
+
+**Credits 🤍:**
+
+• __Who builds the app? __ -- [Me](https://t.me/ineffabletg)🫣
+• __Who creates widgets ? __ -- [Me](https://t.me/Ineffabletg)🙋‍♂️
+• __Who picked wallpapers? __-- [Me](https://t.me/Ineffabletg) 👉👈
+
+• __Who wants it for free ? __-- [You🫵](tg://settings)</pre>
+        </div>
+    </div>
+</div>
+        
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Reveal animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('active');
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

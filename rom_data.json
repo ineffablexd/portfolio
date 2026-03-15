@@ -1,0 +1,482 @@
+[
+    {
+        "id": "187",
+        "name": "LineageOs\n\nLineageOS 20",
+        "android_version": "13.0",
+        "build_date": "09-Jul-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Rom(1.2gb)",
+                "url": "https://t.me/ineffablebuilds/189?single"
+            },
+            {
+                "label": "Bit gapps",
+                "url": "https://t.me/ineffablebuilds/190"
+            }
+        ],
+        "screenshots": null,
+        "changelog": "",
+        "notes": ""
+    },
+    {
+        "id": "170",
+        "name": "ArrowOs 13.1 EXP",
+        "android_version": "13.0",
+        "build_date": "18-May-2025",
+        "maintainer": "N/A",
+        "links": [
+            {
+                "label": "Vanilla",
+                "url": "https://t.me/ineffablebuilds/172"
+            },
+            {
+                "label": "Nikk gapps",
+                "url": "https://t.me/ineffablebuilds/162"
+            }
+        ],
+        "screenshots": null,
+        "changelog": "\u2022 Shipped with\u00a0 Takoyaki R4 (Non-ksu kernel)\n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Improved touch response\n\u2022 Improved scrolling and app switching \n\u2022 Blur enabled\n\u2022 DRM L1 support \n\u2022 Improved ram management in 4gb device for multitasking\n\u2022 Kanged all los exp + extra modules \n\u2022 No ksu, viper, doly, bla bla\n\n\ud83d\udc8cRecommendations\n\u2022 Turn off blur in 4gb ram\n\u2022 Great for daily usage\n\u2022 Don't flash encore moudle\n\u2022 For KSU use tako r4 KSU kernel\n\u2022 [Suitable Gaming modules](https://t.me/ineffablebuilds/175)\n\n\ud83d\udce5 Download: [Vanilla](https://t.me/ineffablebuilds/172)\n[Nikk gapps](https://t.me/ineffablebuilds/162)\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat",
+        "notes": ""
+    },
+    {
+        "id": "163",
+        "name": "Spark OS exp",
+        "android_version": "13.0",
+        "build_date": "13-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla",
+                "url": "https://t.me/ineffablebuilds/164?single"
+            },
+            {
+                "label": "Gapps",
+                "url": "https://t.me/ineffablebuilds/165?single"
+            },
+            {
+                "label": "Nik gapps",
+                "url": "https://t.me/ineffablebuilds/162"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/163?single&comment=72553",
+        "changelog": "",
+        "notes": "\u2022 Shipped with\u00a0 4.14.318-neOliT \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Improved touch response \n\u2022 Improved scrolling and app switching \n\u2022 Improved TCP\n\u2022 Blur enabled \n\u2022 DRM L1 support \n\u2022 Kanged all los exp + extra modules \n\u2022 No ksu, viper, doly, bla bla \n\nRom has allot of options so feel free to explore \ud83e\udd1e\n\n\ud83d\udccc Recommendation\n\u2713 Recommended for daily usage\n\u2713 Recommended for gaming in 6gb+ ram \n\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "160",
+        "name": "Miku UI",
+        "android_version": "13.0",
+        "build_date": "13-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla",
+                "url": "https://t.me/ineffablebuilds/161"
+            },
+            {
+                "label": "Nik gapps",
+                "url": "https://t.me/ineffablebuilds/162"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/160?single&comment=69776",
+        "changelog": "",
+        "notes": "\u2022 Shipped with\u00a0 4.14.318-neOliT \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Fixed bluetooth \n\u2022 Fixed IMS services \n\u2022 Fixed lag in qs tile editing \n\u2022 Fixed camera issue \n\u2022 Added tweaks from los20 exp && kanged some other modules for smoother ui\n\u2022 Improved TCP\n\u2022 Blur enabled \n\u2022 DRM L1 support \n\u2022 No ksu, viper, doly, bla bla \n\n\"Fp deletes after reboot\"\n\n\ud83d\udccc Recommendation\n\u2713 Recommended for daily usage\n\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "147",
+        "name": "EvolutionX 9.9.3",
+        "android_version": "14.0",
+        "build_date": "05-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Click here",
+                "url": "https://drive.google.com/file/d/1c0h5fcO629XW2ejm1yfPucmL4_V8P6U-/view?usp=sharing"
+            },
+            {
+                "label": "Click here",
+                "url": "https://t.me/ineffablebuilds/148"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/147?single&comment=59745",
+        "changelog": "",
+        "notes": "\u2022 Based on latest 1 April 2025 android security patch \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\nGapps : \n\u2022 Includes Pixel launcher, Ai wallpaper, Gemini etc.\n\u2022 Device is certified and safetynet passed by default\n\u2022 Shipped with neural kernel \n\nVanilla :\n\u2022 Basic integrity passed by default\n\u2022 Added tweaks for better smoothness and ram management in 4gb ram (1.3 to 1.8gb free) \n\n\ud83d\udccc Recommendation\n\u2022 For 4gb users don't you ever dare to flash gms one\n\u2022 Vanilla one runs smoother in 4gb ram\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "145",
+        "name": "Project Sakura 9.5",
+        "android_version": "14.0",
+        "build_date": "05-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla",
+                "url": "https://t.me/ineffablebuilds/146"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/145?single&comment=59723",
+        "changelog": "",
+        "notes": "\u2022 Based on latest 1 April 2025 android security patch \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Basic integrity passed by default\n\u2022 Shipped with Takoyaki r4 kernel by elohim ( non ksu )\n\n\n\ud83d\udcccRecommendation \n\u2713 Good for daily usage, smooth like los as it's a los fork with some customisation \n\u2713 Recommended for 4gb users\n\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "143",
+        "name": "Project Blaze 3.8 EOL",
+        "android_version": "14.0",
+        "build_date": "05-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla\ud83d\udd4a\ufe0f",
+                "url": "https://t.me/ineffablebuilds/144"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/143?single&comment=59682",
+        "changelog": "",
+        "notes": "\u2022 Shipped with\u00a0 Takoyaki R4  -Non-KSU kernel by elohim\n\u2022 Passes basic integrity by default \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\n\ud83d\udccc Recommendation\n\u2713 Good and stable for 6gb+ users \n~ Kinda laggy in heavy tasks for 4gb users \n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "140",
+        "name": "LineageOS 21",
+        "android_version": "14.0",
+        "build_date": "03-May-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla  ~ 1.3GiB",
+                "url": "https://t.me/ineffablebuilds/141"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/140?single&comment=57859",
+        "changelog": "",
+        "notes": "\u2022 Based on latest 1 April 2025 android security patch\n\u2022 Shipped with\u00a0 Takoyaki R4  -Non-KSU kernel by elohim\n\u2022 Passes basic integrity by default \n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 A lil volume boost on main speaker\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Imported tweaks from los20 exp \n\u2022 No ksu kernel, no viper, no Dolby, no realme driac, no customisation, no random reboots, no jitters\n\n__\"First boot takes time so don't panic \ud83d\ude4f\"__\n\n\ud83d\udccc Recommendation\n\u2713 Smooth and stable for daily usage\nBb decent ~ 11-14\u2105per hr ( depends on user)\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "128",
+        "name": "Crdroid 10.13 eol",
+        "android_version": "14.0",
+        "build_date": "27-Apr-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.5GiB",
+                "url": "https://t.me/ineffablebuilds/129"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/128?single&comment=48086",
+        "changelog": "",
+        "notes": "\u2022 Shipped with\u00a0[Nostalgic kernel](https://t.me/ineffablebuilds/125) (Non KSU)\n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 Ui smoothness improved \n\u2022 Enhanced touch response \n\n\ud83d\udccc Recommendation\n\u2713 Recommended for gaming and heavy tasks\n\u2713 Great for stability and daily usage\n\u2713 Good for customisation\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "122",
+        "name": "Project infinity 1.7",
+        "android_version": "14.0",
+        "build_date": "27-Apr-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.5GiB",
+                "url": "https://t.me/ineffablebuilds/124?single"
+            },
+            {
+                "label": "Gapps ~ 1.7GiB",
+                "url": "https://t.me/ineffablebuilds/123?single"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/122?single&comment=48061",
+        "changelog": "",
+        "notes": "\u2022 Shipped with\u00a0[Nostalgic kernel](https://t.me/ineffablebuilds/125) (Non KSU)\n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 fixed fp issue \n\n\ud83d\udccc Recommendation\n\u2713 Good for customisation\n\u2713 Great for 6gb+ users as it's a heavy rom so kinda lag in 4gb while doing heavy tasks\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "117",
+        "name": "MatrixxOS 10.12",
+        "android_version": "14.0",
+        "build_date": "26-Apr-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.5GiB",
+                "url": "https://t.me/ineffablebuilds/119"
+            },
+            {
+                "label": "Nikgapps",
+                "url": "https://t.me/ineffablebuilds/118"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/117?single&comment=47200",
+        "changelog": "",
+        "notes": "\u2022 Based on 1 April 2025 ASB\n\u2022 Shipped with\u00a0 openela kernel (Non KSU)\n\u2022 Ear piece speaker gain increased by +7db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 Improved touch response for fluid like experience in 4gb\n\n\ud83d\udccc Recommendation\n\u2713 Good and stable for daily usage \n\u2713 Better ram management in 4gb \nBb is needs tweaks\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "111",
+        "name": "LineageOS 20 exp",
+        "android_version": "13.0",
+        "build_date": "24-Apr-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Bit gapps",
+                "url": "https://t.me/ineffablebuilds/96"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/93?single&comment=41026",
+        "changelog": "",
+        "notes": "\u2022 Based on 5 March 2025 ASB\n\u2022 Sarcastic build with sus strings\n\u2022 Shipped with\u00a0 4.14.318-neOliT ( Op kernel )\n\u2022 Ear piece speaker gain increased by +5db ( calling volume increased )\n\u2022 Signed with private keys\n\u2022 Roger new lk added\n\u2022 New realme logo added\n\u2022 Fixed call sound issue in JIO SIM for indian users\n\u2022 Increased touch sampling rates \n\u2022 [Improved and kanged some touch and ram related modules for fluid like experience in 4gb](https://t.me/ineffablebuildschat/45664?single)\n\u2022 Improved TCP\n[Detailed tweaks with explanation](https://t.me/ineffablebuilds/111?comment=45659)\n\n\ud83d\udccc Recommendation\n\u2713 Highly recommend for those who wants butter like ui experience in 4gb ram\n\u2713 Beast for gaming\nSmoothness ++\n\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "106",
+        "name": "crDroid",
+        "android_version": "13.0",
+        "build_date": "23-April-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.30GiB",
+                "url": "https://t.me/ineffablebuilds/107"
+            },
+            {
+                "label": "Recommended gapps ",
+                "url": "https://t.me/ineffablebuilds/108"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/57?single&comment=3477",
+        "changelog": "\u2022 Blur enabled\n\u2022 Give atleast 24hr to settle rom \n\u2022 Shipped with\u00a0 4.14.318-neOliT kernel\n\u2022 [Signed with private keys](https://t.me/ineffablebuilds/106?single&comment=45237) \n\u2022 [Drm issue fixed](https://t.me/ineffablebuilds/106?comment=45235) \n\u2022 lockscreen cutout fixed \n\u2022 PGA gain doubled \n\u2022 Roger's new lk included ( no need to flash orange state error module )\n\u2022 Battery + performance orientated ROM\n\n\ud83d\udccc Overview:\n\u2713 Recommended for daily usage + gaming\n\u2713 Use default kernel with loda lasan mods for hard-core gaming \n\n\u274c Cons:\n\u2022 \ud83d\udeab Built-in screen recorder not working ( source side issue ) [Use this for Screen recording](https://t.me/ineffablebuilds/62)\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat",
+        "notes": ""
+    },
+    {
+        "id": "93",
+        "name": "LineageOS 20",
+        "android_version": "13.0",
+        "build_date": "13-Apr-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.2GiB",
+                "url": "https://t.me/ineffablebuilds/94?single"
+            },
+            {
+                "label": "Vanilla ~ 1.2GiB",
+                "url": "https://t.me/ineffablebuilds/95?single"
+            },
+            {
+                "label": "Bit gapps",
+                "url": "https://t.me/ineffablebuilds/96"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/93?single&comment=41026",
+        "changelog": "",
+        "notes": "\u2022 Based on 5 March 2025 ASB\n\u2022 Blur disabled\n\u2022 Sarcastic build with sus strings\n\u2022 Tuned props for best performance and UI response \n\u2022 Tuned LMKD for better multitasking \n\u2022 Shipped with\u00a0 4.14.318-neOliT ( Op kernel )\n\u2022 \u274c KSU Next (Flash any KSU Next kernel)\n\u2022 Ear piece speaker gain increased by +5db ( calling volume increased )\n\u2022 [Drm fixed\n\u2022 Signed with private keys](https://t.me/ineffablebuilds/93?single&comment=41080)\n\u2022 Roger new lk added\n\n\ud83d\udccc Recommendation\n\u2713 Best for daily usage and multitasking.\n\ud83d\udeab Gaming not as good as Arrow or nusa so not recommended for hardcore gamers\n\n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "81",
+        "name": "ArrowOs 13.1 EOL2.1",
+        "android_version": "13.0",
+        "build_date": "14-March-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Gapps",
+                "url": "https://t.me/ineffablebuilds/68"
+            }
+        ],
+        "screenshots": null,
+        "changelog": "For : Realme 6/6i(Indian)/6s/7/Narzo/Narzo 20 Pro/Narzo 30 4G [STABLE]\n\n\u2022 \ud83d\udc64 Maintainer: @ineffabletg \n\u2022 \ud83d\udccc Android version: 13.0\n\u2022 \ud83d\uddd3 Build date: 14-March-2025\n\u2022 \ud83d\udd27 Based on:  JAN 2024 ASB \n\n\u26a0\ufe0f\" Clean flash is necessary from old EOL builds \" \n\nRam tests and graphs: Check post \n\nGaming ( same as eol 2 build ) \n\nFinal changelogs :\n\n\u2022 Blur disabled\n\u2022 Performance oriented build\n\u2022 Shipped with  4.14.318-neOliT ( Op kernel )\n\n\u2022 Fixed UI jitter while using built in screen recoder\n\u2022 Updated codecs ( audio mute issue fixed )\n\u2022 Updated Vendor & Sepolicy from Samar's trees\n\u2022 Kanged Launcher from ArrowOS-Extended ( As it has option to show memory usage in recent) \n\u2022 Nuked system wide logs\n\n\u2022 Fixed DRM\n\u2022 Fixed Brightness values (kanged from samar's DT)\n\u2022 Added some props for better gaming + battery saving\n\u2022 Improved Smoothness",
+        "notes": ""
+    },
+    {
+        "id": "74",
+        "name": "ArrowOs 13.1 EOL2",
+        "android_version": "13.0",
+        "build_date": "13-March-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Old build link \ud83d\udd17 ",
+                "url": "https://t.me/ineffablebuilds/69"
+            },
+            {
+                "label": "Kanged Launcher from ArrowOS-Extended ",
+                "url": "https://t.me/ineffablebuilds/74?single&comment=7254"
+            }
+        ],
+        "screenshots": null,
+        "changelog": "\u2022 [Fixed UI jitter while using built in screen recoder ](https://t.me/ineffablebuilds/74?comment=7253)\n\u2022 Updated codecs ( audio mute issue fixed ) \n\u2022 Updated Vendor & Sepolicy from Samar's trees\n\u2022 [Kanged Launcher from ArrowOS-Extended ](https://t.me/ineffablebuilds/74?single&comment=7254)\n  ( As it has option to show memory usage in recent) \n\u2022 Nuked system wide logs and some minor fixes for better  performance \n\nRest things are untouched \ud83d\ude0b performance is improved for sure \n\n[EOL CPU throttling](https://t.me/ineffablebuildschat/5612) vs [EOL2 CPU throttling ](https://t.me/ineffablebuilds/74?comment=7258)\n( Both Raw without mods ) \n\n\ud83d\udce5 Download: \ud83c\udf3f Vanilla ~ [1.2GiB](https://t.me/ineffablebuilds/75)\n\n[Bgmi 90fps test](https://t.me/ineffablebuilds/76) \n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat",
+        "notes": ""
+    },
+    {
+        "id": "69",
+        "name": "ArrowOs 13.1 EOL",
+        "android_version": "13.0",
+        "build_date": "13-March-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.2GiB",
+                "url": "https://t.me/ineffablebuilds/70"
+            },
+            {
+                "label": "Recommended gapps",
+                "url": "https://t.me/ineffablebuilds/68"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/69?single&comment=5627",
+        "changelog": "",
+        "notes": "\u2022 Blur disabled\n\u2022 Performance oriented build \n\u2022 Shipped with\u00a0 4.14.318-neOliT ( Op kernel ) \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\u2022 [How to pass safetynet with Magisk?](https://t.me/ineffablebuildschat/5650?single)\n\u2022 [Extra features (module based)](https://t.me/ineffablebuildschat/5647)\n\n\ud83d\udccc Recommendation:\n\u2713 Best for gaming\n\u2713 Best for battery with bolt v3 kernel\n\u2713 Highly recommended for daily usage\n\n\"Right now it's signed with test keys as signing with private keys kills BT function\"\n\n\"[A short note by dev](https://t.me/ineffablebuilds/71)\" \n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "65",
+        "name": "ArrowOs Extended 13.1",
+        "android_version": "13.0",
+        "build_date": "11-March-2025",
+        "maintainer": "@ineffabletg (Vanilla)",
+        "links": [
+            {
+                "label": "Recommended gapps",
+                "url": "https://t.me/ineffablebuilds/68"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/65?single&comment=4602",
+        "changelog": "",
+        "notes": "#Vanilla\n\u2022 Blur enabled\n\u2022 Shipped with\u00a0 4.14.318-neOliT ( Op kernel ) \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\u2022 Signed with private keys \n\u2022 Switched to pratham's DT\n\n#gapps\nBlur enabled\n\u2022 Shipped with\u00a0 4.14.320-Blaze+ kernel \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\u2022 Signed with private keys \n\u2022 Safety net passed by default \ud83d\udc8c\n\n\ud83d\udccc Suggestions : \n\u2713 Recommended for daily usage\n\u2713 Gaming needs mods \n\nUpdate channel: @ineffablebuilds\nSupport Group: @ineffablebuildschat"
+    },
+    {
+        "id": "57",
+        "name": "crDroid 9.20 EOL 2.0",
+        "android_version": "13.0",
+        "build_date": "10-March-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.20GiB",
+                "url": "https://t.me/ineffablebuilds/58"
+            },
+            {
+                "label": "Recommended gapps",
+                "url": "https://t.me/ineffablebuilds/59"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/57?single&comment=3477",
+        "changelog": "",
+        "notes": "\u2022 Blur enabled\n\u2022 Give atleast 24hr to settle rom \n\u2022 Shipped with  4.14.318-neOliT ( Op kernel ) \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\u2022 Signed with private keys \n\u2022 Battery + performance orientated ROM\n\u2022 **UI smooth as hell **\n\u2022 Force LTE CA support\n\u2022 Parallel space + Unlimited Google photos + Unlock higher fps + Integrity spoof support\n\n\n\ud83d\udccc"
+    },
+    {
+        "id": "36",
+        "name": "Voltage OS 4.2",
+        "android_version": "15.0",
+        "build_date": "24-Feb-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Rom check list",
+                "url": "https://t.me/ineffablebuilds/37"
+            },
+            {
+                "label": "Vanilla ~ 1.57GiB",
+                "url": "https://t.me/ineffablebuilds/38"
+            },
+            {
+                "label": "NikGapps",
+                "url": "https://t.me/ineffablebuilds/39"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuildschat/1642?single",
+        "changelog": "",
+        "notes": "\u2022 Blur disabled \n\u2022 Give atleast 48hr to settle rom \n\u2022 Shipped 4.14.348-openela kernel \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\u2022 Sandgapps support\n\u2022 Force LTE CA & Private DNS\n\u2022 Some Graphen OS features \n\n\ud83d\udee0 [Extra tweaks for 4gb users ](https://t.me/ineffablebuilds/36?comment=1667)\n\n\ud83d\udccc"
+    },
+    {
+        "id": "25",
+        "name": "CrdroidOs 11.2",
+        "android_version": "15.0",
+        "build_date": "19-Feb-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Rom info ",
+                "url": "https://t.me/ineffablebuilds/25?single&comment=492"
+            },
+            {
+                "label": "Vanilla ~ 1.50GiB",
+                "url": "https://t.me/ineffablebuilds/26?single"
+            },
+            {
+                "label": "NikGapps",
+                "url": "https://t.me/ineffablebuilds/27?single"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/25?single&comment=459",
+        "changelog": "",
+        "notes": "\u2022 Blur disabled \n\u2022 Give atleast 48hr to settle rom \n\u2022 Shipped 4.14.348-openela kernel \n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\n\u2699\ufe0f [Kernel 1](https://t.me/Roms_Kernels_Builds/558) | \n\n\ud83c\udff7 -- For 4GB RAM users\n\u2022 \ud83e\udd21Blur disabled \n\u2022 \u2728 Smooth UI & app switching.\n\u2022 \ud83d\udcca Fine RAM management (1.1-1.7GB free RAM).\n\n\ud83d\udee0 Extra tweaks for 4gb users \n\u2022 \ud83d\udeab Disable notification dots of launcher.\n\u2022 \ud83d\udeab Disable system profile.\n\u2022 \ud83d\udeab Disable enhanced notifications.\n\u2022 \u274c Don\u2019t enable memory usage profiling.\n\n\ud83d\udccc"
+    },
+    {
+        "id": "11",
+        "name": "LineageOS 22.1",
+        "android_version": "15.0",
+        "build_date": "16-Feb-2025",
+        "maintainer": "@ineffabletg",
+        "links": [
+            {
+                "label": "Vanilla ~ 1.30GiB",
+                "url": "https://t.me/ineffablebuilds/12"
+            },
+            {
+                "label": "NikGapps",
+                "url": "https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/27-Jan-2025/NikGapps-core-arm64-15-20250127-signed.zip/download"
+            }
+        ],
+        "screenshots": "https://t.me/ineffablebuilds/11?single&comment=140",
+        "changelog": "",
+        "notes": "\u2022 \ud83d\udeab Removed LOS recovery (won\u2019t replace your existing recovery).\n\u2022 \ud83c\udfaf Built as minimalist as possible.\n\u2022 \u274c KSU Next (Flash any KSU Next kernel).\n\n\u2699\ufe0f [Kernel 1](https://t.me/RM6785_Chat_OT/198313/199335) | \n\n\ud83c\udff7 -- For 4GB RAM users\n\u2022 \u26a1\ufe0f Minimal build, no extra features.\n\u2022 \u2728 Smooth UI & app switching.\n\u2022 \ud83d\udcca Good RAM management (1.3-1.8GB free RAM).\n\n\ud83d\udee0 Extra tweaks for 4gb users \n\u2022 \ud83d\udeab Disable notification dots of launcher.\n\u2022 \ud83d\udeab Disable system profile.\n\u2022 \ud83d\udeab Disable enhanced notifications.\n\u2022 \u274c Don\u2019t enable memory usage profiling.\n\n\ud83d\udccc"
+    },
+    {
+        "id": "3",
+        "name": "RUI2\n\nMistOS",
+        "android_version": "15",
+        "build_date": "N/A",
+        "maintainer": "N/A",
+        "links": [
+            {
+                "label": "Here",
+                "url": "https://t.me/ineffablebuilds/4"
+            },
+            {
+                "label": "Here",
+                "url": "https://t.me/ineffablebuilds/3?single&comment=54"
+            },
+            {
+                "label": "Here",
+                "url": "https://t.me/MistOSUpdate/122"
+            },
+            {
+                "label": "join here",
+                "url": "https://t.me/RM6785_Chat_OT"
+            }
+        ],
+        "screenshots": null,
+        "changelog": "- Device : A15 Build ( my first build ) \n- Source :  [Here](https://t.me/MistOSUpdate/122)",
+        "notes": "- First boot takes time ~ 7min ( if not booted then restart it will boot ) \n- Don't tick on \" replace recovery to MistOs recovery\" as recovery is not included \n- Give time to settle for rom \n\n ! ! For 4gb users !!\n- don't use qs widgets \n- turn on zram from battery section \n- not recommended for daily usage \n\n[Battery stats ](https://t.me/ineffablebuilds/3?comment=122)\n\nBug : screen recorder"
+    }
+]
