@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Info | Ineffable</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* Specific Styles for Dev Info Page */
+        .terminal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .terminal-card {
+            background: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .terminal-header {
+            background: #222;
+            padding: 10px 15px;
+            display: flex;
+            gap: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .red { background: #ff5f56; }
+        .yellow { background: #ffbd2e; }
+        .green { background: #27c93f; }
+
+        .terminal-body {
+            padding: 20px;
+            color: #d1d1d1;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .terminal-body .cmd { color: var(--accent-orange); font-weight: bold; }
+        .terminal-body .sep { color: #555; margin: 10px 0; }
+        .terminal-body .label { color: var(--accent-lime); }
+
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .tag {
+            background: var(--bg-card-dark);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid transparent;
+            transition: var(--transition-smooth);
+        }
+
+        .skill-item:hover {
+            border-color: var(--accent-lime);
+            background: rgba(181, 230, 29, 0.05);
+        }
+
+        .channel-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .channel-link {
+            padding: 15px 20px;
+            background: var(--bg-card-dark);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid var(--border-color);
+            transition: var(--transition-smooth);
+        }
+
+        .channel-link:hover {
+            border-color: var(--accent-orange);
+            transform: translateX(5px);
+        }
+
+        .channel-link span { font-size: 0.9rem; color: var(--text-secondary); }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Navigation -->
+    <nav class="nav-container">
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i></a></li>
+            <li><a href="index.html#projects"><i class="fas fa-folder-open"></i></a></li>
+            <li><a href="devinfo.html" class="active"><i class="fas fa-user"></i></a></li>
+            <li><a href="index.html#contact"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Sticky Sidebar (Reusing for continuity) -->
+        <aside class="sidebar">
+            <div class="sticky-wrapper">
+                <div class="profile-card">
+                    <div class="profile-portrait">
+                        <img src="assets/profile.png" alt="Ineffable">
+                    </div>
+                    <div class="profile-info">
+                        <h1>Ineffable</h1>
+                        <p style="margin-top: 10px; color: #666; font-weight: 500;">Electrical Engineer & Dev</p>
+                        <div class="tag-row" style="justify-content: center;">
+                            <span class="tag">Age: 25</span>
+                            <span class="tag">India 🇮🇳</span>
+                        </div>
+                        <div class="profile-socials">
+                            <a href="https://x.com/ineffable0xd" class="social-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/_vsharma_06/" class="social-btn"><i class="fab fa-instagram"></i></a>
+                            <a href="https://t.me/ineffabletg" class="social-btn"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Content Section -->
+        <div class="content-area">
+            
+            <section class="reveal visible">
+                <h2 style="font-size: 4rem; font-weight: 900; line-height: 0.9; margin-bottom: 20px;">BIO &<br>TECH INFO</h2>
+                <div class="tag-row">
+                    <span class="tag">🖤 Technophile</span>
+                    <span class="tag">📱 ROM enthusiast</span>
+                    <span class="tag">✍️ Designer</span>
+                    <span class="tag">🤡 Memer</span>
+                </div>
+                <p class="hero-description" style="max-width: 100%;">
+                    Hey there! I’m Vicky Sharma (Ineffable), an Electrical Engineer with a strong passion for customization and custom ROMs. 
+                    While my professional background is in engineering, I enjoy experimenting with new technologies and creating custom apps. 
+                    I’m always diving into coding, design, and automation to bring my ideas to life.
+                </p>
+                <p style="color: var(--accent-orange); font-weight: 700; margin-top: 20px; font-style: italic;">
+                    " In relationship with 6969 problems "
+                </p>
+            </section>
+
+            <!-- Personal Config Section -->
+            <section class="reveal visible" style="margin-top: 80px;">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 30px;">PERSONAL CONFIG</h3>
+                <div class="terminal-card" style="max-width: 600px;">
+                    <div class="terminal-header">
+                        <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                    </div>
+                    <div class="terminal-body">
+                        <span class="cmd">ineffable@life:~$ cat identity.json</span>
+                        <div class="sep">-------------------</div>
+                        <div><span class="label">Name:</span> Vicky Sharma</div>
+                        <div><span class="label">Current_Org:</span> Powergrid</div>
+                        <div><span class="label">Fav_Color:</span> Black 🖤</div>
+                        <div><span class="label">Fav_Work:</span> Minding my own business</div>
+                        <div><span class="label">Nature:</span> Highly Sarcastic 🤡</div>
+                        <div><span class="label">Status:</span> "In relationship with 6969 problems"</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Devices & Hardware (Terminal Style) -->
+            <section class="reveal visible" style="margin-top: 80px;">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 30px;">DEVICES I OWN</h3>
+                
+                <div class="terminal-grid">
+                    <!-- Laptop Terminal -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                        <div class="terminal-body" style="font-size: 0.82rem;">
+                            <span class="cmd">ineffable@ubuntu:~$ neofetch</span>
+                            <div class="sep">--- [ DUAL BOOT: LINUX/WIN ] ---</div>
+                            <div><span class="label">Host:</span> Lenovo V15 G2 ALC Ua</div>
+                            <div><span class="label">OS 1:</span> Ubuntu 24.04.4 LTS</div>
+                            <div><span class="label">OS 2:</span> Windows 11 Pro</div>
+                            <div><span class="label">Kernel:</span> 6.17.0-14-generic</div>
+                            <div><span class="label">CPU:</span> Ryzen 3 5300U + Radeon G</div>
+                            <div><span class="label">GPU:</span> AMD ATI 04:00.0 Lucienne</div>
+                            <div><span class="label">Shell:</span> fish 3.7.0</div>
+                            <div><span class="label">DE/WM:</span> GNOME 46.0 / Mutter</div>
+                            <div><span class="label">Memory:</span> 8GB / 512GB</div>
+                        </div>
+                    </div>
+
+                    <!-- POCO X7 Pro Terminal -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                        </div>
+                        <div class="terminal-body" style="font-size: 0.82rem;">
+                            <span class="cmd">ineffable@poco:~$ getprop</span>
+                            <div class="sep">--- POCO X7 PRO [duchamp] ---</div>
+                            <div><span class="label">OS:</span> Android 16 (HyperOS 3.0)</div>
+                            <div><span class="label">Kernel:</span> Linux 6.6.89</div>
+                            <div><span class="label">Chipset:</span> Dimensity 8400 Ultra</div>
+                            <div><span class="label">RAM:</span> 12GB LPDDR5X</div>
+                            <div><span class="label">Storage:</span> 256GB UFS 4.0</div>
+                            <div><span class="label">Display:</span> 1.5K AMOLED • 120Hz</div>
+                            <div><span class="label">Battery:</span> 6550mAh</div>
+                            <div><span class="label">Apps:</span> 300+ Installed</div>
+                        </div>
+                    </div>
+
+                    <!-- Realme Terminal -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                        </div>
+                        <div class="terminal-body" style="font-size: 0.82rem;">
+                            <span class="cmd">ineffable@realme:~$ getprop</span>
+                            <div class="sep">--- Realme Narzo 30 [merlin] ---</div>
+                            <div><span class="label">OS:</span> Android 12 (Realme UI 3.0)</div>
+                            <div><span class="label">Kernel:</span> Linux 4.14</div>
+                            <div><span class="label">Chipset:</span> MediaTek Helio G95</div>
+                            <div><span class="label">RAM:</span> 4GB LPDDR4X</div>
+                            <div><span class="label">Storage:</span> 64GB UFS 2.1</div>
+                            <div><span class="label">Display:</span> FHD+ IPS • 90Hz</div>
+                            <div><span class="label">Battery:</span> 5000mAh</div>
+                            <div><span class="label">Apps:</span> 200+ Installed</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="reveal visible" style="margin-top: 80px;">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 30px;">TECHNICAL SKILLS</h3>
+                <div class="skill-grid">
+                    <div class="skill-item"><i class="fas fa-code"></i><br>C / C++</div>
+                    <div class="skill-item"><i class="fab fa-python"></i><br>Python</div>
+                    <div class="skill-item"><i class="fas fa-robot"></i><br>Automation</div>
+                    <div class="skill-item"><i class="fas fa-laptop-code"></i><br>ROM Building</div>
+                    <div class="skill-item"><i class="fab fa-figma"></i><br>Figma</div>
+                    <div class="skill-item"><i class="fas fa-plug"></i><br>QGIS Plugins</div>
+                    <div class="skill-item"><i class="fas fa-pen-nib"></i><br>Dart/Flutter</div>
+                    <div class="skill-item"><i class="fas fa-palette"></i><br>Designer</div>
+                    <div class="skill-item"><i class="fas fa-pencil-alt"></i><br>Sketching</div>
+                </div>
+            </section>
+
+            <!-- Channels & Groups -->
+            <section class="reveal visible" style="margin-top: 80px;">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 20px;">CHANNELS & GROUPS</h3>
+                <div class="channel-list">
+                    <a href="https://t.me/Ineffablebuilds" class="channel-link">
+                        Custom ROMs <span>RM6785 Builds</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a href="https://t.me/ineffablehub" class="channel-link">
+                        Ineffable HUB <span>Project Channel</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a href="#" class="channel-link">
+                        Flexify Updates <span>Main Channel</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a href="#" class="channel-link">
+                        Flexify Discussion <span>Community Group</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </section>
+
+            <footer style="text-align: center; padding: 100px 0; color: var(--text-secondary); font-size: 0.9rem;">
+                &copy; 2026 Ineffable. All rights reserved.
+            </footer>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
